@@ -1,7 +1,7 @@
 {
-  "handoff_id": "2026-12-22-009",
-  "handoff_time_hkt": "2026-12-23T02:50:00+08:00",
-  "previous_handoff_id": "2026-12-22-008",
+  "handoff_id": "2026-12-22-010",
+  "handoff_time_hkt": "2026-12-23T02:55:00+08:00",
+  "previous_handoff_id": "2026-12-22-009",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -149,9 +149,9 @@
     },
     {
       "path": "latest/daily_report.md",
-      "data_rows": 28,
-      "physical_lines": 28,
-      "sha256": "354713bae07884c8ecafe72916a2ae6d03b451791790a78de2fcdd9da76f23ce"
+      "data_rows": 43,
+      "physical_lines": 43,
+      "sha256": "2e73d3d4e5377f4e50985a866fdbb36018033c34533a02ca52703e38a1ad2e5d"
     },
     {
       "path": "latest/model_status.json",
@@ -164,6 +164,36 @@
       "data_rows": 121,
       "physical_lines": 121,
       "sha256": "9ed272b6a44802570daed3a2535371e0d750ccfffaf5d6bd2696e16e983d7c45"
+    },
+    {
+      "path": "research_exports/coefficient_estimates_2026-12-23.csv",
+      "data_rows": 2,
+      "physical_lines": 3,
+      "sha256": "5176e8fb0b85e78c4494c17b48b58d42c3e4444d950d54b99ca6ed5363e1c2db"
+    },
+    {
+      "path": "research_exports/coefficient_estimation_2026-12-23.md",
+      "data_rows": 44,
+      "physical_lines": 44,
+      "sha256": "878c820fc53aec34d04289ffc669c1fc8f3864891e77ca09a2f165e59f311543"
+    },
+    {
+      "path": "research_exports/coefficient_estimation_calibration_2026-12-23.csv",
+      "data_rows": 24,
+      "physical_lines": 25,
+      "sha256": "cfbe41bdc7ac7d42e5b9fd291541dd2b653eadabec497b318ddecc3dd6e838ee"
+    },
+    {
+      "path": "research_exports/coefficient_estimation_results_2026-12-23.csv",
+      "data_rows": 12,
+      "physical_lines": 13,
+      "sha256": "3cc3ebaf95b11c24d7ceefefa5c4359f217ba27994c83b391102851a20b3ffec"
+    },
+    {
+      "path": "research_exports/estimate_stacking_coefficients.py",
+      "data_rows": 106,
+      "physical_lines": 106,
+      "sha256": "5774138568ee41b570f2a305c452440f5a36c2a438020b1b28f6f539f4b46c9b"
     },
     {
       "path": "research_exports/feature_dictionary_v2.csv",

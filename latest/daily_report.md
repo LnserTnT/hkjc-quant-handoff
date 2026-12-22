@@ -34,3 +34,10 @@
 - 純市場 Log Loss 0.2378 / ROI -14.9%；ability-recon 0.2601 / -22.5%；Stacking 0.14/0.78 未調整 0.2398 / -12.5%
 - 三者 ROI 全負，無模型證明可盈利；win_odds 疑似最終賠率非 T-5，市場佔便宜
 - 詳見 research_exports/oos_report_v2_2026-12-23.md；feature_store_v2.csv.gz 本地保留未推送（binary）
+
+## Stacking 係數重新估計（研究 only，2026-12-23，用戶批准執行）
+
+- 訓練 <=2022（5,706 場）條件 logit MLE：beta1 ability-recon -0.0652 (SE 0.0272)、beta2 market 1.0861 (SE 0.0235)；先驗 0.14/0.78 被強烈拒絕，收縮過度
+- 測試 2024-2025：估計版 Log Loss 0.2375（純市場 0.2378、先驗版 0.2398），高機會率組校準改善（45.9% vs 實際 47.2%），ROI -14.6% 仍負
+- 正式模型冇改；估計版建議只作影子，等 T-5 快照 + 即時 v2 重估
+- 詳見 research_exports/coefficient_estimation_2026-12-23.md
