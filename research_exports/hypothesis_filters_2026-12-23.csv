@@ -1,0 +1,127 @@
+hypothesis,model,period,filter,n,hit,roi,pnl
+H1_longshot_filter,p_prior,train<=2022,EV>=8% (base),15780,0.0084,-0.4306,-67941.0
+H1_longshot_filter,p_prior,train<=2022,EV>=8% excl p<0.08&EV>25%,8701,0.0114,-0.4151,-36121.0
+H1_longshot_filter,p_prior,train<=2022,EV>=8% excl p<0.05&EV>25%,8712,0.0114,-0.4159,-36231.0
+H1_longshot_filter,p_prior,train<=2022,EV>=8% & p>=0.08,39,0.0,-1.0,-390.0
+H1_longshot_filter,p_prior,train<=2022,EV>=8% & p>=0.12,7,0.0,-1.0,-70.0
+H1_longshot_filter,p_prior,train<=2022,EV 8-25%,8699,0.0114,-0.415,-36101.0
+H2_venue,p_prior,train<=2022,EV>=8% 沙田only,11509,0.0079,-0.4763,-54812.0
+H2_venue,p_prior,train<=2022,EV>=8% 跑馬地only,4271,0.0096,-0.3074,-13129.0
+H2_venue,p_prior,train<=2022,沙田EV>=8% + 跑馬地EV>=15%,14288,0.008,-0.4202,-60040.0
+H2_venue,p_prior,train<=2022,沙田EV>=8% + 跑馬地EV>=20%,13534,0.0077,-0.4387,-59367.0
+H3_highprob,p_prior,train<=2022,p>0.15 all,10244,0.2581,-0.1561,-15995.0
+H3_highprob,p_prior,train<=2022,p>0.18 all,7080,0.2911,-0.1692,-11982.5
+H3_highprob,p_prior,train<=2022,p>0.2 all,5617,0.3149,-0.1638,-9200.0
+H3_highprob,p_prior,train<=2022,p>0.22 all,4441,0.3326,-0.1792,-7957.5
+H3_highprob,p_prior,train<=2022,p>0.25 all,3041,0.3792,-0.1443,-4388.0
+H3_highprob,p_prior,train<=2022,top1 & p>0.18,5117,0.3139,-0.1777,-9094.0
+H3_highprob,p_prior,train<=2022,top1 & p>0.22,3884,0.344,-0.175,-6796.0
+H5_strict_combo,p_prior,train<=2022,EV>=10%&p>0.12&EV<=30%,7,0.0,-1.0,-70.0
+H5_strict_combo,p_prior,train<=2022,EV>=10%&p>0.12&EV<=30%&沙田,7,0.0,-1.0,-70.0
+H5_strict_combo,p_prior,train<=2022,EV8-25%&p>0.12&沙田,7,0.0,-1.0,-70.0
+H5_strict_combo,p_prior,train<=2022,EV>=10%&p>0.15&EV<=30%,1,0.0,-1.0,-10.0
+H1_longshot_filter,p_est,train<=2022,EV>=8% (base),0,,,0.0
+H1_longshot_filter,p_est,train<=2022,EV>=8% excl p<0.08&EV>25%,0,,,0.0
+H1_longshot_filter,p_est,train<=2022,EV>=8% excl p<0.05&EV>25%,0,,,0.0
+H1_longshot_filter,p_est,train<=2022,EV>=8% & p>=0.08,0,,,0.0
+H1_longshot_filter,p_est,train<=2022,EV>=8% & p>=0.12,0,,,0.0
+H1_longshot_filter,p_est,train<=2022,EV 8-25%,0,,,0.0
+H2_venue,p_est,train<=2022,EV>=8% 沙田only,0,,,0.0
+H2_venue,p_est,train<=2022,EV>=8% 跑馬地only,0,,,0.0
+H2_venue,p_est,train<=2022,沙田EV>=8% + 跑馬地EV>=15%,0,,,0.0
+H2_venue,p_est,train<=2022,沙田EV>=8% + 跑馬地EV>=20%,0,,,0.0
+H3_highprob,p_est,train<=2022,p>0.15 all,11153,0.2505,-0.1568,-17491.5
+H3_highprob,p_est,train<=2022,p>0.18 all,8250,0.2784,-0.1651,-13620.5
+H3_highprob,p_est,train<=2022,p>0.2 all,6833,0.2974,-0.1624,-11097.0
+H3_highprob,p_est,train<=2022,p>0.22 all,5618,0.3184,-0.1543,-8666.5
+H3_highprob,p_est,train<=2022,p>0.25 all,4161,0.3441,-0.1667,-6936.0
+H3_highprob,p_est,train<=2022,top1 & p>0.18,5424,0.3119,-0.1592,-8636.5
+H3_highprob,p_est,train<=2022,top1 & p>0.22,4639,0.3298,-0.1624,-7534.0
+H5_strict_combo,p_est,train<=2022,EV>=10%&p>0.12&EV<=30%,0,,,0.0
+H5_strict_combo,p_est,train<=2022,EV>=10%&p>0.12&EV<=30%&沙田,0,,,0.0
+H5_strict_combo,p_est,train<=2022,EV8-25%&p>0.12&沙田,0,,,0.0
+H5_strict_combo,p_est,train<=2022,EV>=10%&p>0.15&EV<=30%,0,,,0.0
+H1_longshot_filter,p_market,train<=2022,EV>=8% (base),0,,,0.0
+H1_longshot_filter,p_market,train<=2022,EV>=8% excl p<0.08&EV>25%,0,,,0.0
+H1_longshot_filter,p_market,train<=2022,EV>=8% excl p<0.05&EV>25%,0,,,0.0
+H1_longshot_filter,p_market,train<=2022,EV>=8% & p>=0.08,0,,,0.0
+H1_longshot_filter,p_market,train<=2022,EV>=8% & p>=0.12,0,,,0.0
+H1_longshot_filter,p_market,train<=2022,EV 8-25%,0,,,0.0
+H2_venue,p_market,train<=2022,EV>=8% 沙田only,0,,,0.0
+H2_venue,p_market,train<=2022,EV>=8% 跑馬地only,0,,,0.0
+H2_venue,p_market,train<=2022,沙田EV>=8% + 跑馬地EV>=15%,0,,,0.0
+H2_venue,p_market,train<=2022,沙田EV>=8% + 跑馬地EV>=20%,0,,,0.0
+H3_highprob,p_market,train<=2022,p>0.15 all,10979,0.2531,-0.152,-16688.5
+H3_highprob,p_market,train<=2022,p>0.18 all,8014,0.2829,-0.1585,-12704.0
+H3_highprob,p_market,train<=2022,p>0.2 all,6464,0.304,-0.1584,-10239.5
+H3_highprob,p_market,train<=2022,p>0.22 all,5386,0.321,-0.161,-8671.0
+H3_highprob,p_market,train<=2022,p>0.25 all,3870,0.353,-0.1618,-6261.5
+H3_highprob,p_market,train<=2022,top1 & p>0.18,5475,0.3098,-0.1676,-9177.5
+H3_highprob,p_market,train<=2022,top1 & p>0.22,4561,0.33,-0.171,-7800.0
+H5_strict_combo,p_market,train<=2022,EV>=10%&p>0.12&EV<=30%,0,,,0.0
+H5_strict_combo,p_market,train<=2022,EV>=10%&p>0.12&EV<=30%&沙田,0,,,0.0
+H5_strict_combo,p_market,train<=2022,EV8-25%&p>0.12&沙田,0,,,0.0
+H5_strict_combo,p_market,train<=2022,EV>=10%&p>0.15&EV<=30%,0,,,0.0
+H1_longshot_filter,p_prior,test2024-25,EV>=8% (base),4561,0.0105,-0.4102,-18708.5
+H1_longshot_filter,p_prior,test2024-25,EV>=8% excl p<0.08&EV>25%,2889,0.0145,-0.2457,-7098.5
+H1_longshot_filter,p_prior,test2024-25,EV>=8% excl p<0.05&EV>25%,2891,0.0145,-0.2462,-7118.5
+H1_longshot_filter,p_prior,test2024-25,EV>=8% & p>=0.08,11,0.1818,0.8727,96.0
+H1_longshot_filter,p_prior,test2024-25,EV>=8% & p>=0.12,1,1.0,6.95,69.5
+H1_longshot_filter,p_prior,test2024-25,EV 8-25%,2889,0.0145,-0.2457,-7098.5
+H2_venue,p_prior,test2024-25,EV>=8% 沙田only,3384,0.0098,-0.444,-15026.0
+H2_venue,p_prior,test2024-25,EV>=8% 跑馬地only,1177,0.0127,-0.3129,-3682.5
+H2_venue,p_prior,test2024-25,沙田EV>=8% + 跑馬地EV>=15%,4121,0.0095,-0.436,-17966.0
+H2_venue,p_prior,test2024-25,沙田EV>=8% + 跑馬地EV>=20%,3853,0.0086,-0.5117,-19716.0
+H3_highprob,p_prior,test2024-25,p>0.15 all,2879,0.2609,-0.1623,-4672.0
+H3_highprob,p_prior,test2024-25,p>0.18 all,1944,0.2999,-0.164,-3188.5
+H3_highprob,p_prior,test2024-25,p>0.2 all,1512,0.3274,-0.1596,-2413.0
+H3_highprob,p_prior,test2024-25,p>0.22 all,1179,0.3562,-0.1497,-1764.5
+H3_highprob,p_prior,test2024-25,p>0.25 all,803,0.4035,-0.1264,-1015.0
+H3_highprob,p_prior,test2024-25,top1 & p>0.18,1458,0.3224,-0.1726,-2516.5
+H3_highprob,p_prior,test2024-25,top1 & p>0.22,1052,0.3688,-0.1423,-1497.5
+H5_strict_combo,p_prior,test2024-25,EV>=10%&p>0.12&EV<=30%,0,,,0.0
+H5_strict_combo,p_prior,test2024-25,EV>=10%&p>0.12&EV<=30%&沙田,0,,,0.0
+H5_strict_combo,p_prior,test2024-25,EV8-25%&p>0.12&沙田,1,1.0,6.95,69.5
+H5_strict_combo,p_prior,test2024-25,EV>=10%&p>0.15&EV<=30%,0,,,0.0
+H1_longshot_filter,p_est,test2024-25,EV>=8% (base),0,,,0.0
+H1_longshot_filter,p_est,test2024-25,EV>=8% excl p<0.08&EV>25%,0,,,0.0
+H1_longshot_filter,p_est,test2024-25,EV>=8% excl p<0.05&EV>25%,0,,,0.0
+H1_longshot_filter,p_est,test2024-25,EV>=8% & p>=0.08,0,,,0.0
+H1_longshot_filter,p_est,test2024-25,EV>=8% & p>=0.12,0,,,0.0
+H1_longshot_filter,p_est,test2024-25,EV 8-25%,0,,,0.0
+H2_venue,p_est,test2024-25,EV>=8% 沙田only,0,,,0.0
+H2_venue,p_est,test2024-25,EV>=8% 跑馬地only,0,,,0.0
+H2_venue,p_est,test2024-25,沙田EV>=8% + 跑馬地EV>=15%,0,,,0.0
+H2_venue,p_est,test2024-25,沙田EV>=8% + 跑馬地EV>=20%,0,,,0.0
+H3_highprob,p_est,test2024-25,p>0.15 all,3172,0.2522,-0.1608,-5101.0
+H3_highprob,p_est,test2024-25,p>0.18 all,2330,0.288,-0.1393,-3245.0
+H3_highprob,p_est,test2024-25,p>0.2 all,1912,0.3039,-0.1586,-3031.5
+H3_highprob,p_est,test2024-25,p>0.22 all,1589,0.3216,-0.1652,-2625.5
+H3_highprob,p_est,test2024-25,p>0.25 all,1187,0.358,-0.146,-1733.5
+H3_highprob,p_est,test2024-25,top1 & p>0.18,1589,0.3203,-0.14,-2224.0
+H3_highprob,p_est,test2024-25,top1 & p>0.22,1320,0.3417,-0.1488,-1964.0
+H5_strict_combo,p_est,test2024-25,EV>=10%&p>0.12&EV<=30%,0,,,0.0
+H5_strict_combo,p_est,test2024-25,EV>=10%&p>0.12&EV<=30%&沙田,0,,,0.0
+H5_strict_combo,p_est,test2024-25,EV8-25%&p>0.12&沙田,0,,,0.0
+H5_strict_combo,p_est,test2024-25,EV>=10%&p>0.15&EV<=30%,0,,,0.0
+H1_longshot_filter,p_market,test2024-25,EV>=8% (base),0,,,0.0
+H1_longshot_filter,p_market,test2024-25,EV>=8% excl p<0.08&EV>25%,0,,,0.0
+H1_longshot_filter,p_market,test2024-25,EV>=8% excl p<0.05&EV>25%,0,,,0.0
+H1_longshot_filter,p_market,test2024-25,EV>=8% & p>=0.08,0,,,0.0
+H1_longshot_filter,p_market,test2024-25,EV>=8% & p>=0.12,0,,,0.0
+H1_longshot_filter,p_market,test2024-25,EV 8-25%,0,,,0.0
+H2_venue,p_market,test2024-25,EV>=8% 沙田only,0,,,0.0
+H2_venue,p_market,test2024-25,EV>=8% 跑馬地only,0,,,0.0
+H2_venue,p_market,test2024-25,沙田EV>=8% + 跑馬地EV>=15%,0,,,0.0
+H2_venue,p_market,test2024-25,沙田EV>=8% + 跑馬地EV>=20%,0,,,0.0
+H3_highprob,p_market,test2024-25,p>0.15 all,3112,0.2564,-0.1491,-4640.0
+H3_highprob,p_market,test2024-25,p>0.18 all,2248,0.2923,-0.1374,-3089.5
+H3_highprob,p_market,test2024-25,p>0.2 all,1823,0.3061,-0.1707,-3112.5
+H3_highprob,p_market,test2024-25,p>0.22 all,1494,0.33,-0.1585,-2367.5
+H3_highprob,p_market,test2024-25,p>0.25 all,1088,0.3722,-0.1301,-1416.0
+H3_highprob,p_market,test2024-25,top1 & p>0.18,1599,0.3171,-0.1533,-2452.0
+H3_highprob,p_market,test2024-25,top1 & p>0.22,1274,0.3469,-0.1462,-1862.5
+H5_strict_combo,p_market,test2024-25,EV>=10%&p>0.12&EV<=30%,0,,,0.0
+H5_strict_combo,p_market,test2024-25,EV>=10%&p>0.12&EV<=30%&沙田,0,,,0.0
+H5_strict_combo,p_market,test2024-25,EV8-25%&p>0.12&沙田,0,,,0.0
+H5_strict_combo,p_market,test2024-25,EV>=10%&p>0.15&EV<=30%,0,,,0.0

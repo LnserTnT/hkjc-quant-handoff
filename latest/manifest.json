@@ -1,7 +1,7 @@
 {
-  "handoff_id": "2026-12-22-012",
-  "handoff_time_hkt": "2026-12-23T03:10:00+08:00",
-  "previous_handoff_id": "2026-12-22-011",
+  "handoff_id": "2026-12-22-013",
+  "handoff_time_hkt": "2026-12-23T03:15:00+08:00",
+  "previous_handoff_id": "2026-12-22-012",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -149,9 +149,9 @@
     },
     {
       "path": "latest/daily_report.md",
-      "data_rows": 60,
-      "physical_lines": 60,
-      "sha256": "8472feb450dfab8a2347ac8ce4007d2172ac32c68f43714f8469cfbddc9abdb9"
+      "data_rows": 68,
+      "physical_lines": 68,
+      "sha256": "0f100fa07f63b55d1baefa5b4df4681f687402c106b120ce0a376ef31e50d26c"
     },
     {
       "path": "latest/model_status.json",
@@ -272,6 +272,30 @@
       "data_rows": 11,
       "physical_lines": 12,
       "sha256": "7fd43deb259121661005829703f3925b1b64786759e3c28e21d5364d3635774d"
+    },
+    {
+      "path": "research_exports/hypothesis_filters_2026-12-23.csv",
+      "data_rows": 126,
+      "physical_lines": 127,
+      "sha256": "551f2d4612ed250ffdb40882c221b982287629d81b22ad733d6a8c7dca8f63f8"
+    },
+    {
+      "path": "research_exports/hypothesis_jockey_recent_2026-12-23.csv",
+      "data_rows": 30,
+      "physical_lines": 31,
+      "sha256": "4a9225329e68238241bc99ff5b8a850b9180c584a41f469d962a653cd1ce3ff1"
+    },
+    {
+      "path": "research_exports/hypothesis_tests.py",
+      "data_rows": 119,
+      "physical_lines": 119,
+      "sha256": "ec0acb02807b687dd4bb0ec183e97c870eeac0955fefb6823d01d1745fe029d0"
+    },
+    {
+      "path": "research_exports/hypothesis_tests_2026-12-23.md",
+      "data_rows": 46,
+      "physical_lines": 46,
+      "sha256": "0e1184f8151bde1e93f51504b351770e784a695f32a2067051e847bd8560e014"
     },
     {
       "path": "research_exports/oos_calibration_v2_2026-12-23.csv",
