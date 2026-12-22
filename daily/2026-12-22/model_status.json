@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+  "ability_version": "ability-v2-2026-12-19",
+  "guard_version": "odds-guard-2026-12-22-v1",
+  "bankroll": {
+    "available": 1134,
+    "balance": 1134,
+    "pendingCount": 0,
+    "pendingStake": 0,
+    "settledCount": 56,
+    "starting": 1000,
+    "totalProfit": 134,
+    "voidCount": 0,
+    "wonCount": 8
+  },
+  "snapshots_total": 864,
+  "snapshots_by_status": {
+    "missing": 313,
+    "missing_placeholder": 119,
+    "ok": 432
+  },
+  "corrections_total": 119,
+  "bets_total": 56,
+  "value_candidates_preview": 25,
+  "formal_pair_candidates": 0,
+  "note": "value_candidates are preview only; entry only in T-5 window; no bets entered 2026-12-22"
+}
