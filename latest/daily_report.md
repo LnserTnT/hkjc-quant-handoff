@@ -23,4 +23,6 @@
 ## 暫定入帳規則生效（2026-12-23 02:31 HKT，用戶批准）
 
 - entry_policy_version: provisional_fixed10_ev8_t5_2026-12-23
-- 每注固定 $10；獨贏/位置 EV >= +8
+- 每注固定 $10；獨贏/位置 EV >= +8% 先入帳；嚴格 T-5；連贏/位置Q 保守門檻不變
+- 舊 56 注唔追溯，新注分開統計；帳本 $1,134 / 已結算 56 / 待結算 0
+- 測試: bun test entryPolicy+oddsGuard 21 pass / 0 fail / 136 expect
