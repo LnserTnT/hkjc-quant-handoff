@@ -1,0 +1,5 @@
+daily/2026-12-22/odds_snapshots.csv: data_rows=864 physical_lines=865 unique_id=OK
+daily/2026-12-22/ledger_delta.csv: data_rows=56 physical_lines=57 unique_id=OK
+audit/corrections.csv: data_rows=120 correction_id unique=OK
+manifest required fields: OK
+SCHEMA VALIDATION PASSED

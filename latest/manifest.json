@@ -1,97 +1,137 @@
 {
-  "handoff_id": "2026-12-22-003",
-  "handoff_time_hkt": "2026-12-22T19:10:00+08:00",
-  "previous_handoff_id": "2026-12-22-002",
+  "handoff_id": "2026-12-22-004",
+  "handoff_time_hkt": "2026-12-22T19:15:00+08:00",
+  "previous_handoff_id": "2026-12-22-003",
   "status": "READY_FOR_REVIEW",
+  "export_mode": "bootstrap_baseline",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
-  "schema_version": "manifest-v1",
+  "schema_version": "manifest-v2",
   "paper_balance_hkd": 1134,
   "settled_bets": 56,
   "pending_bets": 0,
-  "new_snapshots": 864,
+  "snapshot_baseline_rows": 864,
+  "snapshot_new_records": 0,
+  "snapshot_watermark": 864,
+  "ledger_baseline_rows": 56,
+  "ledger_new_records": 0,
+  "ledger_watermark": 56,
   "anomalies_detected": 119,
   "anomalies_resolved": 119,
   "anomalies_open": 0,
   "files": [
     {
       "path": "README.md",
-      "rows": 16,
+      "data_rows": 16,
+      "physical_lines": 16,
       "sha256": "c8951af511e9f3c7a573ce427f4af50182a537a2700be3c77fb16997a38f4fdd"
     },
     {
       "path": "audit/change_log.csv",
-      "rows": 4,
-      "sha256": "2ef4f38eb9ec277c2a8f0ffadbf09db7becfaf55bd172e8e8fe3ea2c192dbf3d"
+      "data_rows": 4,
+      "physical_lines": 5,
+      "sha256": "4c83c4118779a50ab7951bb0fa9f5e450fada3df3aa90f7a611ed4c05b9f5294"
     },
     {
       "path": "audit/corrections.csv",
-      "rows": 121,
-      "sha256": "0291c7baa3c356729bb7e2ec1139043d9acdc3cf75bbcd4275794edb2ea2e402"
+      "data_rows": 120,
+      "physical_lines": 121,
+      "sha256": "8b0524683ecfb524f7b1c50214b13f269675d0610f31dbf3856ecc9168ede5e8"
     },
     {
       "path": "audit/ev_explanation_2026-12-22.md",
-      "rows": 17,
+      "data_rows": 17,
+      "physical_lines": 17,
       "sha256": "30c6922ad95297dedeef5e1e139e77ac5ca382eee2e09b218820402e12ea6be2"
     },
     {
+      "path": "audit/harville_and_stacking_method.md",
+      "data_rows": 26,
+      "physical_lines": 26,
+      "sha256": "729b20e0811b8193c59e9554c51dc8c6a6e8f3b947f8b0c25386fe97f735d1f0"
+    },
+    {
+      "path": "audit/schema_validation_2026-12-22.txt",
+      "data_rows": 5,
+      "physical_lines": 5,
+      "sha256": "24ca54ac70e2eb7f913f7dd77a122a39e591eb724339d8fd44d5d6bd2725e583"
+    },
+    {
       "path": "audit/test_evidence_2026-12-22.md",
-      "rows": 9,
+      "data_rows": 9,
+      "physical_lines": 9,
       "sha256": "f26e779b4bf62090ab4fed7268f9c1ffbde2fad81137e43923e6f9c27c49fe90"
     },
     {
       "path": "audit/test_report_2026-12-22_odds_guard.md",
-      "rows": 24,
+      "data_rows": 24,
+      "physical_lines": 24,
       "sha256": "e387619f398de8df3bddddd9ff5dc48365b91aa684946f5968e20f7ff0979318"
     },
     {
+      "path": "audit/validate_schemas.py",
+      "data_rows": 24,
+      "physical_lines": 24,
+      "sha256": "664e76bca32a635372ee9254e5d729cb2398351320ae866bb3a50b2171e5b415"
+    },
+    {
       "path": "daily/2026-12-22/anomalies.csv",
-      "rows": 120,
+      "data_rows": 119,
+      "physical_lines": 120,
       "sha256": "0ee5d938e2ade4d8d5f22ea85b9bcf89132f4f142b53bf68b4301759179cfafc"
     },
     {
       "path": "daily/2026-12-22/daily_report.md",
-      "rows": 20,
-      "sha256": "3da4c74d25f48536064f7cfaf3c5b29a042a368cc38f1daa03ea7fede4c18631"
+      "data_rows": 20,
+      "physical_lines": 20,
+      "sha256": "8bbfe3fa7c3d9914063524cfacef08d25304d155929fcf48362bf88b60823a1d"
     },
     {
       "path": "daily/2026-12-22/ledger_delta.csv",
-      "rows": 57,
-      "sha256": "0b2f07bef7cb18bf3f86e86fd994c15cf17f9c882aac9f7334da5eb05f257a19"
+      "data_rows": 56,
+      "physical_lines": 57,
+      "sha256": "709781237131c473de3530737651f4b453ef5d439859fd71c6be170b49c0d629"
     },
     {
       "path": "daily/2026-12-22/model_status.json",
-      "rows": 28,
+      "data_rows": 28,
+      "physical_lines": 28,
       "sha256": "e6f5739ecc0ce10dd1370ecbad5a55d02addb6656e444ea871089106bbd38ca0"
     },
     {
       "path": "daily/2026-12-22/odds_snapshots.csv",
-      "rows": 865,
+      "data_rows": 864,
+      "physical_lines": 865,
       "sha256": "45eede0f1dcec92f0c676fc2cc9bd3b7eb1e5d01512a87935f9a149f4bb44866"
     },
     {
       "path": "daily/2026-12-22/value_candidates.csv",
-      "rows": 26,
-      "sha256": "a65b2a5df7ae949358da44626b0782d20e955493f8ace9bf16edc1650fc2f959"
+      "data_rows": 25,
+      "physical_lines": 26,
+      "sha256": "fcd8a5091f6730a8c9d5389344e388051bfdef1ca3b2078aa16126ee150cf232"
     },
     {
       "path": "latest/daily_report.md",
-      "rows": 20,
-      "sha256": "3da4c74d25f48536064f7cfaf3c5b29a042a368cc38f1daa03ea7fede4c18631"
+      "data_rows": 20,
+      "physical_lines": 20,
+      "sha256": "8bbfe3fa7c3d9914063524cfacef08d25304d155929fcf48362bf88b60823a1d"
     },
     {
       "path": "schemas/ledger_schema.json",
-      "rows": 1,
-      "sha256": "c2578507911a2f0c739138cb7b01af8deeed4a5ba0b5c2261cd507921534c335"
+      "data_rows": 129,
+      "physical_lines": 129,
+      "sha256": "057808e9fa70979e0be6ea5390d4c60896d108acb1763865a9275deec4d2c052"
     },
     {
       "path": "schemas/manifest_schema.json",
-      "rows": 1,
-      "sha256": "eebe51908a9ceef6c0b96b13e8d6edc12573fa10d88b9f586a4400026c87e7e7"
+      "data_rows": 35,
+      "physical_lines": 35,
+      "sha256": "2c540066c7a2692eed6d5a619168a5f3961f777f7651cb298869ab091e1666bd"
     },
     {
       "path": "schemas/odds_schema.json",
-      "rows": 1,
-      "sha256": "c371184dff6172b9dda9d823a3f27c0359c3104f369a13991796b22222543a11"
+      "data_rows": 114,
+      "physical_lines": 114,
+      "sha256": "9c449c5d18f76f481dd477f97542dfd77df46438374bec95c16fb687d7fdd653"
     }
   ]
 }

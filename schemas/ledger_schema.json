@@ -1,1 +1,129 @@
-{"schema_version":"ledger-v1","fields":["bet_id","race_id","horse_id","pool","stake_hkd","odds","ev","model_version","entered_at","minutes_before_off","status","dividend_per_10","profit_hkd","settled_at"],"rules":["stake: min 10, steps of 10, max 100","entry only within 5 minutes before off","balance must reconcile with ledger"]}
+{
+  "schema_version": "ledger-v2",
+  "fields": [
+    {
+      "name": "id",
+      "type": "integer",
+      "nullable": false
+    },
+    {
+      "name": "meetingDate",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "venueName",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "raceNo",
+      "type": "integer",
+      "nullable": false
+    },
+    {
+      "name": "horseNo",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "horseName",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "pool",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "stake",
+      "type": "integer",
+      "nullable": false
+    },
+    {
+      "name": "odds",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "ev",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "modelProb",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "marketProb",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "modelVersion",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "enteredAt",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "minutesBeforeOff",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "dividendPer10",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "profit",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "settledAt",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "entry_policy_version",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "entry_window_minutes",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "legacy_entry",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "policy_effective_from",
+      "type": "string",
+      "nullable": true
+    }
+  ],
+  "unique_key": [
+    "id"
+  ],
+  "counting_rules": [
+    "data_rows excludes header",
+    "stake min10 step10 max100",
+    "legacy_entry=true when minutesBeforeOff>5 under formal_t60_t10 policy",
+    "new entries from 2026-12-20T13:17+08:00 must be within 5-0 minutes"
+  ]
+}

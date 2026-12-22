@@ -1,1 +1,114 @@
-{"schema_version":"odds-v1","fields":["race_id","horse_id","horse_no","pool","odds_raw","odds_value","odds_status","odds_timestamp","scheduled_off_time","time_to_off_seconds","snapshot_source","data_status","model_version"],"rules":["odds>=999 => odds_status=missing_placeholder, odds_value=null","odds<=0 => invalid, odds_value=null","null/empty/non-numeric => missing, odds_value=null","invalid odds never enter EV; EV=null when odds missing"]}
+{
+  "schema_version": "odds-v2",
+  "fields": [
+    {
+      "name": "id",
+      "type": "integer",
+      "nullable": false
+    },
+    {
+      "name": "raceId",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "meetingDate",
+      "type": "date",
+      "nullable": false
+    },
+    {
+      "name": "venueCode",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "raceNo",
+      "type": "integer",
+      "nullable": false
+    },
+    {
+      "name": "horseId",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "horseNo",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "horseName",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "pool",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "oddsRaw",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "oddsValue",
+      "type": "number",
+      "nullable": true
+    },
+    {
+      "name": "oddsStatus",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "oddsTimestamp",
+      "type": "datetime",
+      "nullable": false
+    },
+    {
+      "name": "scheduledOffTime",
+      "type": "datetime",
+      "nullable": false
+    },
+    {
+      "name": "timeToOffSeconds",
+      "type": "integer",
+      "nullable": false
+    },
+    {
+      "name": "snapshotBucket",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "snapshotSource",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "dataStatus",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "modelVersion",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "isCorrected",
+      "type": "boolean",
+      "nullable": false
+    }
+  ],
+  "unique_key": [
+    "id"
+  ],
+  "counting_rules": [
+    "data_rows excludes header",
+    "physical_lines includes header",
+    "odds>=999 => oddsStatus=missing_placeholder and oddsValue null",
+    "invalid odds never enter EV"
+  ]
+}

@@ -1,1 +1,35 @@
-{"schema_version":"manifest-v1","required":["handoff_id","handoff_time_hkt","previous_handoff_id","status","model_version","schema_version","paper_balance_hkd","settled_bets","pending_bets","new_snapshots","anomalies","files"],"files_item_required":["path","rows","sha256"]}
+{
+  "schema_version": "manifest-v2",
+  "required": [
+    "handoff_id",
+    "handoff_time_hkt",
+    "previous_handoff_id",
+    "status",
+    "export_mode",
+    "model_version",
+    "schema_version",
+    "paper_balance_hkd",
+    "settled_bets",
+    "pending_bets",
+    "snapshot_baseline_rows",
+    "snapshot_new_records",
+    "snapshot_watermark",
+    "ledger_baseline_rows",
+    "ledger_new_records",
+    "ledger_watermark",
+    "anomalies_detected",
+    "anomalies_resolved",
+    "anomalies_open",
+    "files"
+  ],
+  "files_item_required": [
+    "path",
+    "data_rows",
+    "physical_lines",
+    "sha256"
+  ],
+  "counting_rules": [
+    "data_rows excludes CSV header; for non-CSV equals physical_lines",
+    "physical_lines = newline count"
+  ]
+}

@@ -1,26 +1,26 @@
-raceNo,horseNo,horseName,market,odds,ev,tier
-1,11,精算特殊,PLA,4.3,0.6137705369511242,value
-6,1,非凡時刻,PLA,5.4,0.28234194707852844,value
-6,4,逐夢想,PLA,11,0.27176495141503154,value
-7,2,藍美驕陽,PLA,9.2,0.26478065687782726,value
-7,5,快活英雄,PLA,8.6,0.2592642773459477,value
-4,2,遨遊飛翔,PLA,11,0.24879992839367504,value
-9,3,精英雄心,PLA,8.7,0.2165671564561662,value
-2,6,加州熱浪,PLA,5.6,0.21518948762953283,value
-5,4,御登,PLA,8.4,0.20339964569695468,value
-3,4,駿夢飛凡,PLA,8.5,0.1986168709792111,value
-5,3,上浦福旺,PLA,5,0.1788059907509476,value
-6,5,勝於藍,PLA,5.1,0.14591704947797934,value
-4,5,正本無敵,PLA,4.1,0.14275358493212176,value
-9,4,極光之子,PLA,3.7,0.14043824907992053,value
-7,6,唯美動人,PLA,4.6,0.1269033406445348,value
-3,1,展雄志,WIN,17,0.1257020052386273,value
-3,3,安帝,PLA,2.9,0.12240651937401335,value
-3,5,川河耀駒,PLA,5.8,0.11762499144319104,value
-6,1,非凡時刻,WIN,15,0.11209054106252124,value
-2,2,三寶進財,WIN,21,0.0904804966340924,value
-2,1,北斗福星,PLA,2.3,0.08339409151353738,value
-7,9,北地烈馬,PLA,8.9,0.08264922611055625,value
-2,4,劍飛聲,PLA,5.4,0.08062306723450896,value
-7,3,乘數表,PLA,3.7,0.0730839762992952,value
-4,7,睿麗人生,PLA,8,0.07170905632310842,value
+raceNo,horseNo,horseName,market,odds,ev,tier,model_probability,market_probability,odds_snapshot_id,odds_timestamp,odds_source,model_version,prediction_timestamp,expected_return_convention,payout_unit,status_label
+1,11,精算特殊,PLA,4.3,0.6137705369511242,value,0.3752954737095638,0.4634739896062348,670,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+6,1,非凡時刻,PLA,5.4,0.28234194707852844,value,0.2374707309404682,0.19141327292651325,770,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+6,4,逐夢想,PLA,11,0.27176495141503154,value,0.11561499558318468,0.09011284693470031,776,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+7,2,藍美驕陽,PLA,9.2,0.26478065687782726,value,0.13747615835628557,0.10699032424889814,796,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+7,5,快活英雄,PLA,8.6,0.2592642773459477,value,0.1464260787611567,0.1279702111800063,802,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+4,2,遨遊飛翔,PLA,11,0.24879992839367504,value,0.11352726621760682,0.0783775355999741,724,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+9,3,精英雄心,PLA,8.7,0.2165671564561662,value,0.13983530533978922,0.10796273183851798,846,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+2,6,加州熱浪,PLA,5.6,0.21518948762953283,value,0.216998122790988,0.2106419001617758,684,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+5,4,御登,PLA,8.4,0.20339964569695468,value,0.1432618625829708,0.12461027025506054,752,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+3,4,駿夢飛凡,PLA,8.5,0.1986168709792111,value,0.14101374952696602,0.11549343801489968,704,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+5,3,上浦福旺,PLA,5,0.1788059907509476,value,0.2357611981501895,0.197806067486978,750,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+6,5,勝於藍,PLA,5.1,0.14591704947797934,value,0.22468961754470185,0.21269198911196432,778,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+4,5,正本無敵,PLA,4.1,0.14275358493212176,value,0.2787203865688102,0.2628276046885539,730,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+9,4,極光之子,PLA,3.7,0.14043824907992053,value,0.3082265538053839,0.28903024343779277,848,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+7,6,唯美動人,PLA,4.6,0.1269033406445348,value,0.244978987096638,0.24187873825769549,804,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+3,1,展雄志,WIN,17,0.1257020052386273,value,0.0662177650140369,0.048286685800147146,697,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+3,3,安帝,PLA,2.9,0.12240651937401335,value,0.3870367308186253,0.3751905864779397,702,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+3,5,川河耀駒,PLA,5.8,0.11762499144319104,value,0.19269396404192948,0.1807193125767404,706,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+6,1,非凡時刻,WIN,15,0.11209054106252124,value,0.07413936940416808,0.05456291129503518,769,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+2,2,三寶進財,WIN,21,0.0904804966340924,value,0.051927642696861544,0.03899215415856025,675,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+2,1,北斗福星,PLA,2.3,0.08339409151353738,value,0.4710409093537119,0.4827208032634054,674,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+7,9,北地烈馬,PLA,8.9,0.08264922611055625,value,0.12164598046186026,0.10699032424889814,810,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+2,4,劍飛聲,PLA,5.4,0.08062306723450896,value,0.20011538282120536,0.1727068008682225,680,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+7,3,乘數表,PLA,3.7,0.0730839762992952,value,0.2900226962971068,0.2909713060294474,798,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED
+4,7,睿麗人生,PLA,8,0.07170905632310842,value,0.13396363204038855,0.11394299198998976,734,2026-12-22T10:15:19.564Z,hkjc_graphql_pmPools:manual,stack-prior-0.14-0.78-2026-12-20-main,2026-12-22T18:15:20+08:00,gross_decimal_odds_including_stake; EV=model_probability*odds-1,HKD gross return per 1 HKD stake,PREVIEW_EV_UNVERIFIED

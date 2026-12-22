@@ -1,5 +1,5 @@
 correction_id,original_snapshot_record_id,corrected_at_hkt,reason,program_version,odds_raw,original_odds_value,corrected_odds_value,odds_status
-CORR-2026-12-22-999-001,AGGREGATE-119-rows,2026-12-22T18:15:00+08:00,missing_placeholder,odds-guard-2026-12-22-v1,999.0,999,,missing_placeholder
+CORR-2026-12-22-999-AGGREGATE,AGGREGATE-119-rows,2026-12-22T18:15:00+08:00,missing_placeholder,odds-guard-2026-12-22-v1,999.0,999,,missing_placeholder
 CORR-2026-12-22-999-001,265,2026-12-22T18:13:52+08:00,odds >= 999 placeholder recorded as a real quote before the odds guard,odds-guard-2026-12-22-v1,999.0,999,,missing_placeholder
 CORR-2026-12-22-999-002,266,2026-12-22T18:13:52+08:00,odds >= 999 placeholder recorded as a real quote before the odds guard,odds-guard-2026-12-22-v1,999.0,999,,missing_placeholder
 CORR-2026-12-22-999-003,267,2026-12-22T18:13:52+08:00,odds >= 999 placeholder recorded as a real quote before the odds guard,odds-guard-2026-12-22-v1,999.0,999,,missing_placeholder
