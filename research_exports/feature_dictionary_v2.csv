@@ -1,0 +1,12 @@
+feature,point_in_time
+h_winrate,"expanding, strictly before race day (draw/wt/field pre-race known)"
+h_placerate,"expanding, strictly before race day (draw/wt/field pre-race known)"
+h_last_place,"expanding, strictly before race day (draw/wt/field pre-race known)"
+h_days,"expanding, strictly before race day (draw/wt/field pre-race known)"
+h_dist_placerate,"expanding, strictly before race day (draw/wt/field pre-race known)"
+h_venue_placerate,"expanding, strictly before race day (draw/wt/field pre-race known)"
+j_winrate,"expanding, strictly before race day (draw/wt/field pre-race known)"
+t_winrate,"expanding, strictly before race day (draw/wt/field pre-race known)"
+draw_rel,"expanding, strictly before race day (draw/wt/field pre-race known)"
+wt_rel,"expanding, strictly before race day (draw/wt/field pre-race known)"
+field_size_calc,"expanding, strictly before race day (draw/wt/field pre-race known)"

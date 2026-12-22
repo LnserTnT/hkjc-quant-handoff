@@ -1,7 +1,7 @@
 {
-  "handoff_id": "2026-12-22-008",
-  "handoff_time_hkt": "2026-12-23T02:45:00+08:00",
-  "previous_handoff_id": "2026-12-22-007",
+  "handoff_id": "2026-12-22-009",
+  "handoff_time_hkt": "2026-12-23T02:50:00+08:00",
+  "previous_handoff_id": "2026-12-22-008",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -160,6 +160,24 @@
       "sha256": "1fb273be60189e7febfedd099bd608fe3cc61e84ac80715735795aeda11294b0"
     },
     {
+      "path": "research_exports/build_features_oos_v2.py",
+      "data_rows": 121,
+      "physical_lines": 121,
+      "sha256": "9ed272b6a44802570daed3a2535371e0d750ccfffaf5d6bd2696e16e983d7c45"
+    },
+    {
+      "path": "research_exports/feature_dictionary_v2.csv",
+      "data_rows": 11,
+      "physical_lines": 12,
+      "sha256": "7fd43deb259121661005829703f3925b1b64786759e3c28e21d5364d3635774d"
+    },
+    {
+      "path": "research_exports/oos_calibration_v2_2026-12-23.csv",
+      "data_rows": 18,
+      "physical_lines": 19,
+      "sha256": "bcdfc3ff083466b8d9f38891120db5367a1a878103f966d4f09db3ee0febd5eb"
+    },
+    {
       "path": "research_exports/oos_race_detail_2026-12-23.csv",
       "data_rows": 24,
       "physical_lines": 25,
@@ -172,10 +190,22 @@
       "sha256": "70f49fb4c41891bac5c4aff9badd1f540772c04c2d210d5b05289981f851e148"
     },
     {
+      "path": "research_exports/oos_report_v2_2026-12-23.md",
+      "data_rows": 43,
+      "physical_lines": 43,
+      "sha256": "bc3d3f76f91d7b8f24b7551dafd201d1e3b88df621c94b3924caced204e3f16f"
+    },
+    {
       "path": "research_exports/oos_results_2026-12-23.csv",
       "data_rows": 5,
       "physical_lines": 6,
       "sha256": "c765560d8ffb5c920dd03f68d4258cd662189e5c1c8c5f538a85c194d7e839a0"
+    },
+    {
+      "path": "research_exports/oos_results_v2_2026-12-23.csv",
+      "data_rows": 9,
+      "physical_lines": 10,
+      "sha256": "fa90bb293c009e64845b447430f8ec6766b03d4437bcd0d96f0a4eb3c76a7350"
     },
     {
       "path": "research_exports/oos_validation.py",

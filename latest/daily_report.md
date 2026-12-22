@@ -26,3 +26,11 @@
 - 每注固定 $10；獨贏/位置 EV >= +8% 先入帳；嚴格 T-5；連贏/位置Q 保守門檻不變
 - 舊 56 注唔追溯，新注分開統計；帳本 $1,134 / 已結算 56 / 待結算 0
 - 測試: bun test entryPolicy+oddsGuard 21 pass / 0 fail / 136 expect
+
+## P0 樣本外驗證 v2（歷史特徵底庫，2026-12-23）
+
+- 來源: hkjc-racing-db sqlite（112,906 行，2016-2026，9,091 場）+ tianxi-racing 原始存檔對照；兩 repo 無 LICENSE，僅內部研究
+- 測試期 2024-2025（1,683 場，訓練 <=2022，2023 緩衝）
+- 純市場 Log Loss 0.2378 / ROI -14.9%；ability-recon 0.2601 / -22.5%；Stacking 0.14/0.78 未調整 0.2398 / -12.5%
+- 三者 ROI 全負，無模型證明可盈利；win_odds 疑似最終賠率非 T-5，市場佔便宜
+- 詳見 research_exports/oos_report_v2_2026-12-23.md；feature_store_v2.csv.gz 本地保留未推送（binary）
