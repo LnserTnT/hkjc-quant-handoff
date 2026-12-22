@@ -1,1 +1,2 @@
-correction_id,original_record_id,corrected_at_hkt,reason,program_version
+correction_id,original_record_id,corrected_at_hkt,reason,program_version,detail
+CORR-2026-12-22-999-001,"odds_snapshots batch 2026-12-21/22 rows with odds_raw>=999 (119 rows)",2026-12-22T18:15:00+08:00,missing_placeholder,odds-guard-2026-12-22-v1,"119 rows had odds 999.00 placeholder recorded as ok; original 432 rows retained unmodified; correction records added in space (odds_snapshot_corrections=119); cleaned view sets odds_value=NULL EV=NULL and excludes from value group/market/pair EV/T-5 entry; per-row IDs pending read-only export layer"

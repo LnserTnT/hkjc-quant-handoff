@@ -1,7 +1,7 @@
 {
-  "handoff_id": "2026-12-22-init-001",
-  "handoff_time_hkt": "2026-12-22T18:25:00+08:00",
-  "previous_handoff_id": null,
+  "handoff_id": "2026-12-22-002",
+  "handoff_time_hkt": "2026-12-22T18:30:00+08:00",
+  "previous_handoff_id": "2026-12-22-init-001",
   "status": "READY_FOR_REVIEW",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
   "schema_version": "manifest-v1",
@@ -9,7 +9,7 @@
   "settled_bets": 56,
   "pending_bets": 0,
   "new_snapshots": 0,
-  "anomalies": 0,
+  "anomalies": 119,
   "files": [
     {
       "path": "README.md",
@@ -18,13 +18,18 @@
     },
     {
       "path": "audit/change_log.csv",
-      "rows": 2,
-      "sha256": "9a0fa8b1bbb51d38199e0635cb633ca28930e70db20ea0845a0bd22d4fbd064f"
+      "rows": 3,
+      "sha256": "89fc33bd1793c8ad020f92764e0ce6f7f89c01fdef54b1e3c3248931ddc96d37"
     },
     {
       "path": "audit/corrections.csv",
-      "rows": 1,
-      "sha256": "99db5c3f699cda5226a082e9ec1dbd70ed3b4a85bd8e003a8c9ba29f063a9f17"
+      "rows": 2,
+      "sha256": "7aa1220d1404a7d754e2c2f1efecad988ef0d84e2987554bd1e760395350b3f9"
+    },
+    {
+      "path": "audit/test_report_2026-12-22_odds_guard.md",
+      "rows": 24,
+      "sha256": "e387619f398de8df3bddddd9ff5dc48365b91aa684946f5968e20f7ff0979318"
     },
     {
       "path": "latest/daily_report.md",
