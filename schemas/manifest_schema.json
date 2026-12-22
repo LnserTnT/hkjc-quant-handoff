@@ -1,0 +1,1 @@
+{"schema_version":"manifest-v1","required":["handoff_id","handoff_time_hkt","previous_handoff_id","status","model_version","schema_version","paper_balance_hkd","settled_bets","pending_bets","new_snapshots","anomalies","files"],"files_item_required":["path","rows","sha256"]}

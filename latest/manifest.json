@@ -1,0 +1,50 @@
+{
+  "handoff_id": "2026-12-22-init-001",
+  "handoff_time_hkt": "2026-12-22T18:25:00+08:00",
+  "previous_handoff_id": null,
+  "status": "READY_FOR_REVIEW",
+  "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+  "schema_version": "manifest-v1",
+  "paper_balance_hkd": 1134,
+  "settled_bets": 56,
+  "pending_bets": 0,
+  "new_snapshots": 0,
+  "anomalies": 0,
+  "files": [
+    {
+      "path": "README.md",
+      "rows": 16,
+      "sha256": "c8951af511e9f3c7a573ce427f4af50182a537a2700be3c77fb16997a38f4fdd"
+    },
+    {
+      "path": "audit/change_log.csv",
+      "rows": 2,
+      "sha256": "9a0fa8b1bbb51d38199e0635cb633ca28930e70db20ea0845a0bd22d4fbd064f"
+    },
+    {
+      "path": "audit/corrections.csv",
+      "rows": 1,
+      "sha256": "99db5c3f699cda5226a082e9ec1dbd70ed3b4a85bd8e003a8c9ba29f063a9f17"
+    },
+    {
+      "path": "latest/daily_report.md",
+      "rows": 10,
+      "sha256": "b4e73f376d621e0a234aaa6b27bf7c30ad8c91bc9270cfdc9a853979bf6e0321"
+    },
+    {
+      "path": "schemas/ledger_schema.json",
+      "rows": 1,
+      "sha256": "c2578507911a2f0c739138cb7b01af8deeed4a5ba0b5c2261cd507921534c335"
+    },
+    {
+      "path": "schemas/manifest_schema.json",
+      "rows": 1,
+      "sha256": "eebe51908a9ceef6c0b96b13e8d6edc12573fa10d88b9f586a4400026c87e7e7"
+    },
+    {
+      "path": "schemas/odds_schema.json",
+      "rows": 1,
+      "sha256": "c371184dff6172b9dda9d823a3f27c0359c3104f369a13991796b22222543a11"
+    }
+  ]
+}

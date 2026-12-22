@@ -1,0 +1,1 @@
+{"schema_version":"ledger-v1","fields":["bet_id","race_id","horse_id","pool","stake_hkd","odds","ev","model_version","entered_at","minutes_before_off","status","dividend_per_10","profit_hkd","settled_at"],"rules":["stake: min 10, steps of 10, max 100","entry only within 5 minutes before off","balance must reconcile with ledger"]}
