@@ -1,0 +1,6 @@
+model,split,runners,log_loss,brier,roi_bets,roi_profit_hkd,roi_pct,note
+market_normalized_final_odds,train_<=2022,227,0.2216,0.0627,18,-87.0,-48.3,
+market_normalized_final_odds,test_2025,77,0.253,0.0698,6,-27.5,-45.8,
+market_normalized_final_odds,all,304,0.2296,0.0645,24,-114.5,-47.7,
+ability_v2,test_2025,0,NOT_COMPUTABLE,NOT_COMPUTABLE,0,,,no historical point-in-time features in 24-race sample
+stacking_0.14_0.78,test_2025,0,NOT_COMPUTABLE,NOT_COMPUTABLE,0,,,requires ability-v2 input; not computable on this sample

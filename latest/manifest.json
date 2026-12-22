@@ -1,9 +1,9 @@
 {
-  "handoff_id": "2026-12-22-005",
-  "handoff_time_hkt": "2026-12-22T23:59:43+08:00",
-  "previous_handoff_id": "2026-12-22-004",
+  "handoff_id": "2026-12-22-006",
+  "handoff_time_hkt": "2026-12-23T02:35:00+08:00",
+  "previous_handoff_id": "2026-12-22-005",
   "status": "READY_FOR_REVIEW",
-  "export_mode": "daily_increment_zero",
+  "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
   "guard_version": "odds-guard-2026-12-22-v1",
   "schema_version": "manifest-v2",
@@ -29,9 +29,9 @@
     },
     {
       "path": "audit/change_log.csv",
-      "data_rows": 5,
-      "physical_lines": 6,
-      "sha256": "e7b3bcb267e8c18083b0a1a6852b3bdfbfdbdc24ac78a651b0e39a9e0451122d"
+      "data_rows": 6,
+      "physical_lines": 7,
+      "sha256": "80be1f78dc4591d81b6e2a29bdea03e0a59d5c706dde7db6654c68bf8558b062"
     },
     {
       "path": "audit/corrections.csv",
@@ -152,6 +152,30 @@
       "data_rows": 21,
       "physical_lines": 21,
       "sha256": "6e6051a6bb2334e966edebb3503e74787bb2a944206b3a7415e6154e5307c01c"
+    },
+    {
+      "path": "research_exports/oos_race_detail_2026-12-23.csv",
+      "data_rows": 24,
+      "physical_lines": 25,
+      "sha256": "537e8a8270a846494174a0d2b4c0f654cfdee97bac0b44b0c58eb31343d3754b"
+    },
+    {
+      "path": "research_exports/oos_report_2026-12-23.md",
+      "data_rows": 32,
+      "physical_lines": 32,
+      "sha256": "70f49fb4c41891bac5c4aff9badd1f540772c04c2d210d5b05289981f851e148"
+    },
+    {
+      "path": "research_exports/oos_results_2026-12-23.csv",
+      "data_rows": 5,
+      "physical_lines": 6,
+      "sha256": "c765560d8ffb5c920dd03f68d4258cd662189e5c1c8c5f538a85c194d7e839a0"
+    },
+    {
+      "path": "research_exports/oos_validation.py",
+      "data_rows": 133,
+      "physical_lines": 133,
+      "sha256": "d3b5e858f3fffb0d742128c803f101802676d6b250bc59d17a66e906182797f0"
     },
     {
       "path": "schemas/ledger_schema.json",
