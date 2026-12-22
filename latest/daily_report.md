@@ -19,3 +19,8 @@
 - daily/2026-12-22/handoff-005/：零增量 odds_snapshots.csv、value_candidates.csv、anomalies.csv、ledger_delta.csv（只有表頭）、model_status.json、daily_report.md
 - 今日基準包 daily/2026-12-22/ 原始檔保留不覆寫；latest/manifest.json 與 latest/daily_report.md 更新至 005
 - 下一賽日：2026-12-23 跑馬地 9 場（18:40–22:50），T-5 入帳照舊
+
+## 暫定入帳規則生效（2026-12-23 02:31 HKT，用戶批准）
+
+- entry_policy_version: provisional_fixed10_ev8_t5_2026-12-23
+- 每注固定 $10；獨贏/位置 EV >= +8
