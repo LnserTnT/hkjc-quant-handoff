@@ -1,7 +1,7 @@
 {
-  "handoff_id": "2026-12-22-011",
-  "handoff_time_hkt": "2026-12-23T03:00:00+08:00",
-  "previous_handoff_id": "2026-12-22-010",
+  "handoff_id": "2026-12-22-012",
+  "handoff_time_hkt": "2026-12-23T03:10:00+08:00",
+  "previous_handoff_id": "2026-12-22-011",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -149,15 +149,51 @@
     },
     {
       "path": "latest/daily_report.md",
-      "data_rows": 52,
-      "physical_lines": 52,
-      "sha256": "f6b372ad1084314695eeea120da217c2a83b817e0216571603118f51b6d06a9d"
+      "data_rows": 60,
+      "physical_lines": 60,
+      "sha256": "8472feb450dfab8a2347ac8ce4007d2172ac32c68f43714f8469cfbddc9abdb9"
     },
     {
       "path": "latest/model_status.json",
       "data_rows": 9,
       "physical_lines": 9,
       "sha256": "1fb273be60189e7febfedd099bd608fe3cc61e84ac80715735795aeda11294b0"
+    },
+    {
+      "path": "research_exports/backtest_filters_2026-12-23.csv",
+      "data_rows": 85,
+      "physical_lines": 86,
+      "sha256": "45fa9500978dbe7a24ec5cbdca59ab85465a9550cba0dcf65bbfc4f978b09327"
+    },
+    {
+      "path": "research_exports/backtest_iteration.py",
+      "data_rows": 133,
+      "physical_lines": 133,
+      "sha256": "6d1608bf486aadfec28e296d7f1aa073904448252dc55e3be721909afeb71c86"
+    },
+    {
+      "path": "research_exports/backtest_iteration_2026-12-23.md",
+      "data_rows": 41,
+      "physical_lines": 41,
+      "sha256": "f64434e3e5cc62baad469f113cee3cdacfbd1171c3d0b16e447016c42554d3f0"
+    },
+    {
+      "path": "research_exports/backtest_place_2026-12-23.csv",
+      "data_rows": 6,
+      "physical_lines": 7,
+      "sha256": "a156d3203f73bb822b8ff38e3be8effb45607dd71da853be860b16388b3b0ced"
+    },
+    {
+      "path": "research_exports/backtest_rolling_2026-12-23.csv",
+      "data_rows": 21,
+      "physical_lines": 22,
+      "sha256": "ddbcba21c36d6716df192e42a96ce8fa546df5207b165646cb6378b0e5831338"
+    },
+    {
+      "path": "research_exports/backtest_slim_2026-12-23.csv",
+      "data_rows": 24,
+      "physical_lines": 25,
+      "sha256": "cffe26cbf1c3c055c09596f36b88b0756a6f7b0319e83702a25cc7f15407f158"
     },
     {
       "path": "research_exports/build_features_oos_v2.py",

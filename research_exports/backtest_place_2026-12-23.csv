@@ -1,0 +1,7 @@
+period,strategy,n,hit,roi,missing_place_div
+train,top1 place bet,5706,0.6118121275849983,,0
+train,p_place>0.5,9436,0.5901865197117423,,0
+train,p_place>0.6,5786,0.6429312132734186,,0
+test,top1 place bet,1683,0.6173499702911468,,0
+test,p_place>0.5,2642,0.5938682816048448,,0
+test,p_place>0.6,1594,0.651819322459222,,0

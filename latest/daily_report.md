@@ -50,3 +50,11 @@
 - EV 警告: 先驗版 EV>0.30 候選 ROI -80.1%，高 EV 主要係被高估冷門
 - T-5 驗證模板已試跑成功（1,683 場），50/100 場真快照即可用
 - 詳見 research_exports/deep_analysis_2026-12-23.md
+
+## Backtest 迭代（2026-12-23，有紀律時間分割）
+
+- 無任何方向做到正 ROI
+- 估計版/純市場 EV>=+8% 候選 0 注；先驗版 EV>=8% 測試期 4,561 注 ROI -41.0%，門檻愈高愈差
+- 高機會率全買最接近打和（-14.9%），本質買熱門食抽水
+- 特徵精簡 slim4 接近 full，ROI 無改善；位置池 NOT_COMPUTABLE；滾動窗口校準改善穩定但 ROI 每年全負
+- 詳見 research_exports/backtest_iteration_2026-12-23.md
