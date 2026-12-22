@@ -1,7 +1,7 @@
 {
-  "handoff_id": "2026-12-22-007",
-  "handoff_time_hkt": "2026-12-23T02:40:00+08:00",
-  "previous_handoff_id": "2026-12-22-006",
+  "handoff_id": "2026-12-22-008",
+  "handoff_time_hkt": "2026-12-23T02:45:00+08:00",
+  "previous_handoff_id": "2026-12-22-007",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -29,9 +29,9 @@
     },
     {
       "path": "audit/change_log.csv",
-      "data_rows": 6,
-      "physical_lines": 7,
-      "sha256": "80be1f78dc4591d81b6e2a29bdea03e0a59d5c706dde7db6654c68bf8558b062"
+      "data_rows": 7,
+      "physical_lines": 8,
+      "sha256": "480d5b56745eb360e78bc1238c2cd11363c5858b2a147fa94c8b1af288090854"
     },
     {
       "path": "audit/corrections.csv",
@@ -149,9 +149,15 @@
     },
     {
       "path": "latest/daily_report.md",
-      "data_rows": 21,
-      "physical_lines": 21,
-      "sha256": "6e6051a6bb2334e966edebb3503e74787bb2a944206b3a7415e6154e5307c01c"
+      "data_rows": 28,
+      "physical_lines": 28,
+      "sha256": "354713bae07884c8ecafe72916a2ae6d03b451791790a78de2fcdd9da76f23ce"
+    },
+    {
+      "path": "latest/model_status.json",
+      "data_rows": 9,
+      "physical_lines": 9,
+      "sha256": "1fb273be60189e7febfedd099bd608fe3cc61e84ac80715735795aeda11294b0"
     },
     {
       "path": "research_exports/oos_race_detail_2026-12-23.csv",

@@ -1,0 +1,9 @@
+{
+  "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+  "entry_policy_version": "provisional_fixed10_ev8_t5_2026-12-23",
+  "entry_policy_effective_from_hkt": "2026-12-23T02:31:00+08:00",
+  "approved_by": "user",
+  "rules": {"fixed_stake_hkd": 10, "value_ev_threshold": 0.08, "entry_window": "strict T-5 (5 minutes before off to off)", "pair_conservative_ev_threshold": 0.15, "pair_guards_unchanged": true},
+  "legacy_ledger": {"bets": 56, "balance_hkd": 1134, "pending": 0, "retroactive_changes": "none"},
+  "coefficients_adjusted": false
+}
