@@ -1,7 +1,7 @@
 {
-  "handoff_id": "2026-12-22-013",
-  "handoff_time_hkt": "2026-12-23T03:15:00+08:00",
-  "previous_handoff_id": "2026-12-22-012",
+  "handoff_id": "2026-12-22-014",
+  "handoff_time_hkt": "2026-12-23T03:25:00+08:00",
+  "previous_handoff_id": "2026-12-22-013",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -149,9 +149,9 @@
     },
     {
       "path": "latest/daily_report.md",
-      "data_rows": 68,
-      "physical_lines": 68,
-      "sha256": "0f100fa07f63b55d1baefa5b4df4681f687402c106b120ce0a376ef31e50d26c"
+      "data_rows": 75,
+      "physical_lines": 75,
+      "sha256": "ea61e3d8c0440c9cdfc04dfb5ad75ac87a6407ccbb452f7f15cb538a87026b45"
     },
     {
       "path": "latest/model_status.json",
@@ -286,6 +286,24 @@
       "sha256": "4a9225329e68238241bc99ff5b8a850b9180c584a41f469d962a653cd1ce3ff1"
     },
     {
+      "path": "research_exports/hypothesis_round3_2026-12-23.csv",
+      "data_rows": 124,
+      "physical_lines": 125,
+      "sha256": "b0def1cac3e76c1ca7158e6042d5c3862e0c6e5f0ec3c2ff96915141a9f7eb38"
+    },
+    {
+      "path": "research_exports/hypothesis_round3_lone_front_yearly_2026-12-23.csv",
+      "data_rows": 20,
+      "physical_lines": 21,
+      "sha256": "929a2f1a8036a1f8a5fdbe9342bb91e4cb3490b8f7962046e418f9be1bf9e3db"
+    },
+    {
+      "path": "research_exports/hypothesis_round3_robustness_2026-12-23.csv",
+      "data_rows": 24,
+      "physical_lines": 25,
+      "sha256": "1f8f1cfb86193f0ad26db5994939354a44dcfa2b40d694c39875832fcd18bb0d"
+    },
+    {
       "path": "research_exports/hypothesis_tests.py",
       "data_rows": 119,
       "physical_lines": 119,
@@ -296,6 +314,18 @@
       "data_rows": 46,
       "physical_lines": 46,
       "sha256": "0e1184f8151bde1e93f51504b351770e784a695f32a2067051e847bd8560e014"
+    },
+    {
+      "path": "research_exports/hypothesis_tests_round3.py",
+      "data_rows": 167,
+      "physical_lines": 167,
+      "sha256": "206ebdc0110d4e6a305b91675f77b1f3f9ef578354acbda046db88e77eb646eb"
+    },
+    {
+      "path": "research_exports/hypothesis_tests_round3_2026-12-23.md",
+      "data_rows": 99,
+      "physical_lines": 99,
+      "sha256": "63a551d824efbef3230d0a56ae152caedc0b2c56db5db97c8041fbad040adbf9"
     },
     {
       "path": "research_exports/oos_calibration_v2_2026-12-23.csv",
