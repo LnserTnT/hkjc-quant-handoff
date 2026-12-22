@@ -1,7 +1,7 @@
 {
-  "handoff_id": "2026-12-22-010",
-  "handoff_time_hkt": "2026-12-23T02:55:00+08:00",
-  "previous_handoff_id": "2026-12-22-009",
+  "handoff_id": "2026-12-22-011",
+  "handoff_time_hkt": "2026-12-23T03:00:00+08:00",
+  "previous_handoff_id": "2026-12-22-010",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -149,9 +149,9 @@
     },
     {
       "path": "latest/daily_report.md",
-      "data_rows": 43,
-      "physical_lines": 43,
-      "sha256": "2e73d3d4e5377f4e50985a866fdbb36018033c34533a02ca52703e38a1ad2e5d"
+      "data_rows": 52,
+      "physical_lines": 52,
+      "sha256": "f6b372ad1084314695eeea120da217c2a83b817e0216571603118f51b6d06a9d"
     },
     {
       "path": "latest/model_status.json",
@@ -188,6 +188,42 @@
       "data_rows": 12,
       "physical_lines": 13,
       "sha256": "3cc3ebaf95b11c24d7ceefefa5c4359f217ba27994c83b391102851a20b3ffec"
+    },
+    {
+      "path": "research_exports/deep_ablation_2026-12-23.csv",
+      "data_rows": 11,
+      "physical_lines": 12,
+      "sha256": "68461eae276f6b5bb3e80b4f124aa3d7ab73b269596e5427fe9a8f79cb30bd17"
+    },
+    {
+      "path": "research_exports/deep_analysis.py",
+      "data_rows": 122,
+      "physical_lines": 122,
+      "sha256": "a5d4975a2147f1f102a441780fbd4d368f712e6947b95dbd77e07da73f25677a"
+    },
+    {
+      "path": "research_exports/deep_analysis_2026-12-23.md",
+      "data_rows": 55,
+      "physical_lines": 55,
+      "sha256": "b03e9cdc4ec47864f35963de62a0e61c23d77de82fe7ab677e063d19174908c5"
+    },
+    {
+      "path": "research_exports/deep_grouped_2026-12-23.csv",
+      "data_rows": 100,
+      "physical_lines": 101,
+      "sha256": "f7ea459e51d07bbd894e03d7acc21919bbcb255c5749ee7187359b753130cdc6"
+    },
+    {
+      "path": "research_exports/deep_highprob_calibration_2026-12-23.csv",
+      "data_rows": 96,
+      "physical_lines": 97,
+      "sha256": "be929cf8f5cc4f05b6ba49047f6ec4fe4be99b816ce23a69638b799a0335e25d"
+    },
+    {
+      "path": "research_exports/deep_single_feature_2026-12-23.csv",
+      "data_rows": 11,
+      "physical_lines": 12,
+      "sha256": "b1901adb51030de416f2a51d5b21e0ea5d4df2139cfa1199b684264b8c4377d8"
     },
     {
       "path": "research_exports/estimate_stacking_coefficients.py",
@@ -242,6 +278,30 @@
       "data_rows": 133,
       "physical_lines": 133,
       "sha256": "d3b5e858f3fffb0d742128c803f101802676d6b250bc59d17a66e906182797f0"
+    },
+    {
+      "path": "research_exports/t5_template_trial_2026-12-23_calibration.csv",
+      "data_rows": 36,
+      "physical_lines": 37,
+      "sha256": "b17716846cfc7b540f82c8719e284d4f4f6f88398c9fc451d8396507231b58c8"
+    },
+    {
+      "path": "research_exports/t5_template_trial_2026-12-23_ev_groups.csv",
+      "data_rows": 6,
+      "physical_lines": 7,
+      "sha256": "9f69af414bc3c59e8165a6e28b41885616246608e5314064873f343b67f5b990"
+    },
+    {
+      "path": "research_exports/t5_template_trial_2026-12-23_metrics.csv",
+      "data_rows": 4,
+      "physical_lines": 5,
+      "sha256": "b47da76829cf52c9945c0b61b80a6cb650ea41baf9a7aabce501c8d3aa5ac5f0"
+    },
+    {
+      "path": "research_exports/t5_validation_template.py",
+      "data_rows": 74,
+      "physical_lines": 74,
+      "sha256": "dd8f343619b064543f06fdbfb53c3068f9160f843d4318a3cdd7c27f6a46725f"
     },
     {
       "path": "schemas/ledger_schema.json",

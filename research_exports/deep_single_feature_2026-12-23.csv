@@ -1,0 +1,12 @@
+only_feature,train_<=2022_logloss,test_2024_2025_logloss
+h_last_place,0.2705,0.2683
+h_venue_placerate,0.275,0.2726
+j_winrate,0.2696,0.2734
+h_placerate,0.2773,0.2753
+h_dist_placerate,0.277,0.2753
+h_winrate,0.2795,0.2794
+draw_rel,0.2815,0.281
+wt_rel,0.2817,0.2813
+h_days,0.2829,0.2822
+t_winrate,0.28,0.2824
+field_size_calc,0.283,0.2824
