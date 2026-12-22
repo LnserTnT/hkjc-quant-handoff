@@ -1,0 +1,1 @@
+id,raceId,meetingDate,venueCode,raceNo,horseId,horseNo,horseName,pool,oddsRaw,oddsValue,oddsStatus,oddsTimestamp,scheduledOffTime,timeToOffSeconds,snapshotBucket,snapshotSource,dataStatus,modelVersion,isCorrected
