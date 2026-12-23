@@ -1,0 +1,17 @@
+feature,beta
+h_winrate,0.0684
+h_placerate,-0.1901
+h_last_place,0.2439
+h_days,0.0099
+h_dist_placerate,0.055
+h_venue_placerate,0.1766
+draw_rel,-0.1204
+wt_rel,-0.0014
+h_early,0.0842
+h_late,-0.2685
+h_speed,0.1829
+j30,-0.0361
+j90,0.3472
+t30,0.0332
+t90,0.0615
+draw_hist,0.1076

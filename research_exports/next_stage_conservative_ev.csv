@@ -1,0 +1,37 @@
+period,filter,n,hit,roi
+train<=2022,EV>=8%,15780,0.0084,-0.4306
+train<=2022,EV>=20%,9046,0.0053,-0.4546
+train<=2022,EVlower z1.0 Neff50 >=0%,0,,
+train<=2022,EVlower z1.0 Neff50 >=8%,0,,
+train<=2022,EVlower z1.0 Neff100 >=0%,0,,
+train<=2022,EVlower z1.0 Neff100 >=8%,0,,
+train<=2022,EVlower z1.64 Neff100 >=0%,0,,
+train<=2022,EVlower z1.64 Neff100 >=8%,0,,
+train<=2022,EVlower z1.0 Neff25 >=0%,0,,
+train<=2022,EVlower z1.0 Neff25 >=8%,0,,
+train<=2022,EVlower haircut10% >=0%,13665,0.0069,-0.4523
+train<=2022,EVlower haircut10% >=8%,9046,0.0053,-0.4546
+train<=2022,EVlower haircut20% >=0%,7081,0.0047,-0.4497
+train<=2022,EVlower haircut20% >=8%,4121,0.0036,-0.446
+train<=2022,EVlower haircut30% >=0%,2407,0.0029,-0.4588
+train<=2022,EVlower haircut30% >=8%,924,0.0,-1.0
+train<=2022,EVlower haircut50% >=0%,7,0.0,-1.0
+train<=2022,EVlower haircut50% >=8%,2,0.0,-1.0
+test2024-25,EV>=8%,4561,0.0105,-0.4102
+test2024-25,EV>=20%,2355,0.0042,-0.6454
+test2024-25,EVlower z1.0 Neff50 >=0%,0,,
+test2024-25,EVlower z1.0 Neff50 >=8%,0,,
+test2024-25,EVlower z1.0 Neff100 >=0%,0,,
+test2024-25,EVlower z1.0 Neff100 >=8%,0,,
+test2024-25,EVlower z1.64 Neff100 >=0%,0,,
+test2024-25,EVlower z1.64 Neff100 >=8%,0,,
+test2024-25,EVlower z1.0 Neff25 >=0%,0,,
+test2024-25,EVlower z1.0 Neff25 >=8%,0,,
+test2024-25,EVlower haircut10% >=0%,3923,0.0082,-0.4815
+test2024-25,EVlower haircut10% >=8%,2355,0.0042,-0.6454
+test2024-25,EVlower haircut20% >=0%,1672,0.0036,-0.6944
+test2024-25,EVlower haircut20% >=8%,729,0.0014,-0.8754
+test2024-25,EVlower haircut30% >=0%,271,0.0,-1.0
+test2024-25,EVlower haircut30% >=8%,48,0.0,-1.0
+test2024-25,EVlower haircut50% >=0%,0,,
+test2024-25,EVlower haircut50% >=8%,0,,

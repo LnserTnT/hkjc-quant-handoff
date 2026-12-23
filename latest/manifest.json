@@ -1,7 +1,7 @@
 {
-  "handoff_id": "2026-12-22-014",
-  "handoff_time_hkt": "2026-12-23T03:25:00+08:00",
-  "previous_handoff_id": "2026-12-22-013",
+  "handoff_id": "2026-12-22-015",
+  "handoff_time_hkt": "2026-12-23T18:35:00+08:00",
+  "previous_handoff_id": "2026-12-22-014",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -149,9 +149,9 @@
     },
     {
       "path": "latest/daily_report.md",
-      "data_rows": 75,
-      "physical_lines": 75,
-      "sha256": "ea61e3d8c0440c9cdfc04dfb5ad75ac87a6407ccbb452f7f15cb538a87026b45"
+      "data_rows": 83,
+      "physical_lines": 83,
+      "sha256": "56a6eb995685e98753bdf779a1a1229f657bdb59639289979081bca9ed11bf76"
     },
     {
       "path": "latest/model_status.json",
@@ -326,6 +326,48 @@
       "data_rows": 99,
       "physical_lines": 99,
       "sha256": "63a551d824efbef3230d0a56ae152caedc0b2c56db5db97c8041fbad040adbf9"
+    },
+    {
+      "path": "research_exports/next_stage.py",
+      "data_rows": 160,
+      "physical_lines": 160,
+      "sha256": "d91f501680baa59ac4f3dee3a77aa37834dd458fbc8de7b21f2be5a03c63572a"
+    },
+    {
+      "path": "research_exports/next_stage_2026-12-23.md",
+      "data_rows": 81,
+      "physical_lines": 81,
+      "sha256": "3e116ecf38296ec427b132ef5ef78bd608f923fcf3f7e0e89a56f9bd8b2777e2"
+    },
+    {
+      "path": "research_exports/next_stage_conservative_ev.csv",
+      "data_rows": 36,
+      "physical_lines": 37,
+      "sha256": "88514345d5673f91ab7b80247fca5137f4f52d6d2d911a9749d3987d538100e6"
+    },
+    {
+      "path": "research_exports/next_stage_fundamental_coefs.csv",
+      "data_rows": 16,
+      "physical_lines": 17,
+      "sha256": "ea0a12ff9bcd36d14d2615100db5a5a8f01c33fdd0928e2e43facf2683f2da0e"
+    },
+    {
+      "path": "research_exports/next_stage_fundamental_rebuild.csv",
+      "data_rows": 10,
+      "physical_lines": 11,
+      "sha256": "8df2344ac749c932694457ce45f238a2955ccf6932377a5dc46b50cdcc742f69"
+    },
+    {
+      "path": "research_exports/next_stage_lone_front_bootstrap.csv",
+      "data_rows": 5,
+      "physical_lines": 6,
+      "sha256": "c71c0541e47bdd429935a91abf05f5ce966006517b1578afd65dd4202758f4c9"
+    },
+    {
+      "path": "research_exports/next_stage_lone_front_yearly.csv",
+      "data_rows": 60,
+      "physical_lines": 61,
+      "sha256": "d93b9fcf7b39e7362eac7766a5325d623c080992d2316840d1456dcab953d10d"
     },
     {
       "path": "research_exports/oos_calibration_v2_2026-12-23.csv",
