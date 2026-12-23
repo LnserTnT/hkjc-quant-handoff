@@ -1,9 +1,64 @@
 {
+  "date": "2026-12-23",
+  "handoff_id": "2026-12-23-001",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
-  "entry_policy_version": "provisional_fixed10_ev8_t5_2026-12-23",
-  "entry_policy_effective_from_hkt": "2026-12-23T02:31:00+08:00",
-  "approved_by": "user",
-  "rules": {"fixed_stake_hkd": 10, "value_ev_threshold": 0.08, "entry_window": "strict T-5 (5 minutes before off to off)", "pair_conservative_ev_threshold": 0.15, "pair_guards_unchanged": true},
-  "legacy_ledger": {"bets": 56, "balance_hkd": 1134, "pending": 0, "retroactive_changes": "none"},
-  "coefficients_adjusted": false
+  "guard_version": "odds-guard-2026-12-22-v1",
+  "entry_policy": {
+    "effectiveAt": "2026-12-23T02:31:00+08:00",
+    "fixedStake": 10,
+    "pairConservativeEvThreshold": 0.15,
+    "provisional": true,
+    "valueEvThreshold": 0.08,
+    "version": "provisional_fixed10_ev8_t5_2026-12-23",
+    "windowEarlyMin": 5,
+    "windowLateMin": 0
+  },
+  "shadow_model": {
+    "beta1": -0.0652,
+    "beta2": 1.0861,
+    "formalBeta1": 0.14,
+    "formalBeta2": 0.78,
+    "formalVersion": "stack-prior-0.14-0.78-2026-12-20-main",
+    "recordOnly": true,
+    "version": "shadow-estimated-2026-12-23"
+  },
+  "bankroll": {
+    "available": 954.5,
+    "balance": 954.5,
+    "pendingCount": 0,
+    "pendingStake": 0,
+    "settledCount": 82,
+    "starting": 1000,
+    "totalProfit": -45.5,
+    "voidCount": 0,
+    "wonCount": 10
+  },
+  "snapshots_new": 25344,
+  "snapshots_total_watermark": 26208,
+  "snapshots_by_bucket_new": {
+    "T-10": 1008,
+    "T-30": 2016,
+    "T-5": 696,
+    "T-60": 2544,
+    "other": 19080
+  },
+  "snapshots_by_status_new": {
+    "ok": 25344
+  },
+  "corrections_total": 119,
+  "anomalies_new": 0,
+  "bets_new": 26,
+  "bets_new_won": 2,
+  "bets_new_profit_hkd": -179.5,
+  "bets_by_pool_new": {
+    "PLA": 23,
+    "WIN": 3
+  },
+  "shadow_races": 9,
+  "shadow_mean_log_loss": {
+    "formal": 2.07579086594134,
+    "market": 2.023204705289998,
+    "shadow": 2.0091435986948842
+  },
+  "note": "Paper only, unverified; high hit rate is not profitability. Shadow/lone-front record-only, does not change entry."
 }
