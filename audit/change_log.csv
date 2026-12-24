@@ -7,3 +7,5 @@ timestamp_hkt,change,reason,by
 2026-12-23T02:35:00+08:00,handoff 006 P0 OOS framework,P1 provisional rules pending user approval not yet effective,Muse
 2026-12-23T02:31:00+08:00,provisional entry policy effective fixed10 EV8 T5,user approved
 2026-12-23T23:59:38+08:00,handoff 2026-12-23-001 daily increment,scheduled daily handoff snapshots 25344 bets 26 anomalies 0 balance 954.5,Muse
+2026-12-24T23:58:28+08:00,handoff 2026-12-24-001 daily increment,scheduled daily handoff snapshots 294 bets 0 anomalies 0 balance 954.5,Muse
+2026-12-25T07:35:41+08:00,handoff 2026-12-25-001 daily increment zero since previous package,scheduled daily handoff snapshots 0 new bets 0 anomalies 0 plus unpushed 2026-12-24 package 294 snapshots balance 954.5,Muse

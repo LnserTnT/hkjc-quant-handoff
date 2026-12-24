@@ -1,40 +1,29 @@
-# 交接報告 2026-12-23（handoff 2026-12-23-001）
+# 交接報告 2026-12-25（handoff 2026-12-25-001）
 
-狀態：READY_FOR_REVIEW（每日自動交接，2026-12-23 跑馬地賽日增量）
-上一 handoff：2026-12-22-015；watermark 起點：快照 864、投注 56
+狀態：READY_FOR_REVIEW（每日交接；相對上一包 2026-12-24-001 為零增量，今次推送同時補推未推送嘅 12-24 包）
+上一 handoff：2026-12-24-001；上一已推送 handoff：2026-12-23-001；watermark 起點（已推送）：快照 26208、投注 82
 
 ## 本次增量
-- 新增快照：25,344 行（id 865–26208，全部 2026-12-23 跑馬地 WIN/PLA 各 12,672 行；bucket：other 19,080、T-60 2,544、T-30 2,016、T-10 1,008、T-5 696）
-- 新增投注：26 注（id 57–82，全部 provisional_fixed10_ev8_t5_2026-12-23、每注固定 $10、嚴格 T-5 內入帳；PLA 23 注、WIN 3 注；2 贏 24 輸，盈虧 $-179.50）
-- 新增異常：0（修正紀錄仍為已知 119 筆，全部 missing_placeholder、修正值 null；本次快照 oddsStatus 全部 ok）
+- 相對上一包（2026-12-24-001）新增快照：0 行；新增投注：0 注；新增異常：0
+- 相對已推送 watermark 新增快照：294 行（id 26209–26502，全部 2026-12-26 沙田 R1–R11、WIN/PLA 各 147 行，bucket 全部 other，擷取時間 2026-12-24T04:00:57.504Z）；呢批已喺 daily/2026-12-24/odds_snapshots.csv，唔重複放入 12-25 包，今次推送一併補推 12-24 包檔案
+- 賠率狀態：294 行全部 oddsStatus=missing、oddsRaw/oddsValue 均為 null（12-26 賽事賠率擷取時未開出，守衛正確標記缺失，不入 EV、不入價值組、不入帳；不是 999 佔位異常）
 - 紙上帳戶：結餘 $954.50、可用 $954.50、已結算 82 注（10 贏 72 輸）、待結算 0；總盈虧 $-45.50（樣本仍細，未證明可盈利）
 - 主力模型：stack-prior-0.14-0.78-2026-12-20-main（文獻先驗，未驗證）；賠率守衛：odds-guard-2026-12-22-v1，版本無變動
+- 影子記錄：exportHandoff 回傳 9 場為已匯出嘅 2026-12-23 同一批（id 60,62,65,68,71,74,76,77,78），無新增，不重複匯出
 
 ## 品質檢查（全部通過）
-- snapshot ids unique & contiguous increment：PASS（25344 rows id 865-26208）
+- snapshot ids unique & contiguous increment vs pushed watermark：PASS（294 rows id 26209-26502; daily/2026-12-24 csv ids match export exactly）
 - no oddsValue >=999 or <=0：PASS（violations 0）
 - oddsRaw>=999 => missing_placeholder & oddsValue null：PASS（violations 0; raw>=999 total 0）
-- invalid odds not in EV (all new bets valid odds)：PASS（26 bets）
-- bets entered before off, strict T-5：PASS（minutesBeforeOff 0.1-4.1）
-- bets fixed $10 & EV>=+8%：PASS（min EV 8.0014%）
-- modelVersion unchanged：PASS（stack-prior-0.14-0.78-2026-12-20-main）
-- guardVersion unchanged：PASS（odds-guard-2026-12-22-v1）
-- bankroll reconciles：PASS（1134 + (-179.5) = 954.5; settled 82）
-- corrections unchanged 119 resolved：PASS（119）
-
-## T-5 影子對照（9 場，只記錄不改入帳）
-- 平均 Log Loss（越低越準）：正式 2.0758、純市場 2.0232、影子估計版 2.0091；9 場樣本極細，不作結論
-- 影子 EV>=+8% 假設入帳：0 匹（shadowWouldEnter 全場合計 0）
-- 獨一前領：R5 11 號（frontCount=1），該場頭馬 6 號，未命中；其餘場次 frontCount：R1=0、R2=0、R3=0、R4=0、R5=1、R6=2、R7=2、R8=0、R9=0
-- 逐匹明細見 daily/2026-12-23/shadow_records.csv（108 行）
+- invalid/missing odds carry null oddsValue (never enter EV)：PASS（294 missing-odds rows, all oddsValue null）
+- invalid odds not in EV / bets entered before off：PASS（0 new bets）
+- modelVersion / guardVersion unchanged：PASS
+- bankroll reconciles with ledger counts：PASS（balance 954.5; settled 82; pending 0）
+- corrections unchanged 119 resolved, all missing_placeholder with corrected value null：PASS
+- next watermarks after successful push：snap 26502 bet 82
 
 ## 本包內容
-- daily/2026-12-23/：daily_report.md、odds_snapshots.csv、value_candidates.csv（26 注已入帳候選）、anomalies.csv（零新增，只有表頭）、ledger_delta.csv、model_status.json、shadow_records.csv
+- daily/2026-12-25/：daily_report.md、odds_snapshots.csv（零增量，只有表頭）、value_candidates.csv（表頭）、anomalies.csv（表頭）、ledger_delta.csv（表頭）、model_status.json
+- 今次推送同時包括 daily/2026-12-24/ 六檔（上一包未推送，避免缺口）
 - latest/manifest.json、latest/daily_report.md、latest/model_status.json、audit/checksums.sha256、audit/change_log.csv 已更新；原始舊檔不覆寫，audit/corrections.csv 無新增
-- 匯出方式：exportHandoff 唯讀分頁（sinceSnapshotId=864、sinceBetId=56，6 頁攞齊），未呼叫 refresh，未改模型/T-5/注碼/帳本
-
-## 推送分檔說明（odds_snapshots）
-- 完整 odds_snapshots.csv（25,344 行，SHA-256 478e6f5e1cfa8e6f179061694246bd357d9834f4d533e8a7a482ee92cb46c3ea）因 GitHub MCP push 單次請求上限（HTTP 413，單檔 5.4MB 已實測被拒）未能原檔推送，保留本地。
-- repo 內改放 4 個 part 檔（各含表頭）：odds_snapshots_part01.csv（6,336 行，id 865–7200）、odds_snapshots_part02.csv（6,336 行，id 7201–13536）、odds_snapshots_part03.csv（6,336 行，id 13537–19872）、odds_snapshots_part04.csv（6,336 行，id 19873–26208）。
-- 合併方式：保留 part01 表頭，依序接上 part02–04 去表頭內容，即還原完整檔（已驗證逐行一致）。
-- manifest/checksums 只列 repo 內實際存在的 part 檔；完整檔雜湊如上。
+- 匯出方式：exportHandoff 唯讀（sinceSnapshotId=26208、sinceBetId=82，一頁攞齊，hasMore 皆 false），未呼叫 refresh，未改模型/T-5/注碼/帳本

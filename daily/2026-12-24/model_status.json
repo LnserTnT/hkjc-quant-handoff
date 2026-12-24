@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-24",
+  "handoff_id": "2026-12-24-001",
+  "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+  "guard_version": "odds-guard-2026-12-22-v1",
+  "entry_policy": {
+    "effectiveAt": "2026-12-23T02:31:00+08:00",
+    "fixedStake": 10,
+    "pairConservativeEvThreshold": 0.15,
+    "provisional": true,
+    "valueEvThreshold": 0.08,
+    "version": "provisional_fixed10_ev8_t5_2026-12-23",
+    "windowEarlyMin": 5,
+    "windowLateMin": 0
+  },
+  "shadow_model": {
+    "beta1": -0.0652,
+    "beta2": 1.0861,
+    "formalBeta1": 0.14,
+    "formalBeta2": 0.78,
+    "formalVersion": "stack-prior-0.14-0.78-2026-12-20-main",
+    "recordOnly": true,
+    "version": "shadow-estimated-2026-12-23"
+  },
+  "bankroll": {
+    "available": 954.5,
+    "balance": 954.5,
+    "pendingCount": 0,
+    "pendingStake": 0,
+    "settledCount": 82,
+    "starting": 1000,
+    "totalProfit": -45.5,
+    "voidCount": 0,
+    "wonCount": 10
+  },
+  "snapshots_new": 294,
+  "snapshots_total_watermark": 26502,
+  "snapshots_by_bucket_new": {
+    "other": 294
+  },
+  "snapshots_by_status_new": {
+    "missing": 294
+  },
+  "snapshots_by_pool_new": {
+    "WIN": 147,
+    "PLA": 147
+  },
+  "snapshots_meeting_new": "2026-12-26 ST (Sha Tin) R1-R11, odds not yet opened at capture",
+  "corrections_total": 119,
+  "anomalies_new": 0,
+  "bets_new": 0,
+  "bets_new_won": 0,
+  "bets_new_profit_hkd": 0,
+  "bets_by_pool_new": {},
+  "shadow_races": 9,
+  "shadow_note": "9 shadow races are the already-exported 2026-12-23 set (ids 60,62,65,68,71,74,76,77,78); no new shadow records this increment, not re-exported.",
+  "note": "Paper only, unverified; high hit rate is not profitability. Shadow/lone-front record-only, does not change entry."
+}

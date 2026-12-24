@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "handoff_id": "2026-12-23-001",
+  "date": "2026-12-25",
+  "handoff_id": "2026-12-25-001",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
   "guard_version": "odds-guard-2026-12-22-v1",
   "entry_policy": {
@@ -33,32 +33,17 @@
     "voidCount": 0,
     "wonCount": 10
   },
-  "snapshots_new": 25344,
-  "snapshots_total_watermark": 26208,
-  "snapshots_by_bucket_new": {
-    "T-10": 1008,
-    "T-30": 2016,
-    "T-5": 696,
-    "T-60": 2544,
-    "other": 19080
-  },
-  "snapshots_by_status_new": {
-    "ok": 25344
-  },
+  "snapshots_new_since_previous_package": 0,
+  "snapshots_new_since_last_pushed_watermark": 294,
+  "snapshots_total_watermark": 26502,
+  "snapshots_note": "294 rows id 26209-26502 are in daily/2026-12-24 (built in handoff 2026-12-24-001, not yet pushed; included in this push). No rows beyond id 26502 at export time 2026-12-25 morning HKT, so daily/2026-12-25 odds file is header-only zero increment.",
   "corrections_total": 119,
   "anomalies_new": 0,
-  "bets_new": 26,
-  "bets_new_won": 2,
-  "bets_new_profit_hkd": -179.5,
-  "bets_by_pool_new": {
-    "PLA": 23,
-    "WIN": 3
-  },
+  "bets_new": 0,
+  "bets_new_won": 0,
+  "bets_new_profit_hkd": 0,
+  "bets_by_pool_new": {},
   "shadow_races": 9,
-  "shadow_mean_log_loss": {
-    "formal": 2.07579086594134,
-    "market": 2.023204705289998,
-    "shadow": 2.0091435986948842
-  },
+  "shadow_note": "9 shadow races are the already-exported 2026-12-23 set (ids 60,62,65,68,71,74,76,77,78); no new shadow records, not re-exported.",
   "note": "Paper only, unverified; high hit rate is not profitability. Shadow/lone-front record-only, does not change entry."
 }
