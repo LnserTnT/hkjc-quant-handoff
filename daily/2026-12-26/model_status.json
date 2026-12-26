@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-26",
+  "handoff_id": "2026-12-26-001",
+  "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+  "guard_version": "odds-guard-2026-12-22-v1",
+  "entry_policy": {
+    "effectiveAt": "2026-12-23T02:31:00+08:00",
+    "fixedStake": 10,
+    "pairConservativeEvThreshold": 0.15,
+    "provisional": true,
+    "valueEvThreshold": 0.08,
+    "version": "provisional_fixed10_ev8_t5_2026-12-23",
+    "windowEarlyMin": 5,
+    "windowLateMin": 0
+  },
+  "shadow_model": {
+    "beta1": -0.0652,
+    "beta2": 1.0861,
+    "formalBeta1": 0.14,
+    "formalBeta2": 0.78,
+    "formalVersion": "stack-prior-0.14-0.78-2026-12-20-main",
+    "recordOnly": true,
+    "version": "shadow-estimated-2026-12-23"
+  },
+  "bankroll": {
+    "available": 756,
+    "balance": 756,
+    "pendingCount": 0,
+    "pendingStake": 0,
+    "settledCount": 120,
+    "starting": 1000,
+    "totalProfit": -244,
+    "voidCount": 0,
+    "wonCount": 15
+  },
+  "snapshots_new_since_previous_package": 74488,
+  "snapshots_carried_forward_unpushed": 294,
+  "snapshots_new_since_last_pushed_watermark": 74782,
+  "snapshots_total_watermark": 101284,
+  "snapshots_note": "74488 rows id 26797-101284 since previous package 2026-12-25-002 (2026-12-26 Sha Tin ST 37768 rows + 2026-12-27 simulcast S1 36720 rows captured during 2026-12-26); plus carried-forward unpushed 294 rows id 26503-26796 in daily/2026-12-25/handoff-002 included in this push. Odds status (new delta): ok 72415, missing 0, missing_placeholder 2073 (oddsValue null, guard excludes from EV/entry; not open anomalies).",
+  "corrections_total": 119,
+  "anomalies_new": 0,
+  "bets_new": 38,
+  "bets_new_won": 5,
+  "bets_new_profit_hkd": -198.5,
+  "bets_by_pool_new": {
+    "PLA": 35,
+    "WIN": 3
+  },
+  "shadow_races": 20,
+  "shadow_races_new": 11,
+  "shadow_note": "11 new shadow races 2026-12-26 Sha Tin R1-R11 (ids [80, 81, 84, 86, 88, 92, 95, 99, 103, 105, 106]), exported in daily/2026-12-26/shadow_records.csv (147 runner rows); 9 already-exported 2026-12-23 races not re-exported. Mean log loss (lower better): formal 2.3662, market 2.3885, shadow 2.4048; definitions unchanged from 2026-12-23 (dead-heat/scratch gaps deferred by user 2026-12-25, uncorrected definition).",
+  "note": "Paper only, unverified; high hit rate is not profitability. Shadow/lone-front record-only, does not change entry."
+}
