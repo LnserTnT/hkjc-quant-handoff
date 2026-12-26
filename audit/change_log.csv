@@ -9,3 +9,5 @@ timestamp_hkt,change,reason,by
 2026-12-23T23:59:38+08:00,handoff 2026-12-23-001 daily increment,scheduled daily handoff snapshots 25344 bets 26 anomalies 0 balance 954.5,Muse
 2026-12-24T23:58:28+08:00,handoff 2026-12-24-001 daily increment,scheduled daily handoff snapshots 294 bets 0 anomalies 0 balance 954.5,Muse
 2026-12-25T07:35:41+08:00,handoff 2026-12-25-001 daily increment zero since previous package,scheduled daily handoff snapshots 0 new bets 0 anomalies 0 plus unpushed 2026-12-24 package 294 snapshots balance 954.5,Muse
+2026-12-25T23:57:12+08:00,handoff 2026-12-25-002 daily increment,scheduled daily handoff snapshots 294 bets 0 anomalies 0 balance 954.5,Muse
+2026-12-27T00:03:41+08:00,handoff 2026-12-26-001 daily increment,scheduled daily handoff snapshots 74488 new plus carried 294 bets 38 anomalies 0 balance 756,Muse
