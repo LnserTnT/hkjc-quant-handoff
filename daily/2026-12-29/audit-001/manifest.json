@@ -1,0 +1,118 @@
+{
+  "handoff_id": "2026-12-29-audit-001",
+  "previous_handoff_id": "2026-12-28-001",
+  "status": "READY_FOR_REVIEW_PENDING_USER_PUSH_APPROVAL",
+  "export_mode": "audit_improvement_package",
+  "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+  "guard_version": "odds-guard-2026-12-22-v1",
+  "watermark_snapshot": 123040,
+  "watermark_bet": 128,
+  "note": "Separate from scheduled daily 2026-12-29-001; latest/manifest.json not overwritten. schema_validation_output.txt excluded from hashes (regenerated evidence).",
+  "files": [
+    {
+      "path": "daily/2026-12-29/audit-001/bet_snapshot_prediction_links.csv",
+      "data_rows": 72,
+      "physical_lines": 73,
+      "sha256": "fefed2ba8e4ed809d8a8c16afec98d0d248abf0780b8b74d3c8d9ea3ab562018",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/build_audit_package.py",
+      "data_rows": 169,
+      "physical_lines": 169,
+      "sha256": "85f73668d603af0b00ac510df18d4c79580f078f40ba78d5dec4df2fe7ef6ce5",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/coverage_by_race_T60_T30_T10_T5.csv",
+      "data_rows": 28,
+      "physical_lines": 29,
+      "sha256": "92e5a6efaec75f8282a319e60fa58de7b00bc4fd8e0407fc80cb4b485cb737ed",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/odds_value_1_0_evidence.md",
+      "data_rows": 43,
+      "physical_lines": 43,
+      "sha256": "f055f3919788ec9005a49dadf20a2b71e8aaac94bce7428bb48e76829b8a584e",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/odds_value_1_0_rows_2026-12-28.csv",
+      "data_rows": 2,
+      "physical_lines": 3,
+      "sha256": "8a458202d1509e7d874c66db97b59ba30b49640ffb0307ae967568ee259e0831",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/odds_value_1_0_summary_by_capture_date.csv",
+      "data_rows": 6,
+      "physical_lines": 7,
+      "sha256": "98671df167b9ceead3070ebbb608e753b78eab000ebbe31599a6078c31d1718a",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/race_status_actual_off_unknown.csv",
+      "data_rows": 28,
+      "physical_lines": 29,
+      "sha256": "3a6d9cdea518d6963090e623e463895f2498cdfb9c832c66bc3c2028aa81d56e",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/report.md",
+      "data_rows": 94,
+      "physical_lines": 94,
+      "sha256": "7a62c59495ac291ae926b1d0802cace563a92b88bb2a7926133c480924c84e4c",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/scoring_definition_unified.md",
+      "data_rows": 46,
+      "physical_lines": 46,
+      "sha256": "08a5f4f0bb27fddde2221ebfe2c8b9e080ad294966897947dc9dcb96ffd3434c",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/space_change_plan_items_1_2_4_5.md",
+      "data_rows": 36,
+      "physical_lines": 36,
+      "sha256": "1e82c219827d750780c9818fa3447fc86928df6cbc692f7e4e0cb16b4ee852a6",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/t5_bucket_vs_strict_seconds.csv",
+      "data_rows": 7,
+      "physical_lines": 8,
+      "sha256": "76c98659e91f669fecd7f25f6a21c5aa8673b582d8d5b4e30e5417641286c553",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/validate_schemas_before_2026-12-29.py.bak",
+      "data_rows": 24,
+      "physical_lines": 24,
+      "sha256": "664e76bca32a635372ee9254e5d729cb2398351320ae866bb3a50b2171e5b415",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/venue_classification.csv",
+      "data_rows": 3,
+      "physical_lines": 4,
+      "sha256": "5e9999e853018cb46c5c609f4b0948e87c83934ac04360dddc2e09722b9af411",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "audit/validate_schemas.py",
+      "data_rows": 146,
+      "physical_lines": 146,
+      "sha256": "dd789aa57985189e86c3bcd56c8176d56f8d071f592e66bd077c17778a2e4508",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "audit/file_locations.csv",
+      "data_rows": 142,
+      "physical_lines": 143,
+      "sha256": "19782a555906a377bdb7ecd19a1dbfc72a6418dec8aed3ba903a6b8a6be368dc",
+      "location": "pending_push_github"
+    }
+  ]
+}

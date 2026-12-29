@@ -1,0 +1,8 @@
+snapshotBucket,strict_class_0_300s,rows
+T-10,outside_T5,3344
+T-30,outside_T5,6014
+T-5,T-5_strict,1682
+T-5,outside_T5,828
+T-60,outside_T5,7832
+other,outside_T5,100682
+other,post_scheduled,2658

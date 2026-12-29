@@ -1,0 +1,4 @@
+venueCode,venue_class,description,evaluation_sample
+HV,local_hk,Happy Valley local meeting,local_hk_main
+S1,simulcast_overseas,"Overseas simulcast (S1), separate evaluation sample",simulcast_separate_never_merged
+ST,local_hk,Sha Tin local meeting,local_hk_main

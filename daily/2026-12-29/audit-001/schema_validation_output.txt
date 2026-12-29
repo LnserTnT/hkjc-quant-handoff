@@ -1,0 +1,47 @@
+audit package manifest applied: 2026-12-29-audit-001
+manifest handoff_id=2026-12-28-001 files=152
+locations: {'github': 149, 'local_only_full_file_parts_on_github': 3, 'local_only': 2, 'github_self_reference_excluded_from_manifest': 2}
+daily/2026-12-22/handoff-005/odds_snapshots.csv: rows=0 ids=--- header=OK
+daily/2026-12-22/odds_snapshots.csv: rows=864 ids=1-864 header=OK
+daily/2026-12-23/odds_snapshots.csv: rows=25344 ids=865-26208 header=OK
+daily/2026-12-23/odds_snapshots_part01.csv: rows=6336 ids=865-7200 header=OK
+daily/2026-12-23/odds_snapshots_part02.csv: rows=6336 ids=7201-13536 header=OK
+daily/2026-12-23/odds_snapshots_part03.csv: rows=6336 ids=13537-19872 header=OK
+daily/2026-12-23/odds_snapshots_part04.csv: rows=6336 ids=19873-26208 header=OK
+daily/2026-12-24/odds_snapshots.csv: rows=294 ids=26209-26502 header=OK
+daily/2026-12-25/handoff-002/odds_snapshots.csv: rows=294 ids=26503-26796 header=OK
+daily/2026-12-25/odds_snapshots.csv: rows=0 ids=--- header=OK
+daily/2026-12-26/odds_snapshots.csv: rows=74488 ids=26797-101284 header=OK
+daily/2026-12-26/odds_snapshots_part01.csv: rows=6336 ids=26797-33132 header=OK
+daily/2026-12-26/odds_snapshots_part02.csv: rows=6336 ids=33133-39468 header=OK
+daily/2026-12-26/odds_snapshots_part03.csv: rows=6336 ids=39469-45804 header=OK
+daily/2026-12-26/odds_snapshots_part04.csv: rows=6336 ids=45805-52140 header=OK
+daily/2026-12-26/odds_snapshots_part05.csv: rows=6336 ids=52141-58476 header=OK
+daily/2026-12-26/odds_snapshots_part06.csv: rows=6336 ids=58477-64812 header=OK
+daily/2026-12-26/odds_snapshots_part07.csv: rows=6336 ids=64813-71148 header=OK
+daily/2026-12-26/odds_snapshots_part08.csv: rows=6336 ids=71149-77484 header=OK
+daily/2026-12-26/odds_snapshots_part09.csv: rows=6336 ids=77485-83820 header=OK
+daily/2026-12-26/odds_snapshots_part10.csv: rows=6336 ids=83821-90156 header=OK
+daily/2026-12-26/odds_snapshots_part11.csv: rows=6336 ids=90157-96492 header=OK
+daily/2026-12-26/odds_snapshots_part12.csv: rows=4792 ids=96493-101284 header=OK
+daily/2026-12-27/odds_snapshots.csv: rows=21540 ids=101285-122824 header=OK
+daily/2026-12-27/odds_snapshots_part01.csv: rows=6336 ids=101285-107620 header=OK
+daily/2026-12-27/odds_snapshots_part02.csv: rows=6336 ids=107621-113956 header=OK
+daily/2026-12-27/odds_snapshots_part03.csv: rows=6336 ids=113957-120292 header=OK
+daily/2026-12-27/odds_snapshots_part04.csv: rows=2532 ids=120293-122824 header=OK
+daily/2026-12-28/odds_snapshots.csv: rows=216 ids=122825-123040 header=OK
+daily/2026-12-23 parts merge: parts=25344 full=25344 unique=25344 contiguous=True match=True
+daily/2026-12-26 parts merge: parts=74488 full=74488 unique=74488 contiguous=True match=True
+daily/2026-12-27 parts merge: parts=21540 full=21540 unique=21540 contiguous=True match=True
+all full-file snapshot ids: total=123040 unique=123040 range=1-123040 gaps=0
+daily/2026-12-22/handoff-005/ledger_delta.csv: rows=0 header=OK
+daily/2026-12-22/ledger_delta.csv: rows=56 header=OK
+daily/2026-12-23/ledger_delta.csv: rows=26 header=OK
+daily/2026-12-24/ledger_delta.csv: rows=0 header=OK
+daily/2026-12-25/handoff-002/ledger_delta.csv: rows=0 header=OK
+daily/2026-12-25/ledger_delta.csv: rows=0 header=OK
+daily/2026-12-26/ledger_delta.csv: rows=38 header=OK
+daily/2026-12-27/ledger_delta.csv: rows=8 header=OK
+daily/2026-12-28/ledger_delta.csv: rows=0 header=OK
+audit/corrections.csv: rows=120 correction_id unique=True
+SCHEMA VALIDATION PASSED
