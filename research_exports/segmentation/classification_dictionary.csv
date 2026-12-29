@@ -1,0 +1,14 @@
+field,standard_values,raw_preserved,rule,notes
+venue_code,"ST|HV|S1",venueCode/venueName,"沙田=ST;跑馬地=HV;海外轉播=S1",現有資料100%可映射
+s1_country,ISO3166-alpha2,s1_country_raw,S1必填;未知=UNK,現有匯出缺失待補
+s1_course,course_slug,s1_course_raw,S1必填;未知=UNK,現有匯出缺失待補
+s1_grade_code,"G1|G2|G3|LISTED|HANDICAP|CONDITIONS|MAIDEN|UNKNOWN",s1_grade_raw,當地級別映射;唔套香港班次,保留原文
+surface,"TURF|AW|DIRT|SYNTHETIC|UNKNOWN",surface_raw,"AWT->AW;TURF->TURF",官方樣本用AWT字眼
+distance_m,integer_metres,distance_raw,精確值保留;缺失=NULL,歷史缺462場
+distance_band,"SPRINT_1000_1200|MILE_1400_1650|MIDDLE_1800_2000|LONG_2200P|OTHER|UNKNOWN",n/a,由distance_m衍生;界外入OTHER,1650納入一哩組(分布檢視結果)
+class_code_hk,"C1|C2|C3|C4|C5|MAIDEN|GRIFFIN|SPECIAL|UNKNOWN",race_class_raw,香港賽事專用;保留rating_range_raw,S1唔用此欄
+going_code,standardised_upper,going_raw,"分pre_race_going/result_going",例GOOD_TO_FIRM
+race_type,"HANDICAP|CONDITIONS|MAIDEN|SPECIAL|UNKNOWN",race_type_raw,與class分開唔混,
+pool,"WIN|PLA|QIN|QPL",pool_raw,"PLACE->PLA;連贏=QIN;位置Q=QPL",
+time_confidence,"verified_pre_off|scheduled_relative_only|actual_time_unknown",n/a,見主報告第5節,現有快照全屬scheduled_relative_only
+race_segment_id,"{venue}_{surface}_{distance_m}_{class_or_grade}",n/a,"缺欄位用UNK佔位;例ST_TURF_1200_C3/S1_TURF_1600_G2",只作標識篩選唔係模型單位
