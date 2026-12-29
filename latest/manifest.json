@@ -1,26 +1,27 @@
 {
-  "handoff_id": "2026-12-28-001",
-  "handoff_time_hkt": "2026-12-28T23:58:37+08:00",
-  "previous_handoff_id": "2026-12-27-001",
-  "last_pushed_handoff_id_before_this_push": "2026-12-26-001",
+  "handoff_id": "2026-12-29-001",
+  "handoff_time_hkt": "2026-12-29T23:59:28+08:00",
+  "previous_handoff_id": "2026-12-28-001",
+  "also_included_pending_packages": [
+    "2026-12-29-audit-001",
+    "2026-12-29-segmentation-001"
+  ],
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
   "guard_version": "odds-guard-2026-12-22-v1",
   "schema_version": "manifest-v2",
-  "paper_balance_hkd": 899.5,
-  "settled_bets": 128,
+  "classification_version": "classification-v1-2026-12-29",
+  "paper_balance_hkd": 731,
+  "settled_bets": 150,
   "pending_bets": 0,
-  "snapshot_baseline_rows": 101284,
-  "snapshot_new_records": 216,
-  "snapshot_watermark": 123040,
-  "snapshot_carried_forward_unpushed": 21540,
-  "snapshot_new_since_last_pushed_watermark": 21756,
-  "snapshot_note": "216 rows id 122825-123040 since previous package 2026-12-27-001 (2026-12-29 HV preview). Odds status: ok 2, missing 96, missing_placeholder 118 (oddsRaw 999, oddsValue null). Plus carried-forward unpushed 2026-12-27-001: 21540 rows id 101285-122824 in daily/2026-12-27/ part files, included in this push; total since last pushed watermark 21756.",
-  "ledger_baseline_rows": 120,
-  "ledger_new_records": 0,
-  "ledger_carried_forward_unpushed": 8,
-  "ledger_watermark": 128,
+  "snapshot_baseline_rows": 123040,
+  "snapshot_new_records": 23040,
+  "snapshot_watermark": 146080,
+  "snapshot_note": "23040 rows id 123041-146080 since previous package 2026-12-28-001 (2026-12-29 HV R1-R9). Odds status: ok 23040. Full file local_only, part01-04 on GitHub.",
+  "ledger_baseline_rows": 128,
+  "ledger_new_records": 22,
+  "ledger_watermark": 150,
   "anomalies_detected": 119,
   "anomalies_resolved": 119,
   "anomalies_open": 0,
@@ -34,9 +35,9 @@
     },
     {
       "path": "audit/change_log.csv",
-      "data_rows": 14,
-      "physical_lines": 15,
-      "sha256": "3b9bb877faa2bb6b67b42861b87173b9584883976b58ea3fb030c20a99a3d842"
+      "data_rows": 15,
+      "physical_lines": 16,
+      "sha256": "ae33014bd8e074715355f3767480ac0b1db61c98d4f178e5f63f9d6ba208c393"
     },
     {
       "path": "audit/corrections.csv",
@@ -76,9 +77,9 @@
     },
     {
       "path": "audit/validate_schemas.py",
-      "data_rows": 24,
-      "physical_lines": 24,
-      "sha256": "664e76bca32a635372ee9254e5d729cb2398351320ae866bb3a50b2171e5b415"
+      "data_rows": 159,
+      "physical_lines": 159,
+      "sha256": "69bbec6f5212bfb63690f57c4ea6e60eaab6dd387c2d99b665ad7480db43cae0"
     },
     {
       "path": "daily/2026-12-22/anomalies.csv",
@@ -549,16 +550,244 @@
       "sha256": "b87eaa5ed950d68116d515fe321f5a58978f8388bf21866d506b28119ffb6744"
     },
     {
+      "path": "daily/2026-12-29/anomalies.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "8409bc287528f7619653a30ccdc85c8f2876334a0ec6513a0a95a7eb8061d6bb"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/bet_snapshot_prediction_links.csv",
+      "data_rows": 72,
+      "physical_lines": 73,
+      "sha256": "fefed2ba8e4ed809d8a8c16afec98d0d248abf0780b8b74d3c8d9ea3ab562018"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/build_audit_package.py",
+      "data_rows": 169,
+      "physical_lines": 169,
+      "sha256": "85f73668d603af0b00ac510df18d4c79580f078f40ba78d5dec4df2fe7ef6ce5"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/coverage_by_race_T60_T30_T10_T5.csv",
+      "data_rows": 28,
+      "physical_lines": 29,
+      "sha256": "92e5a6efaec75f8282a319e60fa58de7b00bc4fd8e0407fc80cb4b485cb737ed"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/manifest.json",
+      "data_rows": 118,
+      "physical_lines": 118,
+      "sha256": "b69c2a27b93819946a8ad193f649fe09fddcda26c6c3d873754cbd53610e0d94"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/odds_value_1_0_evidence.md",
+      "data_rows": 43,
+      "physical_lines": 43,
+      "sha256": "f055f3919788ec9005a49dadf20a2b71e8aaac94bce7428bb48e76829b8a584e"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/odds_value_1_0_rows_2026-12-28.csv",
+      "data_rows": 2,
+      "physical_lines": 3,
+      "sha256": "8a458202d1509e7d874c66db97b59ba30b49640ffb0307ae967568ee259e0831"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/odds_value_1_0_summary_by_capture_date.csv",
+      "data_rows": 6,
+      "physical_lines": 7,
+      "sha256": "98671df167b9ceead3070ebbb608e753b78eab000ebbe31599a6078c31d1718a"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/race_status_actual_off_unknown.csv",
+      "data_rows": 28,
+      "physical_lines": 29,
+      "sha256": "3a6d9cdea518d6963090e623e463895f2498cdfb9c832c66bc3c2028aa81d56e"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/report.md",
+      "data_rows": 94,
+      "physical_lines": 94,
+      "sha256": "7a62c59495ac291ae926b1d0802cace563a92b88bb2a7926133c480924c84e4c"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/schema_validation_output.txt",
+      "data_rows": 47,
+      "physical_lines": 47,
+      "sha256": "5952743d87d44674cb86a39317d429a89c1dd2c8ff6d47894b7a13123cef5e23"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/scoring_definition_unified.md",
+      "data_rows": 46,
+      "physical_lines": 46,
+      "sha256": "08a5f4f0bb27fddde2221ebfe2c8b9e080ad294966897947dc9dcb96ffd3434c"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/space_change_plan_items_1_2_4_5.md",
+      "data_rows": 36,
+      "physical_lines": 36,
+      "sha256": "1e82c219827d750780c9818fa3447fc86928df6cbc692f7e4e0cb16b4ee852a6"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/t5_bucket_vs_strict_seconds.csv",
+      "data_rows": 7,
+      "physical_lines": 8,
+      "sha256": "76c98659e91f669fecd7f25f6a21c5aa8673b582d8d5b4e30e5417641286c553"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/validate_schemas_before_2026-12-29.py.bak",
+      "data_rows": 24,
+      "physical_lines": 24,
+      "sha256": "664e76bca32a635372ee9254e5d729cb2398351320ae866bb3a50b2171e5b415"
+    },
+    {
+      "path": "daily/2026-12-29/audit-001/venue_classification.csv",
+      "data_rows": 3,
+      "physical_lines": 4,
+      "sha256": "5e9999e853018cb46c5c609f4b0948e87c83934ac04360dddc2e09722b9af411"
+    },
+    {
+      "path": "daily/2026-12-29/daily_report.md",
+      "data_rows": 41,
+      "physical_lines": 41,
+      "sha256": "383ac27fa62e39ca4bd35ffca3a26262d51b3ffbf0fe0e396b617249b555d667"
+    },
+    {
+      "path": "daily/2026-12-29/ledger_delta.csv",
+      "data_rows": 22,
+      "physical_lines": 23,
+      "sha256": "bfb4f44630a729024cb2e85828c0ad75d573004a8284b5a28a870cba70651a29"
+    },
+    {
+      "path": "daily/2026-12-29/model_status.json",
+      "data_rows": 52,
+      "physical_lines": 52,
+      "sha256": "5e519392f96608f7b4fab1c4184b87cb7567a1115af2f0218ce3c81f93184fc9"
+    },
+    {
+      "path": "daily/2026-12-29/odds_snapshots.csv",
+      "data_rows": 23040,
+      "physical_lines": 23041,
+      "sha256": "f6c97d3d09fbec7a697b77935c7d6d43b48a9a011e23ad6242cb67972d522dae"
+    },
+    {
+      "path": "daily/2026-12-29/odds_snapshots_part01.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "8a41df844759ed89e870bb0db73288155c9bb11b0206e7bc4b997dd91f812816"
+    },
+    {
+      "path": "daily/2026-12-29/odds_snapshots_part02.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "02498305e121b0dc2b95ec972a8382f1e46faa1670318d2aad3b38d8f0696f1c"
+    },
+    {
+      "path": "daily/2026-12-29/odds_snapshots_part03.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "40134cd69a93a4641502066105189be9a243faf08ccf6bc2ac2273af66356a8a"
+    },
+    {
+      "path": "daily/2026-12-29/odds_snapshots_part04.csv",
+      "data_rows": 4032,
+      "physical_lines": 4033,
+      "sha256": "0da3536207c5db0f94d76614a5882c20a682f9ac3a46e7e24edccd2ad896c5f9"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/build_phase1.py",
+      "data_rows": 153,
+      "physical_lines": 153,
+      "sha256": "6196ad6d98af9b427f4e35379fcabb9233a8087a5046f41349d1881b07ffbccf"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/classification_audit.csv",
+      "data_rows": 336,
+      "physical_lines": 337,
+      "sha256": "fb2183aa3542176b4ebd00ee70f0fb471543aa78ffc3154310b57517e1ad85e5"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/coverage_stats.json",
+      "data_rows": 101,
+      "physical_lines": 101,
+      "sha256": "af5fb717256f13ea5122e992afcabd69ba4c2b5f537fb84b67258951cd252c3a"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/ledger_segment_links.csv",
+      "data_rows": 128,
+      "physical_lines": 129,
+      "sha256": "761115d001d3ba2a27efc7bf97da113b9900e2994bb8194ab4397e7aeda5d871"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/manifest.json",
+      "data_rows": 104,
+      "physical_lines": 104,
+      "sha256": "524eafbad02e2a8aa3ec053b1bb1c310394083f00a1dbd25156caefe2c2d5c28"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/race_master_source_evidence.json",
+      "data_rows": 818,
+      "physical_lines": 818,
+      "sha256": "b1a566f51c8f6464819d606de81cd91b9cade3add86a6b060efe2a5ec63de20d"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/race_segments.csv",
+      "data_rows": 48,
+      "physical_lines": 49,
+      "sha256": "76bc4ffdf2d58a7f1ef80830231f5d9e8da21c281b489de71ae5fd06adcd68c6"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/report.md",
+      "data_rows": 24,
+      "physical_lines": 24,
+      "sha256": "6d7facd6833816bff5f23fe6b059ea6075c868510c3692a6c99c9600f7833711"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/schema_validation_output.txt",
+      "data_rows": 49,
+      "physical_lines": 49,
+      "sha256": "04b05d01d30eac342fbb3204ccb48a4e204d1f2a3b860e5db5a38e69be1a1f3d"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/shadow_segment_links.csv",
+      "data_rows": 374,
+      "physical_lines": 375,
+      "sha256": "a96e503255d8b841e4d1faac5b78c3ab1697a054751a18c00275ebd0fa779c02"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/snapshot_segment_coverage.csv",
+      "data_rows": 37,
+      "physical_lines": 38,
+      "sha256": "2957608befe7ae5212c44965056fa1307a40de135397219ef9e4e70e8b1bfa8d"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/space_export_change_spec.md",
+      "data_rows": 5,
+      "physical_lines": 5,
+      "sha256": "e82bd9a0ce78598574b0e94dd0be291caaa20e90181b4a3cb7c3cd7ecd97dbaf"
+    },
+    {
+      "path": "daily/2026-12-29/shadow_records.csv",
+      "data_rows": 108,
+      "physical_lines": 109,
+      "sha256": "cdb572e2dd25105ba4cc3a672792b5f6af2552e35b617b47d943b2d0d07582ac"
+    },
+    {
+      "path": "daily/2026-12-29/value_candidates.csv",
+      "data_rows": 22,
+      "physical_lines": 23,
+      "sha256": "93316f669c7bc543aa9c3635cfb6707b00ed5f6fa54d2ae3afb00b8c11ccefe1"
+    },
+    {
       "path": "latest/daily_report.md",
-      "data_rows": 34,
-      "physical_lines": 34,
-      "sha256": "bdb12de99d0234333040f023c8a201a146d20d8d6a0a1e58dbe4d16ce9280466"
+      "data_rows": 41,
+      "physical_lines": 41,
+      "sha256": "383ac27fa62e39ca4bd35ffca3a26262d51b3ffbf0fe0e396b617249b555d667"
     },
     {
       "path": "latest/model_status.json",
-      "data_rows": 49,
-      "physical_lines": 49,
-      "sha256": "435208e4f22f98bb9d16939da6baa27207849cc03b892e8514c3005fb9d1bd25"
+      "data_rows": 52,
+      "physical_lines": 52,
+      "sha256": "5e519392f96608f7b4fab1c4184b87cb7567a1115af2f0218ce3c81f93184fc9"
     },
     {
       "path": "research_exports/backtest_filters_2026-12-23.csv",
@@ -813,6 +1042,162 @@
       "sha256": "d3b5e858f3fffb0d742128c803f101802676d6b250bc59d17a66e906182797f0"
     },
     {
+      "path": "research_exports/reports_md/index.md",
+      "data_rows": 30,
+      "physical_lines": 30,
+      "sha256": "1d60b0df5403b47b0b03c5bf3fe43d0edab6978080db4d8e0e611031ac21df2a"
+    },
+    {
+      "path": "research_exports/reports_md/papers_positive-ev-pair_20261219_report.md",
+      "data_rows": 261,
+      "physical_lines": 261,
+      "sha256": "4724987388c28835df01d81a8c046450ded30de51b75cab71d8c333640a055ee"
+    },
+    {
+      "path": "research_exports/reports_md/papers_positive-ev-pair_20261219_sources.md",
+      "data_rows": 10,
+      "physical_lines": 10,
+      "sha256": "8e46d408addf45068462eca86c2a1a1ca990b7118f30b3a21b2edd6cf4afaee7"
+    },
+    {
+      "path": "research_exports/reports_md/papers_statistics_20261218_report.md",
+      "data_rows": 353,
+      "physical_lines": 353,
+      "sha256": "8f033b6c66a5fba9b6861675b71ae73b5111067890e3eae369751162b1cbdabb"
+    },
+    {
+      "path": "research_exports/reports_md/papers_statistics_20261218_sources.md",
+      "data_rows": 6,
+      "physical_lines": 6,
+      "sha256": "b7aa3165f515e7f44621171507657fecb66a4639390764c6bdaee69cd7c7c007"
+    },
+    {
+      "path": "research_exports/reports_md/papers_true-ability_20261219_report.md",
+      "data_rows": 273,
+      "physical_lines": 273,
+      "sha256": "9de472b609a410e2da23659b109c97ffa94f687871d58178a9d945639f1a98a9"
+    },
+    {
+      "path": "research_exports/reports_md/papers_true-ability_20261219_sources.md",
+      "data_rows": 15,
+      "physical_lines": 15,
+      "sha256": "1cb18cbc2996b5f39dbe2b33f96e50ebcad25a094f0da61887108142ba2cef54"
+    },
+    {
+      "path": "research_exports/reports_md/phase1_sample_data_dictionary.md",
+      "data_rows": 108,
+      "physical_lines": 108,
+      "sha256": "5b9bcc52e1ccc7a2a03b256ec744c4ef4586cca041f361e3c85e38d22b653225"
+    },
+    {
+      "path": "research_exports/reports_md/phase1_sample_quality_report.md",
+      "data_rows": 86,
+      "physical_lines": 86,
+      "sha256": "c1ae16465f4b9e9c86aacdf785e336ab954a2c8b888b2015be1924b38d0bcfd5"
+    },
+    {
+      "path": "research_exports/reports_md/phase1_sources_academic-thirdparty.md",
+      "data_rows": 241,
+      "physical_lines": 241,
+      "sha256": "38c8f5199e5f274386b3b823de94875daa60c2a39d15dbba97c48d783cac5b42"
+    },
+    {
+      "path": "research_exports/reports_md/phase1_sources_official-hkjc.md",
+      "data_rows": 165,
+      "physical_lines": 165,
+      "sha256": "c8b960acd01ddd9d66b1b0cf0c1939e85888a8a2099f1588305914c3648d35de"
+    },
+    {
+      "path": "research_exports/reports_md/phase1_sources_open-source.md",
+      "data_rows": 175,
+      "physical_lines": 175,
+      "sha256": "803d7f6357539eee807f22d1d499baf42dd392a5c297a06b4bc3c56d529d3cdd"
+    },
+    {
+      "path": "research_exports/reports_md/phase2_authorization_status.md",
+      "data_rows": 60,
+      "physical_lines": 60,
+      "sha256": "d486b6bb12aa03345b874e488d024bc112ced11038e264fd7943825df9e4087a"
+    },
+    {
+      "path": "research_exports/reports_md/phase2_build_plan_capacity.md",
+      "data_rows": 93,
+      "physical_lines": 93,
+      "sha256": "29d342c7c8e3a3f5534b2a0d4f923d20971b6c8be0b5c67eb9c94905388c6269"
+    },
+    {
+      "path": "research_exports/reports_md/phase2_data_dictionary_v0.2.md",
+      "data_rows": 256,
+      "physical_lines": 256,
+      "sha256": "d68a737ae379b20b8f48f6eaa22f10445054a12e19b28003cdf9d469d60afaca"
+    },
+    {
+      "path": "research_exports/reports_md/phase2_id_strategy.md",
+      "data_rows": 59,
+      "physical_lines": 59,
+      "sha256": "ca90d3a444e18135127f75a19757942fc6f3f0064ee47e9135cff703d54509a9"
+    },
+    {
+      "path": "research_exports/reports_md/phase2_live_snapshot_design.md",
+      "data_rows": 81,
+      "physical_lines": 81,
+      "sha256": "2812ee279d98131985b52c7a21ab36eed23081d2cf9b598a57831b4b9c590b7f"
+    },
+    {
+      "path": "research_exports/reports_md/phase2_pool_dividend_report.md",
+      "data_rows": 71,
+      "physical_lines": 71,
+      "sha256": "310581119f4dfbf9fc262234ad3e360172d644d7dcaf53653c7b0f230207c576"
+    },
+    {
+      "path": "research_exports/reports_md/phase2_prediction_ledger_design.md",
+      "data_rows": 98,
+      "physical_lines": 98,
+      "sha256": "2f1676989094a05a1d7252246f97078fed581773770453681f31f7dc96965bed"
+    },
+    {
+      "path": "research_exports/reports_md/phase2_vendor_sample_request.md",
+      "data_rows": 77,
+      "physical_lines": 77,
+      "sha256": "5f9c347f570839882108398d3fe67f373cfdd0c172712d5f368d28f20038a293"
+    },
+    {
+      "path": "research_exports/reports_md/racing-deadheat-withdrawal-fix-plan-2026-12-25.md",
+      "data_rows": 22,
+      "physical_lines": 22,
+      "sha256": "75a262e0b9fbd98bd06eb72253c81d92a03827c881e3742b56ec72ce95842486"
+    },
+    {
+      "path": "research_exports/reports_md/track-c-2026-12-23-audit.md",
+      "data_rows": 33,
+      "physical_lines": 33,
+      "sha256": "d629589daa7f405e68412c6839015bd8ab3cfb0e6b9dfa3971bebbf576241cc7"
+    },
+    {
+      "path": "research_exports/segmentation/classification_dictionary.csv",
+      "data_rows": 13,
+      "physical_lines": 14,
+      "sha256": "fed8694d57623cb425f821cdfad838b27626ffaf4b1644589f0368dd2d05ad23"
+    },
+    {
+      "path": "research_exports/segmentation/phase3_test_plan.md",
+      "data_rows": 17,
+      "physical_lines": 17,
+      "sha256": "c063d4e938088c9730ef60924aefd46c547f6705ddf7f1ffcdb8bb13667bb7ef"
+    },
+    {
+      "path": "research_exports/segmentation/schema_and_report_design.md",
+      "data_rows": 31,
+      "physical_lines": 31,
+      "sha256": "1baa92a244450f4d386d0d7d8150f379f2be029b3f33812ce96492fae00c4023"
+    },
+    {
+      "path": "research_exports/segmentation/segmentation_audit_and_proposal_2026-12-29.md",
+      "data_rows": 120,
+      "physical_lines": 120,
+      "sha256": "7042815662ad28fd5f81338dbed688e229406112247e24f74e1fe69a5f6cd475"
+    },
+    {
       "path": "research_exports/t5_template_trial_2026-12-23_calibration.csv",
       "data_rows": 36,
       "physical_lines": 37,
@@ -853,6 +1238,12 @@
       "data_rows": 114,
       "physical_lines": 114,
       "sha256": "9c449c5d18f76f481dd477f97542dfd77df46438374bec95c16fb687d7fdd653"
+    },
+    {
+      "path": "schemas/race_segments_schema.json",
+      "data_rows": 121,
+      "physical_lines": 121,
+      "sha256": "465016bffdb52bae0b8d95f94de197999ad3368225db0f2926a4cd55585c619a"
     }
   ],
   "model_status": {
@@ -865,6 +1256,6 @@
     "entry_window": "strict T-5",
     "approved_by": "user 2026-12-23 02:31 HKT",
     "shadow_model_version": "shadow-estimated-2026-12-23",
-    "shadow_races": 28
+    "shadow_races": 37
   }
 }

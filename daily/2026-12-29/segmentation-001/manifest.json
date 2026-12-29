@@ -1,104 +1,104 @@
 {
- "handoff_id": "2026-12-29-segmentation-001",
- "previous_handoff_id": "2026-12-29-audit-001",
- "status": "READY_FOR_REVIEW_PENDING_USER_PUSH_APPROVAL",
- "export_mode": "segmentation_phase1_package",
- "classification_version": "classification-v1-2026-12-29",
- "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
- "watermark_snapshot": 123040,
- "watermark_bet": 128,
- "note": "Separate from scheduled daily 2026-12-29-001; latest/manifest.json and watermark not overwritten. Additive classification only; originals untouched. schema_validation_output.txt excluded from hashes.",
- "files": [
-  {
-   "path": "daily/2026-12-29/segmentation-001/build_phase1.py",
-   "data_rows": 153,
-   "physical_lines": 153,
-   "sha256": "6196ad6d98af9b427f4e35379fcabb9233a8087a5046f41349d1881b07ffbccf",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "daily/2026-12-29/segmentation-001/classification_audit.csv",
-   "data_rows": 336,
-   "physical_lines": 337,
-   "sha256": "fb2183aa3542176b4ebd00ee70f0fb471543aa78ffc3154310b57517e1ad85e5",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "daily/2026-12-29/segmentation-001/coverage_stats.json",
-   "data_rows": 101,
-   "physical_lines": 101,
-   "sha256": "af5fb717256f13ea5122e992afcabd69ba4c2b5f537fb84b67258951cd252c3a",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "daily/2026-12-29/segmentation-001/ledger_segment_links.csv",
-   "data_rows": 128,
-   "physical_lines": 129,
-   "sha256": "761115d001d3ba2a27efc7bf97da113b9900e2994bb8194ab4397e7aeda5d871",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "daily/2026-12-29/segmentation-001/race_master_source_evidence.json",
-   "data_rows": 818,
-   "physical_lines": 818,
-   "sha256": "b1a566f51c8f6464819d606de81cd91b9cade3add86a6b060efe2a5ec63de20d",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "daily/2026-12-29/segmentation-001/race_segments.csv",
-   "data_rows": 48,
-   "physical_lines": 49,
-   "sha256": "76bc4ffdf2d58a7f1ef80830231f5d9e8da21c281b489de71ae5fd06adcd68c6",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "daily/2026-12-29/segmentation-001/report.md",
-   "data_rows": 24,
-   "physical_lines": 24,
-   "sha256": "6d7facd6833816bff5f23fe6b059ea6075c868510c3692a6c99c9600f7833711",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "daily/2026-12-29/segmentation-001/shadow_segment_links.csv",
-   "data_rows": 374,
-   "physical_lines": 375,
-   "sha256": "a96e503255d8b841e4d1faac5b78c3ab1697a054751a18c00275ebd0fa779c02",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "daily/2026-12-29/segmentation-001/snapshot_segment_coverage.csv",
-   "data_rows": 37,
-   "physical_lines": 38,
-   "sha256": "2957608befe7ae5212c44965056fa1307a40de135397219ef9e4e70e8b1bfa8d",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "daily/2026-12-29/segmentation-001/space_export_change_spec.md",
-   "data_rows": 5,
-   "physical_lines": 5,
-   "sha256": "e82bd9a0ce78598574b0e94dd0be291caaa20e90181b4a3cb7c3cd7ecd97dbaf",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "schemas/race_segments_schema.json",
-   "data_rows": 121,
-   "physical_lines": 121,
-   "sha256": "465016bffdb52bae0b8d95f94de197999ad3368225db0f2926a4cd55585c619a",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "audit/validate_schemas.py",
-   "data_rows": 159,
-   "physical_lines": 159,
-   "sha256": "69bbec6f5212bfb63690f57c4ea6e60eaab6dd387c2d99b665ad7480db43cae0",
-   "location": "pending_push_github"
-  },
-  {
-   "path": "audit/file_locations.csv",
-   "data_rows": 167,
-   "physical_lines": 168,
-   "sha256": "ea4318c4f4649b463ff915d5ce43bf8d9c36fdb064f883e336e1ea2cc78778e7",
-   "location": "pending_push_github"
-  }
- ]
+  "handoff_id": "2026-12-29-segmentation-001",
+  "previous_handoff_id": "2026-12-29-audit-001",
+  "status": "READY_FOR_REVIEW_PENDING_USER_PUSH_APPROVAL",
+  "export_mode": "segmentation_phase1_package",
+  "classification_version": "classification-v1-2026-12-29",
+  "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+  "watermark_snapshot": 123040,
+  "watermark_bet": 128,
+  "note": "Separate from scheduled daily 2026-12-29-001; latest/manifest.json and watermark not overwritten. Additive classification only; originals untouched. schema_validation_output.txt excluded from hashes.",
+  "files": [
+    {
+      "path": "daily/2026-12-29/segmentation-001/build_phase1.py",
+      "data_rows": 153,
+      "physical_lines": 153,
+      "sha256": "6196ad6d98af9b427f4e35379fcabb9233a8087a5046f41349d1881b07ffbccf",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/classification_audit.csv",
+      "data_rows": 336,
+      "physical_lines": 337,
+      "sha256": "fb2183aa3542176b4ebd00ee70f0fb471543aa78ffc3154310b57517e1ad85e5",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/coverage_stats.json",
+      "data_rows": 101,
+      "physical_lines": 101,
+      "sha256": "af5fb717256f13ea5122e992afcabd69ba4c2b5f537fb84b67258951cd252c3a",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/ledger_segment_links.csv",
+      "data_rows": 128,
+      "physical_lines": 129,
+      "sha256": "761115d001d3ba2a27efc7bf97da113b9900e2994bb8194ab4397e7aeda5d871",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/race_master_source_evidence.json",
+      "data_rows": 818,
+      "physical_lines": 818,
+      "sha256": "b1a566f51c8f6464819d606de81cd91b9cade3add86a6b060efe2a5ec63de20d",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/race_segments.csv",
+      "data_rows": 48,
+      "physical_lines": 49,
+      "sha256": "76bc4ffdf2d58a7f1ef80830231f5d9e8da21c281b489de71ae5fd06adcd68c6",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/report.md",
+      "data_rows": 24,
+      "physical_lines": 24,
+      "sha256": "6d7facd6833816bff5f23fe6b059ea6075c868510c3692a6c99c9600f7833711",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/shadow_segment_links.csv",
+      "data_rows": 374,
+      "physical_lines": 375,
+      "sha256": "a96e503255d8b841e4d1faac5b78c3ab1697a054751a18c00275ebd0fa779c02",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/snapshot_segment_coverage.csv",
+      "data_rows": 37,
+      "physical_lines": 38,
+      "sha256": "2957608befe7ae5212c44965056fa1307a40de135397219ef9e4e70e8b1bfa8d",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "daily/2026-12-29/segmentation-001/space_export_change_spec.md",
+      "data_rows": 5,
+      "physical_lines": 5,
+      "sha256": "e82bd9a0ce78598574b0e94dd0be291caaa20e90181b4a3cb7c3cd7ecd97dbaf",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "schemas/race_segments_schema.json",
+      "data_rows": 121,
+      "physical_lines": 121,
+      "sha256": "465016bffdb52bae0b8d95f94de197999ad3368225db0f2926a4cd55585c619a",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "audit/validate_schemas.py",
+      "data_rows": 159,
+      "physical_lines": 159,
+      "sha256": "69bbec6f5212bfb63690f57c4ea6e60eaab6dd387c2d99b665ad7480db43cae0",
+      "location": "pending_push_github"
+    },
+    {
+      "path": "audit/file_locations.csv",
+      "data_rows": 208,
+      "physical_lines": 209,
+      "sha256": "bc26f418b9466d003b07d09863821af7eaad091fb0d674a8fb6778fe2a90f45b",
+      "location": "pending_push_github"
+    }
+  ]
 }
