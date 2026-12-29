@@ -1,0 +1,121 @@
+{
+ "schema": "race_segments-v1",
+ "classification_version": "classification-v1-2026-12-29",
+ "notes": "Additive derived classification; raw fields preserved; UNK/UNKNOWN = not in source, never guessed. actual_off_time empty + status unknown until verified source. time_confidence scheduled_relative_only for all current rows.",
+ "fields": [
+  {
+   "name": "race_id"
+  },
+  {
+   "name": "meeting_date"
+  },
+  {
+   "name": "venue_code"
+  },
+  {
+   "name": "venue_name_raw"
+  },
+  {
+   "name": "race_no"
+  },
+  {
+   "name": "race_name_raw"
+  },
+  {
+   "name": "s1_country"
+  },
+  {
+   "name": "s1_country_raw"
+  },
+  {
+   "name": "s1_course"
+  },
+  {
+   "name": "s1_course_raw"
+  },
+  {
+   "name": "course_raw"
+  },
+  {
+   "name": "surface"
+  },
+  {
+   "name": "surface_raw"
+  },
+  {
+   "name": "distance_m"
+  },
+  {
+   "name": "distance_band"
+  },
+  {
+   "name": "class_code_hk"
+  },
+  {
+   "name": "race_class_raw"
+  },
+  {
+   "name": "rating_range_raw"
+  },
+  {
+   "name": "s1_grade_code"
+  },
+  {
+   "name": "s1_grade_raw"
+  },
+  {
+   "name": "going_raw"
+  },
+  {
+   "name": "going_code"
+  },
+  {
+   "name": "going_phase"
+  },
+  {
+   "name": "pre_race_going"
+  },
+  {
+   "name": "result_going"
+  },
+  {
+   "name": "race_type"
+  },
+  {
+   "name": "race_type_raw"
+  },
+  {
+   "name": "places"
+  },
+  {
+   "name": "race_status"
+  },
+  {
+   "name": "race_segment_id"
+  },
+  {
+   "name": "scheduled_off_time"
+  },
+  {
+   "name": "actual_off_time"
+  },
+  {
+   "name": "actual_off_time_status"
+  },
+  {
+   "name": "actual_off_time_source"
+  },
+  {
+   "name": "time_confidence"
+  },
+  {
+   "name": "classification_version"
+  },
+  {
+   "name": "classification_source"
+  },
+  {
+   "name": "audit_note"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "races_total": 48,
+ "by_venue": {
+  "ST": 22,
+  "HV": 18,
+  "S1": 8
+ },
+ "surface_known": [
+  48,
+  48
+ ],
+ "distance_known": [
+  48,
+  48
+ ],
+ "going_known": [
+  48,
+  48
+ ],
+ "race_type_known": [
+  43,
+  48
+ ],
+ "hk_class_known": [
+  40,
+  40
+ ],
+ "s1_grade_known": [
+  1,
+  8
+ ],
+ "s1_country_known": [
+  0,
+  8
+ ],
+ "s1_course_known": [
+  8,
+  8
+ ],
+ "segment_fully_known": 41,
+ "bets_total": 128,
+ "bets_linked": 128,
+ "shadow_total": 374,
+ "shadow_linked": 374,
+ "snapshot_rows": 122746,
+ "snapshot_races": 37,
+ "snapshot_rows_linked": 122746,
+ "snapshot_negative_time": 2658,
+ "snapshot_t5_scheduled_window": 1682,
+ "unresolved_races": [
+  "2026-12-20_ST_R1:class_raw_has_conditions_restriction",
+  "2026-12-27_S1_R1:s1_grade_not_in_master_unresolved;s1_country_not_in_master_unresolved",
+  "2026-12-27_S1_R2:s1_grade_not_in_master_unresolved;s1_country_not_in_master_unresolved",
+  "2026-12-27_S1_R3:s1_grade_not_in_master_unresolved;s1_country_not_in_master_unresolved",
+  "2026-12-27_S1_R4:s1_grade_not_in_master_unresolved;s1_country_not_in_master_unresolved",
+  "2026-12-27_S1_R5:s1_grade_not_in_master_unresolved;s1_country_not_in_master_unresolved",
+  "2026-12-27_S1_R6:s1_grade_not_in_master_unresolved;s1_country_not_in_master_unresolved",
+  "2026-12-27_S1_R7:s1_country_not_in_master_unresolved",
+  "2026-12-27_S1_R8:s1_grade_not_in_master_unresolved;s1_country_not_in_master_unresolved"
+ ],
+ "distance_bands": {
+  "MILE_1400_1650": 19,
+  "SPRINT_1000_1200": 21,
+  "LONG_2200P": 3,
+  "MIDDLE_1800_2000": 5
+ },
+ "segments": {
+  "ST_TURF_1400_C4": 3,
+  "ST_TURF_1600_C5": 1,
+  "ST_TURF_1000_C4": 1,
+  "ST_AW_1200_C5": 1,
+  "ST_AW_1200_C3": 1,
+  "ST_TURF_1600_C4": 1,
+  "ST_TURF_1400_C3": 3,
+  "ST_TURF_1200_C2": 1,
+  "ST_TURF_1600_C3": 1,
+  "HV_TURF_1650_C5": 2,
+  "HV_TURF_1650_C4": 3,
+  "HV_TURF_2200_C3": 1,
+  "HV_TURF_1200_C4": 4,
+  "HV_TURF_1200_C3": 4,
+  "HV_TURF_1650_C2": 1,
+  "ST_TURF_1200_C5": 1,
+  "ST_AW_1800_C5": 1,
+  "ST_TURF_2000_C2": 1,
+  "ST_AW_1650_C4": 1,
+  "ST_TURF_1200_C4": 2,
+  "ST_AW_1650_C3": 1,
+  "ST_TURF_1000_C3": 1,
+  "ST_TURF_1200_C3": 1,
+  "S1_DIRT_1800_UNK": 2,
+  "S1_TURF_2000_UNK": 1,
+  "S1_DIRT_1200_UNK": 2,
+  "S1_TURF_2500_UNK": 1,
+  "S1_TURF_2500_G1": 1,
+  "S1_TURF_1600_UNK": 1,
+  "HV_TURF_1200_C5": 1,
+  "HV_TURF_1000_C4": 1,
+  "HV_TURF_1650_C3": 1
+ }
+}

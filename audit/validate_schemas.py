@@ -32,12 +32,11 @@ def read_csv(p):
 man = json.loads((ROOT / 'latest/manifest.json').read_text())
 # A newer audit package manifest, when present, overrides entries it carries
 # (e.g. this validator itself after an approved update).
-audit_man_path = ROOT / 'daily/2026-12-29/audit-001/manifest.json'
-if audit_man_path.exists():
+for audit_man_path in sorted(ROOT.glob('daily/*/*/manifest.json')):
     audit_man = json.loads(audit_man_path.read_text())
     override = {e['path']: e for e in audit_man.get('files', [])}
     man['files'] = [override.pop(e['path'], e) for e in man['files']] + list(override.values())
-    print(f"audit package manifest applied: {audit_man.get('handoff_id')}")
+    print(f"package manifest applied: {audit_man.get('handoff_id')}")
 print(f"manifest handoff_id={man.get('handoff_id')} files={len(man['files'])}")
 
 # --- location classification ---
@@ -135,6 +134,20 @@ cids = [r['correction_id'] for r in corr]
 print(f"audit/corrections.csv: rows={len(corr)} correction_id unique={len(cids) == len(set(cids))}")
 if len(cids) != len(set(cids)):
     errors.append('duplicate correction_id')
+
+# race_segments (segmentation Phase 1, additive): header must match schema when present
+seg_schema_path = ROOT / 'schemas/race_segments_schema.json'
+if seg_schema_path.exists():
+    seg_header = [f['name'] for f in json.loads(seg_schema_path.read_text())['fields']]
+    for p in sorted(ROOT.glob('daily/**/race_segments.csv')):
+        header, rows_ = read_csv(p)
+        rel = str(p.relative_to(ROOT))
+        if header != seg_header:
+            errors.append(f"race_segments header mismatch {rel}")
+        rids = [r['race_id'] for r in rows_]
+        if len(rids) != len(set(rids)):
+            errors.append(f"duplicate race_id {rel}")
+        print(f"{rel}: rows={len(rows_)} header=OK")
 
 sch = json.loads((ROOT / 'schemas/manifest_schema.json').read_text())
 for k in sch['required']:
