@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-28",
+  "handoff_id": "2026-12-28-001",
+  "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+  "guard_version": "odds-guard-2026-12-22-v1",
+  "entry_policy": {
+    "effectiveAt": "2026-12-23T02:31:00+08:00",
+    "fixedStake": 10,
+    "pairConservativeEvThreshold": 0.15,
+    "provisional": true,
+    "valueEvThreshold": 0.08,
+    "version": "provisional_fixed10_ev8_t5_2026-12-23",
+    "windowEarlyMin": 5,
+    "windowLateMin": 0
+  },
+  "shadow_model": {
+    "beta1": -0.0652,
+    "beta2": 1.0861,
+    "formalBeta1": 0.14,
+    "formalBeta2": 0.78,
+    "formalVersion": "stack-prior-0.14-0.78-2026-12-20-main",
+    "recordOnly": true,
+    "version": "shadow-estimated-2026-12-23"
+  },
+  "bankroll": {
+    "available": 899.5,
+    "balance": 899.5,
+    "pendingCount": 0,
+    "pendingStake": 0,
+    "settledCount": 128,
+    "starting": 1000,
+    "totalProfit": -100.5,
+    "voidCount": 0,
+    "wonCount": 17
+  },
+  "snapshots_new_since_previous_package": 216,
+  "snapshots_carried_forward_unpushed": 21540,
+  "snapshots_new_since_last_pushed_watermark": 21756,
+  "snapshots_total_watermark": 123040,
+  "snapshots_note": "216 rows id 122825-123040 since previous package 2026-12-27-001 (2026-12-29 HV R1-R9 preview captured 2026-12-28T04:00:57.684Z, bucket other). Odds status: ok 2, missing 96, missing_placeholder 118 (oddsRaw 999, oddsValue null). Carried forward unpushed from 2026-12-27-001: 21540 snapshot rows id 101285-122824 and 8 bets id 121-128, included in this push.",
+  "corrections_total": 119,
+  "anomalies_new": 0,
+  "bets_new": 0,
+  "bets_carried_forward_unpushed": 8,
+  "shadow_races": 28,
+  "shadow_races_new": 0,
+  "shadow_note": "No new shadow races; 28 already-exported races not re-exported. daily/2026-12-28/shadow_records.csv is header-only.",
+  "note": "Paper only, unverified; high hit rate is not profitability. Shadow/lone-front record-only, does not change entry."
+}

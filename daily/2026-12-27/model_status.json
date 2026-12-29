@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-27",
+  "handoff_id": "2026-12-27-001",
+  "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+  "guard_version": "odds-guard-2026-12-22-v1",
+  "entry_policy": {
+    "effectiveAt": "2026-12-23T02:31:00+08:00",
+    "fixedStake": 10,
+    "pairConservativeEvThreshold": 0.15,
+    "provisional": true,
+    "valueEvThreshold": 0.08,
+    "version": "provisional_fixed10_ev8_t5_2026-12-23",
+    "windowEarlyMin": 5,
+    "windowLateMin": 0
+  },
+  "shadow_model": {
+    "beta1": -0.0652,
+    "beta2": 1.0861,
+    "formalBeta1": 0.14,
+    "formalBeta2": 0.78,
+    "formalVersion": "stack-prior-0.14-0.78-2026-12-20-main",
+    "recordOnly": true,
+    "version": "shadow-estimated-2026-12-23"
+  },
+  "bankroll": {
+    "available": 899.5,
+    "balance": 899.5,
+    "pendingCount": 0,
+    "pendingStake": 0,
+    "settledCount": 128,
+    "starting": 1000,
+    "totalProfit": -100.5,
+    "voidCount": 0,
+    "wonCount": 17
+  },
+  "snapshots_new_since_previous_package": 21540,
+  "snapshots_carried_forward_unpushed": 0,
+  "snapshots_new_since_last_pushed_watermark": 21540,
+  "snapshots_total_watermark": 122824,
+  "snapshots_note": "21540 rows id 101285-122824 since previous package 2026-12-26-001 (2026-12-27 simulcast S1 R1-R8, captured 2026-12-26T23:51:55.570Z to 2026-12-27T07:39:54.790Z). Odds status: ok 21540, missing 0, missing_placeholder 0.",
+  "corrections_total": 119,
+  "anomalies_new": 0,
+  "bets_new": 8,
+  "bets_new_won": 2,
+  "bets_new_profit_hkd": 143.5,
+  "bets_by_pool_new": {
+    "PLA": 8
+  },
+  "shadow_races": 28,
+  "shadow_races_new": 8,
+  "shadow_note": "8 new shadow races 2026-12-27 S1 R1-R8 (ids [108, 110, 112, 114, 116, 117, 119, 121]), exported in daily/2026-12-27/shadow_records.csv (119 runner rows); 20 already-exported races not re-exported. Mean log loss (lower better): formal 1.9651, market 1.8805, shadow 1.8564; cumulative 28 races formal 2.1583, market 2.1259, shadow 2.1209; definitions unchanged (dead-heat/scratch gaps deferred by user 2026-12-25, uncorrected definition).",
+  "note": "Paper only, unverified; high hit rate is not profitability. Shadow/lone-front record-only, does not change entry."
+}

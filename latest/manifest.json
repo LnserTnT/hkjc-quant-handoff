@@ -1,25 +1,26 @@
 {
-  "handoff_id": "2026-12-26-001",
-  "handoff_time_hkt": "2026-12-27T00:04:23+08:00",
-  "previous_handoff_id": "2026-12-25-002",
-  "last_pushed_handoff_id_before_this_push": "2026-12-25-001",
+  "handoff_id": "2026-12-28-001",
+  "handoff_time_hkt": "2026-12-28T23:58:37+08:00",
+  "previous_handoff_id": "2026-12-27-001",
+  "last_pushed_handoff_id_before_this_push": "2026-12-26-001",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
   "guard_version": "odds-guard-2026-12-22-v1",
   "schema_version": "manifest-v2",
-  "paper_balance_hkd": 756,
-  "settled_bets": 120,
+  "paper_balance_hkd": 899.5,
+  "settled_bets": 128,
   "pending_bets": 0,
-  "snapshot_baseline_rows": 26796,
-  "snapshot_new_records": 74488,
-  "snapshot_watermark": 101284,
-  "snapshot_carried_forward_unpushed": 294,
-  "snapshot_new_since_last_pushed_watermark": 74782,
-  "snapshot_note": "74488 rows id 26797-101284 since previous package 2026-12-25-002 (2026-12-26 Sha Tin ST 37768 rows + 2026-12-27 simulcast S1 36720 rows captured during 2026-12-26); plus carried-forward unpushed 294 rows id 26503-26796 in daily/2026-12-25/handoff-002 included in this push. Odds status (new delta): ok 72415, missing 0, missing_placeholder 2073 (oddsValue null, guard excludes from EV/entry; not open anomalies). Full daily/2026-12-26/odds_snapshots.csv (74488 rows, sha256 df4886b96f30a70216bc11663e68f1d78f38d507e77f9e6c157b2dc848da5c91) kept local only (push size limit); repo carries 12 part files that merge back to it exactly (verified).",
-  "ledger_baseline_rows": 82,
-  "ledger_new_records": 38,
-  "ledger_watermark": 120,
+  "snapshot_baseline_rows": 101284,
+  "snapshot_new_records": 216,
+  "snapshot_watermark": 123040,
+  "snapshot_carried_forward_unpushed": 21540,
+  "snapshot_new_since_last_pushed_watermark": 21756,
+  "snapshot_note": "216 rows id 122825-123040 since previous package 2026-12-27-001 (2026-12-29 HV preview). Odds status: ok 2, missing 96, missing_placeholder 118 (oddsRaw 999, oddsValue null). Plus carried-forward unpushed 2026-12-27-001: 21540 rows id 101285-122824 in daily/2026-12-27/ part files, included in this push; total since last pushed watermark 21756.",
+  "ledger_baseline_rows": 120,
+  "ledger_new_records": 0,
+  "ledger_carried_forward_unpushed": 8,
+  "ledger_watermark": 128,
   "anomalies_detected": 119,
   "anomalies_resolved": 119,
   "anomalies_open": 0,
@@ -33,9 +34,9 @@
     },
     {
       "path": "audit/change_log.csv",
-      "data_rows": 12,
-      "physical_lines": 13,
-      "sha256": "9b66b5858f91af7838278a32a98bb465270540f04b37002e3b361e0759277893"
+      "data_rows": 14,
+      "physical_lines": 15,
+      "sha256": "3b9bb877faa2bb6b67b42861b87173b9584883976b58ea3fb030c20a99a3d842"
     },
     {
       "path": "audit/corrections.csv",
@@ -440,16 +441,124 @@
       "sha256": "5f105fdefc05dfe2582dac3bdc1fa0ce228988a8747cae77ee11d98e5a622cff"
     },
     {
+      "path": "daily/2026-12-27/anomalies.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "3aab348027ebe290e0ae2990bfa9b802658d13b18c73f5ba5b9428be5d8a7b4b"
+    },
+    {
+      "path": "daily/2026-12-27/daily_report.md",
+      "data_rows": 49,
+      "physical_lines": 49,
+      "sha256": "59400d3b260c008bbfaafde771549bf92ce36852745aa418478d6041f4fed220"
+    },
+    {
+      "path": "daily/2026-12-27/ledger_delta.csv",
+      "data_rows": 8,
+      "physical_lines": 9,
+      "sha256": "a00c73f4a6269929a97b6cf566421a165905ab691e577b47e6259007aadfbc65"
+    },
+    {
+      "path": "daily/2026-12-27/model_status.json",
+      "data_rows": 53,
+      "physical_lines": 53,
+      "sha256": "fddb6bc9a7f01c991d1d96bbb2802f7db6adc538ac827ce7764076b44e149f13"
+    },
+    {
+      "path": "daily/2026-12-27/odds_snapshots.csv",
+      "data_rows": 21540,
+      "physical_lines": 21541,
+      "sha256": "4e8540efe7e659f2e852c8da669b3e36f6597d862cda057094e06a99757c8463"
+    },
+    {
+      "path": "daily/2026-12-27/odds_snapshots_part01.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "231c4351c88a700c7be48d7e2de41f2ca30bc25893f22c279a83365583dbda50"
+    },
+    {
+      "path": "daily/2026-12-27/odds_snapshots_part02.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "e55dd4421bc8c4d753ab02619015bb844450a00b03940107bbc9c7e193e29b58"
+    },
+    {
+      "path": "daily/2026-12-27/odds_snapshots_part03.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "8747577cb49ff9c232e664bdc00bb4936d81aea60d64ce5c202f35f11de8352e"
+    },
+    {
+      "path": "daily/2026-12-27/odds_snapshots_part04.csv",
+      "data_rows": 2532,
+      "physical_lines": 2533,
+      "sha256": "e85b0230242cc31a13918cc7f5509d74b89501f379c5d63bf12d481a0d3eeb30"
+    },
+    {
+      "path": "daily/2026-12-27/shadow_records.csv",
+      "data_rows": 119,
+      "physical_lines": 120,
+      "sha256": "9ebb749ef6171fc47c0d9df3c53f727ae5cb263a9ab1d47a8d54f61bc76f32f3"
+    },
+    {
+      "path": "daily/2026-12-27/value_candidates.csv",
+      "data_rows": 8,
+      "physical_lines": 9,
+      "sha256": "566b429b09fc74e81af35a22d3c7ca9291f19e3954e3897fafd94df3df8215e9"
+    },
+    {
+      "path": "daily/2026-12-28/anomalies.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "8409bc287528f7619653a30ccdc85c8f2876334a0ec6513a0a95a7eb8061d6bb"
+    },
+    {
+      "path": "daily/2026-12-28/daily_report.md",
+      "data_rows": 34,
+      "physical_lines": 34,
+      "sha256": "bdb12de99d0234333040f023c8a201a146d20d8d6a0a1e58dbe4d16ce9280466"
+    },
+    {
+      "path": "daily/2026-12-28/ledger_delta.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "5166d9cfaf035b47b477740ffa8e37746ed02137a0953a16dd89fbe89109f339"
+    },
+    {
+      "path": "daily/2026-12-28/model_status.json",
+      "data_rows": 49,
+      "physical_lines": 49,
+      "sha256": "435208e4f22f98bb9d16939da6baa27207849cc03b892e8514c3005fb9d1bd25"
+    },
+    {
+      "path": "daily/2026-12-28/odds_snapshots.csv",
+      "data_rows": 216,
+      "physical_lines": 217,
+      "sha256": "406c9238d9f5f07dd6cf8aba8d6e1431e566815f3398abbc8e15ac7e3a63bb4e"
+    },
+    {
+      "path": "daily/2026-12-28/shadow_records.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "006753a3e2ef689fd39812584ea45eea018b1797cce8e4acc799f3a574b7a00b"
+    },
+    {
+      "path": "daily/2026-12-28/value_candidates.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "b87eaa5ed950d68116d515fe321f5a58978f8388bf21866d506b28119ffb6744"
+    },
+    {
       "path": "latest/daily_report.md",
-      "data_rows": 46,
-      "physical_lines": 46,
-      "sha256": "956d8347a7b8836ebdf69eef32dd2f751b9d7f63947ba258ad42e5e75d1b0e80"
+      "data_rows": 34,
+      "physical_lines": 34,
+      "sha256": "bdb12de99d0234333040f023c8a201a146d20d8d6a0a1e58dbe4d16ce9280466"
     },
     {
       "path": "latest/model_status.json",
-      "data_rows": 54,
-      "physical_lines": 54,
-      "sha256": "8a8978bdf523cedb8ef29938df09b9d0ca315b4bf88813b8dc929b3765a32548"
+      "data_rows": 49,
+      "physical_lines": 49,
+      "sha256": "435208e4f22f98bb9d16939da6baa27207849cc03b892e8514c3005fb9d1bd25"
     },
     {
       "path": "research_exports/backtest_filters_2026-12-23.csv",
@@ -756,6 +865,6 @@
     "entry_window": "strict T-5",
     "approved_by": "user 2026-12-23 02:31 HKT",
     "shadow_model_version": "shadow-estimated-2026-12-23",
-    "shadow_races": 20
+    "shadow_races": 28
   }
 }
