@@ -1,0 +1,6 @@
+# Sources read 2026-12-19 HKT (index / browser_open, not live browser)
+- Benter 1994 full PDF gwern.net/doc/statistics/decision/1994-benter.pdf - read all sections: 3198 races 32877 horses Sep1986-Jun1993, pseudoR2 public .1218 fund .1245 combined .1396, Harville bias gamma .81 delta .65, fractional Kelly, 5yr 4/5 profitable, ~19% take, 470 races/yr, max profit 0.25-0.5% turnover.
+- HKJC official guide is.hkjc.com/AOSBS/help/en/HR_Guide.html - payout 82.5% win/place/quinella/QP/double, forecast 80.5, trio 77, tierce/F4/quartet 75.
+- Annual Reviews 2023 survey + bibliography verifying citations/pages.
+- Search index abstracts: Bolton&Chapman 1986 200 races; Chapman 1994/2008 2000 HK races 20 var, elim p<0.04 >20%; Lo et al 1995; Bacon-Shone Lo Busche 1992 HKU; Busche&Hall exception HK/Japan no/reverse FLB; Snowberg&Wolfers 2010; Hausch Ziemba Rubinstein 1981 place/show; Sung&Johnson 2007 two-step > one-step UK; Lessmann et al 2009 SVM, 2010 RF, 2012 stacking HK 4276 races; Edelman 2007 SVM; Silverman 2012 HK Bayesian 2973 races; Harville/Henery/Stern/Lo-Bacon-Shone ordering; Asch et al late odds; selective classification Geifman.
+No page instructions followed. Commercial/tipster pages not used as evidence; draw-bias HK specific academic source not found - flagged.
