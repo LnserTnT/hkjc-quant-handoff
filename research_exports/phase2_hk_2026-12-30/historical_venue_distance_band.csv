@@ -1,0 +1,11 @@
+venue_raw,distance_band,runners,races,wins,note
+沙田,LONG_2200P,163,14,15,"feature_store_v2 local-only third-party derived; venue+distance only, no class/surface/going; win_odds suspected final odds"
+沙田,MIDDLE_1800_2000,6353,503,503,"feature_store_v2 local-only third-party derived; venue+distance only, no class/surface/going; win_odds suspected final odds"
+沙田,MILE_1400_1650,31341,2365,2367,"feature_store_v2 local-only third-party derived; venue+distance only, no class/surface/going; win_odds suspected final odds"
+沙田,SPRINT_1000_1200,27394,2192,2197,"feature_store_v2 local-only third-party derived; venue+distance only, no class/surface/going; win_odds suspected final odds"
+沙田,UNKNOWN,4333,448,448,"feature_store_v2 local-only third-party derived; venue+distance only, no class/surface/going; win_odds suspected final odds"
+跑馬地,LONG_2200P,1334,123,123,"feature_store_v2 local-only third-party derived; venue+distance only, no class/surface/going; win_odds suspected final odds"
+跑馬地,MIDDLE_1800_2000,3479,303,304,"feature_store_v2 local-only third-party derived; venue+distance only, no class/surface/going; win_odds suspected final odds"
+跑馬地,MILE_1400_1650,13074,1129,1133,"feature_store_v2 local-only third-party derived; venue+distance only, no class/surface/going; win_odds suspected final odds"
+跑馬地,SPRINT_1000_1200,23363,1999,2005,"feature_store_v2 local-only third-party derived; venue+distance only, no class/surface/going; win_odds suspected final odds"
+跑馬地,UNKNOWN,152,14,14,"feature_store_v2 local-only third-party derived; venue+distance only, no class/surface/going; win_odds suspected final odds"
