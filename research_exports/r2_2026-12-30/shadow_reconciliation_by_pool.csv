@@ -1,0 +1,4 @@
+pool,entered,settled,pending,not_settled,won,stake_per_bet,gross_cost,refund_or_excluded,effective_cost,total_return,profit,roi,check_return_minus_cost,check_roi_from_return
+連贏影子軌,1720,1715,0,5,5,10,17200,50,17150,3109.5,-14040.5,-0.818688,-14040.5,-0.818688
+位置Q影子軌,1780,1775,0,5,11,10,17800,50,17750,11239.5,-6510.5,-0.366789,-6510.5,-0.366789
+影子軌兩池合計,3500,3490,0,10,16,10,35000,100,34900,14349,-20551,-0.588854,-20551,-0.588854

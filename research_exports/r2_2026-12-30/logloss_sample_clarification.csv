@@ -1,0 +1,13 @@
+scope,model,races,log_loss
+2026-12-29_single_day_HV,formal,9,1.848
+2026-12-29_single_day_HV,market,9,1.7485
+2026-12-29_single_day_HV,shadow_est,9,1.7162
+cumulative_37,formal,37,2.0828
+cumulative_37,market,37,2.0341
+cumulative_37,shadow_est,37,2.0225
+HK29,formal,29,2.1153
+HK29,market,29,2.0765
+HK29,shadow_est,29,2.0683
+S1_8,formal,8,1.9651
+S1_8,market,8,1.8805
+S1_8,shadow_est,8,1.8564
