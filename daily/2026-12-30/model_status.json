@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "handoff_id": "2026-12-30-001",
+  "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+  "guard_version": "odds-guard-2026-12-22-v1",
+  "classification_version": "classification-v1-2026-12-29",
+  "entry_policy": {
+    "collectOnlyVenues": [
+      "S1"
+    ],
+    "effectiveAt": "2026-12-23T02:31:00+08:00",
+    "fixedStake": 10,
+    "formalEntryVenues": [
+      "ST",
+      "HV"
+    ],
+    "pairConservativeEvThreshold": 0.15,
+    "provisional": true,
+    "s1CollectOnlyEffectiveAt": "2026-12-30T17:42:00+08:00",
+    "s1CollectOnlyVersion": "s1_collect_only_2026-12-30",
+    "valueEvThreshold": 0.08,
+    "version": "provisional_fixed10_ev8_t5_2026-12-23",
+    "windowEarlyMin": 5,
+    "windowLateMin": 0
+  },
+  "shadow_model": {
+    "beta1": -0.0652,
+    "beta2": 1.0861,
+    "formalBeta1": 0.14,
+    "formalBeta2": 0.78,
+    "formalVersion": "stack-prior-0.14-0.78-2026-12-20-main",
+    "recordOnly": true,
+    "version": "shadow-estimated-2026-12-23"
+  },
+  "bankroll": {
+    "available": 731,
+    "balance": 731,
+    "pendingCount": 0,
+    "pendingStake": 0,
+    "settledCount": 150,
+    "starting": 1000,
+    "totalProfit": -269,
+    "voidCount": 0,
+    "wonCount": 18
+  },
+  "snapshots_new_since_previous_package": 282,
+  "snapshots_total_watermark": 146362,
+  "snapshots_note": "282 rows id 146081-146362 since previous package 2026-12-29-001 (2027-01-01 ST R1-R11 declared card captured 2026-12-30T04:00:57.481Z; WIN 141, PLA 141; all oddsStatus=missing, oddsRaw/oddsValue null, odds not yet opened; bucket other).",
+  "corrections_total": 119,
+  "anomalies_new": 0,
+  "bets_new": 0,
+  "shadow_races": 37,
+  "shadow_races_new": 0,
+  "race_segments_total": 59,
+  "race_segments_new": 11,
+  "race_segments_note": "exportHandoff now carries raceSegments (user approved 2026-12-30); full current master 59 rows in daily/2026-12-30/race_segments.csv, of which 11 new are 2027-01-01 ST. actual_off_time null/unknown, time_confidence scheduled_relative_only.",
+  "prediction_records_new": 0,
+  "entry_anomalies_new": 0,
+  "combo_research_note": "exportHandoff also carries comboPairDividends (160 rows) and comboStrategyRecords (432 rows, top4-qin-qpl-strategies-2026-12-30); research already pushed 2026-12-30 under research_exports/top4_strategies_2026-12-30/, not duplicated in daily package.",
+  "s1_collect_only": "s1_collect_only_2026-12-30 effective 2026-12-30T17:42:00+08:00 (user approved 2026-12-30): formal entry ST/HV only, S1 collect-only; HK model/EV/stake/T-5 unchanged.",
+  "note": "Paper only, unverified; high hit rate is not profitability. Shadow/lone-front record-only, does not change entry."
+}

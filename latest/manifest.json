@@ -1,11 +1,7 @@
 {
-  "handoff_id": "2026-12-29-001",
-  "handoff_time_hkt": "2026-12-29T23:59:28+08:00",
-  "previous_handoff_id": "2026-12-28-001",
-  "also_included_pending_packages": [
-    "2026-12-29-audit-001",
-    "2026-12-29-segmentation-001"
-  ],
+  "handoff_id": "2026-12-30-001",
+  "handoff_time_hkt": "2026-12-31T00:00:19+08:00",
+  "previous_handoff_id": "2026-12-29-001",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -15,17 +11,44 @@
   "paper_balance_hkd": 731,
   "settled_bets": 150,
   "pending_bets": 0,
-  "snapshot_baseline_rows": 123040,
-  "snapshot_new_records": 23040,
-  "snapshot_watermark": 146080,
-  "snapshot_note": "23040 rows id 123041-146080 since previous package 2026-12-28-001 (2026-12-29 HV R1-R9). Odds status: ok 23040. Full file local_only, part01-04 on GitHub.",
-  "ledger_baseline_rows": 128,
-  "ledger_new_records": 22,
+  "snapshot_baseline_rows": 146080,
+  "snapshot_new_records": 282,
+  "snapshot_watermark": 146362,
+  "snapshot_note": "282 rows id 146081-146362 since previous package 2026-12-29-001 (2027-01-01 ST R1-R11 declared card, captured 2026-12-30T04:00:57.481Z). Odds status: missing 282 (odds not yet opened, oddsValue null).",
+  "ledger_baseline_rows": 150,
+  "ledger_new_records": 0,
   "ledger_watermark": 150,
   "anomalies_detected": 119,
   "anomalies_resolved": 119,
   "anomalies_open": 0,
   "anomalies_new": 0,
+  "race_segments_total": 59,
+  "race_segments_new": 11,
+  "shadow_races": 37,
+  "shadow_races_new": 0,
+  "prediction_records_new": 0,
+  "entry_anomalies_new": 0,
+  "model_status": {
+    "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
+    "entry_policy_version": "provisional_fixed10_ev8_t5_2026-12-23",
+    "entry_policy_effective_from": "2026-12-23T02:31:00+08:00",
+    "fixed_stake_hkd": 10,
+    "value_ev_threshold": 0.08,
+    "pair_conservative_ev_threshold": 0.15,
+    "entry_window": "strict T-5",
+    "approved_by": "user 2026-12-23 02:31 HKT",
+    "formal_entry_venues": [
+      "ST",
+      "HV"
+    ],
+    "collect_only_venues": [
+      "S1"
+    ],
+    "s1_collect_only_version": "s1_collect_only_2026-12-30",
+    "s1_collect_only_effective_from": "2026-12-30T17:42:00+08:00",
+    "shadow_model_version": "shadow-estimated-2026-12-23",
+    "shadow_races": 37
+  },
   "files": [
     {
       "path": "README.md",
@@ -35,9 +58,9 @@
     },
     {
       "path": "audit/change_log.csv",
-      "data_rows": 15,
-      "physical_lines": 16,
-      "sha256": "ae33014bd8e074715355f3767480ac0b1db61c98d4f178e5f63f9d6ba208c393"
+      "data_rows": 16,
+      "physical_lines": 17,
+      "sha256": "772b117ffa009c4ca9aaeabbe98f931c44d41c3093eba6b046a34fe743287878"
     },
     {
       "path": "audit/corrections.csv",
@@ -707,8 +730,8 @@
     },
     {
       "path": "daily/2026-12-29/segmentation-001/coverage_stats.json",
-      "data_rows": 101,
-      "physical_lines": 101,
+      "data_rows": 100,
+      "physical_lines": 100,
       "sha256": "af5fb717256f13ea5122e992afcabd69ba4c2b5f537fb84b67258951cd252c3a"
     },
     {
@@ -725,8 +748,8 @@
     },
     {
       "path": "daily/2026-12-29/segmentation-001/race_master_source_evidence.json",
-      "data_rows": 818,
-      "physical_lines": 818,
+      "data_rows": 817,
+      "physical_lines": 817,
       "sha256": "b1a566f51c8f6464819d606de81cd91b9cade3add86a6b060efe2a5ec63de20d"
     },
     {
@@ -778,16 +801,64 @@
       "sha256": "93316f669c7bc543aa9c3635cfb6707b00ed5f6fa54d2ae3afb00b8c11ccefe1"
     },
     {
+      "path": "daily/2026-12-30/anomalies.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "8409bc287528f7619653a30ccdc85c8f2876334a0ec6513a0a95a7eb8061d6bb"
+    },
+    {
+      "path": "daily/2026-12-30/daily_report.md",
+      "data_rows": 38,
+      "physical_lines": 38,
+      "sha256": "6dbccc649a2c7fccaa3a048069e6a558cfd709098fcc3584c9e14a7a799c53a7"
+    },
+    {
+      "path": "daily/2026-12-30/ledger_delta.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "5166d9cfaf035b47b477740ffa8e37746ed02137a0953a16dd89fbe89109f339"
+    },
+    {
+      "path": "daily/2026-12-30/model_status.json",
+      "data_rows": 62,
+      "physical_lines": 62,
+      "sha256": "8abbcb725ae03025caea3e8b0e4545cc4dcca5ad994bff54f7314893355495f1"
+    },
+    {
+      "path": "daily/2026-12-30/odds_snapshots.csv",
+      "data_rows": 282,
+      "physical_lines": 283,
+      "sha256": "eeb0b243a89d7254496df078a0b1964f2bddb7f225a08a4de5d831af5732c2d3"
+    },
+    {
+      "path": "daily/2026-12-30/race_segments.csv",
+      "data_rows": 59,
+      "physical_lines": 60,
+      "sha256": "3f9ce4feb6e41896ba631bbbd3a254ca17dd08793226f6025cec875ae507be52"
+    },
+    {
+      "path": "daily/2026-12-30/shadow_records.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "006753a3e2ef689fd39812584ea45eea018b1797cce8e4acc799f3a574b7a00b"
+    },
+    {
+      "path": "daily/2026-12-30/value_candidates.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "b87eaa5ed950d68116d515fe321f5a58978f8388bf21866d506b28119ffb6744"
+    },
+    {
       "path": "latest/daily_report.md",
-      "data_rows": 41,
-      "physical_lines": 41,
-      "sha256": "383ac27fa62e39ca4bd35ffca3a26262d51b3ffbf0fe0e396b617249b555d667"
+      "data_rows": 38,
+      "physical_lines": 38,
+      "sha256": "6dbccc649a2c7fccaa3a048069e6a558cfd709098fcc3584c9e14a7a799c53a7"
     },
     {
       "path": "latest/model_status.json",
-      "data_rows": 52,
-      "physical_lines": 52,
-      "sha256": "5e519392f96608f7b4fab1c4184b87cb7567a1115af2f0218ce3c81f93184fc9"
+      "data_rows": 62,
+      "physical_lines": 62,
+      "sha256": "8abbcb725ae03025caea3e8b0e4545cc4dcca5ad994bff54f7314893355495f1"
     },
     {
       "path": "research_exports/backtest_filters_2026-12-23.csv",
@@ -1241,21 +1312,9 @@
     },
     {
       "path": "schemas/race_segments_schema.json",
-      "data_rows": 121,
-      "physical_lines": 121,
+      "data_rows": 120,
+      "physical_lines": 120,
       "sha256": "465016bffdb52bae0b8d95f94de197999ad3368225db0f2926a4cd55585c619a"
     }
-  ],
-  "model_status": {
-    "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
-    "entry_policy_version": "provisional_fixed10_ev8_t5_2026-12-23",
-    "entry_policy_effective_from": "2026-12-23T02:31:00+08:00",
-    "fixed_stake_hkd": 10,
-    "value_ev_threshold": 0.08,
-    "pair_conservative_ev_threshold": 0.15,
-    "entry_window": "strict T-5",
-    "approved_by": "user 2026-12-23 02:31 HKT",
-    "shadow_model_version": "shadow-estimated-2026-12-23",
-    "shadow_races": 37
-  }
+  ]
 }
