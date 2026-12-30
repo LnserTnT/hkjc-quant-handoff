@@ -1,0 +1,9 @@
+pool,combination,dividend_hkd_per_10,win_odds_display,odds_x10_approx,race,first3,source
+WIN,1,37.5,3.7,37.0,2019-01-01 ST R3,1/11/9,"HKJC LocalResults page (single race, fetched 2026-12-30; matches A values exactly)"
+PLACE,1,15.0,,,2019-01-01 ST R3,1/11/9,"HKJC LocalResults page (single race, fetched 2026-12-30; matches A values exactly)"
+PLACE,11,25.5,,,2019-01-01 ST R3,1/11/9,"HKJC LocalResults page (single race, fetched 2026-12-30; matches A values exactly)"
+PLACE,9,16.5,,,2019-01-01 ST R3,1/11/9,"HKJC LocalResults page (single race, fetched 2026-12-30; matches A values exactly)"
+QUINELLA,"1,11",157.0,,,2019-01-01 ST R3,1/11/9,"HKJC LocalResults page (single race, fetched 2026-12-30; matches A values exactly)"
+QUINELLA_PLACE,"1,11",52.0,,,2019-01-01 ST R3,1/11/9,"HKJC LocalResults page (single race, fetched 2026-12-30; matches A values exactly)"
+QUINELLA_PLACE,"1,9",38.0,,,2019-01-01 ST R3,1/11/9,"HKJC LocalResults page (single race, fetched 2026-12-30; matches A values exactly)"
+QUINELLA_PLACE,"9,11",61.5,,,2019-01-01 ST R3,1/11/9,"HKJC LocalResults page (single race, fetched 2026-12-30; matches A values exactly)"
