@@ -1,0 +1,13 @@
+pool,label,hits,races,cost,known_return,unknown_split_hits,note
+qin,AB,4,40,390,270.0,0,exact
+qin,AC,7,40,400,739.5,0,exact
+qin,AD,0,40,400,0,0,exact
+qin,BC,1,40,390,319.5,0,exact
+qin,BD,0,40,390,0,0,exact
+qin,CD,2,40,400,1077.5,0,exact
+qpl,AB,11,40,390,252.0,5,QPL multi-pair dividend split not stored
+qpl,AC,9,40,400,233.5,4,QPL multi-pair dividend split not stored
+qpl,AD,2,40,400,110.5,1,QPL multi-pair dividend split not stored
+qpl,BC,7,40,390,40.5,6,QPL multi-pair dividend split not stored
+qpl,BD,4,40,390,90.5,3,QPL multi-pair dividend split not stored
+qpl,CD,5,40,400,465.5,2,QPL multi-pair dividend split not stored
