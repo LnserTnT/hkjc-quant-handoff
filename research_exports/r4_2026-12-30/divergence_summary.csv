@@ -1,0 +1,3 @@
+pool,races,model_hits,market_hits,both,model_only,market_only,neither,dividend_diff
+q,6669,2777,2770,2717,60,53,3839,NOT_COMPUTABLE_no_pair_dividends
+pq,6669,4642,4633,4580,62,53,1974,NOT_COMPUTABLE_no_pair_dividends
