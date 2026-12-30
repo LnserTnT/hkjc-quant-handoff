@@ -1,0 +1,59 @@
+{
+ "p_market": {
+  "logloss_race": 2.0131,
+  "brier_row": 0.067,
+  "top1_hit": 0.3027
+ },
+ "p_ab_oos": {
+  "logloss_race": 2.2381,
+  "brier_row": 0.0713,
+  "top1_hit": 0.2349
+ },
+ "p_prior": {
+  "logloss_race": 2.0309,
+  "brier_row": 0.0674,
+  "top1_hit": 0.305
+ },
+ "p_est": {
+  "logloss_race": 2.011,
+  "brier_row": 0.067,
+  "top1_hit": 0.3057
+ },
+ "_sample": {
+  "races": 5878,
+  "rows": 71620,
+  "quarters": "2020Q1..2026Q4"
+ },
+ "meta_unfiltered": {
+  "bets": 14688,
+  "hit": 0.0093,
+  "roi_pct": -43.03,
+  "net": -63197.0
+ },
+ "meta_filtered_p>=0.02": {
+  "bets": 710,
+  "hit": 0.0268,
+  "roi_pct": -37.56,
+  "net": -2667.0
+ },
+ "meta_filtered_p>=0.05": {
+  "bets": 32,
+  "hit": 0.0938,
+  "roi_pct": -11.56,
+  "net": -37.0
+ },
+ "meta_filtered_p>=0.1": {
+  "bets": 6,
+  "hit": 0.1667,
+  "roi_pct": 31.67,
+  "net": 19.0
+ },
+ "meta_filtered_p>=0.5": {
+  "bets": 0
+ },
+ "meta_p_max": 0.3828,
+ "meta_quarters": "2020Q2..2026Q4",
+ "market_ev8_candidates": {
+  "bets": 0
+ }
+}
