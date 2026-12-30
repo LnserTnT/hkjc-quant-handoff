@@ -1,0 +1,16 @@
+scope,model,races,runner_rows,log_loss,brier_per_runner
+HK,formal,29,363,2.1153,0.06753
+HK,market,29,363,2.0765,0.06692
+HK,shadow_est,29,363,2.0683,0.0668
+ST,formal,11,147,2.3662,0.0683
+ST,market,11,147,2.3885,0.06947
+ST,shadow_est,11,147,2.4048,0.07005
+HV,formal,18,216,1.9619,0.067
+HV,market,18,216,1.8859,0.06518
+HV,shadow_est,18,216,1.8627,0.06459
+S1,formal,8,119,1.9651,0.0533
+S1,market,8,119,1.8805,0.05169
+S1,shadow_est,8,119,1.8564,0.05122
+ALL37,formal,37,482,2.0828,0.06401
+ALL37,market,37,482,2.0341,0.06316
+ALL37,shadow_est,37,482,2.0225,0.06296

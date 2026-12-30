@@ -1,0 +1,6 @@
+strategy,hk_days,status,ci_lo,ci_hi
+I_top3_both,3,INSUFFICIENT_DAYS_no_reliable_CI,,
+J_top4_qin,3,INSUFFICIENT_DAYS_no_reliable_CI,,
+K_top4_qpl,3,INSUFFICIENT_DAYS_no_reliable_CI,,
+L_qin3_qpl4,3,INSUFFICIENT_DAYS_no_reliable_CI,,
+M_qin4_qpl3,3,INSUFFICIENT_DAYS_no_reliable_CI,,

@@ -1,0 +1,7 @@
+version,recorded_pools,breaker_pools,formal_entered,shadow_recorded
+stack-prior-0.14-0.78-2026-12-20-main,94,94,0,3370
+ability-v2-2026-12-19,22,22,0,130
+pair-v2-conservative-2026-12-19,22,22,0,0
+REASON: 原始達標佔全部配搭 N，超過 N 上限,94,,,
+REASON: 原始達標 N 個，超過上限 N 個（文獻中真錯價每場只有個位數）,92,,,
+REASON: 賠率不完整（N/N 個配搭有賠率）,15,,,
