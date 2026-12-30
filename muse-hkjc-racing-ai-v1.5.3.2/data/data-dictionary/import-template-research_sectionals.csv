@@ -1,0 +1,6 @@
+id,race_id,horse_no,segment_index,position,margin_text,segment_time_sec,sub_splits,raw_cell,missing_status,source,captured_at,applicable_at,available_at,effective_at,feature_cutoff,data_as_of,published_at,availability_confidence
+2026-12-23_HV_2_12_s1,2026-12-23_HV_2,12,1,4,2,29.45,[],4 2 29.45,,racing.hkjc.com displaysectionaltime,1798047187516,1798024200000,,,分段時間賽後公布，只可作嚴格其後日期賽事歷史特徵；唔可用於本場或同日較後場次，available_at 未能證明時保持 NULL。,,,UNCONFIRMED
+2026-12-23_HV_2_12_s2,2026-12-23_HV_2,12,2,4,1-3/4,24,[],4 1-3/4 24.00,,racing.hkjc.com displaysectionaltime,1798047187516,1798024200000,,,分段時間賽後公布，只可作嚴格其後日期賽事歷史特徵；唔可用於本場或同日較後場次，available_at 未能證明時保持 NULL。,,,UNCONFIRMED
+2026-12-23_HV_2_12_s3,2026-12-23_HV_2,12,3,3,1-3/4,23.82,"[12.04,11.78]",3 1-3/4 23.82 12.04 11.78,,racing.hkjc.com displaysectionaltime,1798047187516,1798024200000,,,分段時間賽後公布，只可作嚴格其後日期賽事歷史特徵；唔可用於本場或同日較後場次，available_at 未能證明時保持 NULL。,,,UNCONFIRMED
+2026-12-23_HV_2_12_s4,2026-12-23_HV_2,12,4,1,1/2,22.63,"[11.27,11.36]",1 1/2 22.63 11.27 11.36,,racing.hkjc.com displaysectionaltime,1798047187516,1798024200000,,,分段時間賽後公布，只可作嚴格其後日期賽事歷史特徵；唔可用於本場或同日較後場次，available_at 未能證明時保持 NULL。,,,UNCONFIRMED
+2026-12-23_HV_2_2_s1,2026-12-23_HV_2,2,1,1,1-1/4,29.13,[],1 1-1/4 29.13,,racing.hkjc.com displaysectionaltime,1798047187516,1798024200000,,,分段時間賽後公布，只可作嚴格其後日期賽事歷史特徵；唔可用於本場或同日較後場次，available_at 未能證明時保持 NULL。,,,UNCONFIRMED
