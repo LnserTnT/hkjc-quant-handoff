@@ -1,0 +1,6 @@
+group,races,qin_hits,qin_hit_rate,qpl_hits,qpl_hit_rate,either_hits,either_hit_rate,hypothetical_cost,hypothetical_return,hypothetical_profit,hypothetical_roi,avg_predicted_qin_hit_prob,avg_predicted_qpl_hit_prob
+mixed_all,48,15,0.3125,26,0.5417,26,0.5417,5700,4754,-946,-0.1660,0.2599,0.5005
+hong_kong_ST_HV,40,14,0.3500,24,0.6000,24,0.6000,4740,4657,-83,-0.0175,0.2569,0.4982
+ST,22,7,0.3182,13,0.5909,13,0.5909,2580,2737,157,0.0609,0.2391,0.4684
+HV,18,7,0.3889,11,0.6111,11,0.6111,2160,1920,-240,-0.1111,0.2786,0.5347
+S1,8,1,0.1250,2,0.2500,2,0.2500,960,97,-863,-0.8990,0.2746,0.5116
