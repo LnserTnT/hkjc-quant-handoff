@@ -1,0 +1,5 @@
+meeting_date,race_no,venue,recorded_at_hkt,model_determination,qin_hit,qpl_hit,effective_cost,return_total,profit
+2026-12-20,1,ST,11:30,ability-v2_calibrated_pre_main,1,1,120,64,-56
+2026-12-20,2,ST,12:00,ability-v2_calibrated_pre_main,0,0,120,0,-120
+2026-12-20,3,ST,12:30,ability-v2_calibrated_pre_main,0,0,120,0,-120
+2026-12-20,4,ST,13:07,stack-prior-0.14-0.78-2026-12-20-main,0,0,120,0,-120
