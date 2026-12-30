@@ -1,0 +1,744 @@
+{
+  "version": "1.0",
+  "language": "zh-hk",
+  "source": "Hong Kong Jockey Club official website (https://racing.hkjc.com/zh-hk/...)",
+  "visibility_legend": {
+    "pre_race_visible": "Known before the race starts (note: scraped from post-race localresults/corunning pages, so any late raceday changes/scratchings reflect final raceday state; true historical pre-race racecard snapshots are not archived by HKJC).",
+    "post_race": "Only known after the race finishes (results, finish times, sectional times, final win odds, dividends, stewards/incident reports, comments on running). NEVER use as pre-race model features.",
+    "metadata": "Collection provenance and join keys (source_url, fetched_at in +08:00)."
+  },
+  "tables": {
+    "races": [
+      {
+        "field": "season",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Season label e.g. 2026-27"
+      },
+      {
+        "field": "race_id",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Primary key: YYYY-MM-DD_VENUE_RNN"
+      },
+      {
+        "field": "date",
+        "type": "date",
+        "visibility": "pre_race_visible",
+        "desc": "Race date (HK time, YYYY-MM-DD)"
+      },
+      {
+        "field": "venue",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "ST (Sha Tin) or HV (Happy Valley)"
+      },
+      {
+        "field": "race_no",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Race number on the card (1..11)"
+      },
+      {
+        "field": "season_race_index",
+        "type": "integer",
+        "visibility": "metadata",
+        "desc": "HKJC cumulative season race number e.g. (317)"
+      },
+      {
+        "field": "is_cancelled",
+        "type": "boolean",
+        "visibility": "post_race",
+        "desc": "True if WIN pool refunded / race not run"
+      },
+      {
+        "field": "race_class_zh",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Official class in Traditional Chinese (e.g. 第一班..第五班, 一級賽..)"
+      },
+      {
+        "field": "rating_range",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Rating band e.g. 80-60; NULL for Group/conditions races without rating band"
+      },
+      {
+        "field": "distance_m",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Race distance in metres"
+      },
+      {
+        "field": "surface_zh",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "草地 or 全天候跑道"
+      },
+      {
+        "field": "course_raw_zh",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Raw official course string e.g. 草地 - \"A\" 賽道"
+      },
+      {
+        "field": "rail",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Rail position e.g. A 賽道, B+2 賽道, C+3 賽道"
+      },
+      {
+        "field": "going_zh",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Official going recorded on result page (does not distinguish pre-race vs post-race update)"
+      },
+      {
+        "field": "weather",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "NULL — not published on HKJC localresults"
+      },
+      {
+        "field": "weather_missing_reason",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Reason weather is NULL"
+      },
+      {
+        "field": "race_name_zh",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Official race name in Traditional Chinese"
+      },
+      {
+        "field": "prize_hkd",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Total prize money in HK$"
+      },
+      {
+        "field": "field_size_declared",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Total rows in result table (including late withdrawals shown on result page)"
+      },
+      {
+        "field": "field_size_started",
+        "type": "integer",
+        "visibility": "post_race",
+        "desc": "Runners excluding WV/WV-A/WX/WX-A/WXNR withdrawn before start"
+      },
+      {
+        "field": "scheduled_post_time_hk",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "NULL — not published on HKJC historical localresults"
+      },
+      {
+        "field": "scheduled_post_time_missing_reason",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Reason scheduled_post_time_hk is NULL"
+      },
+      {
+        "field": "actual_off_time_hk",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "NULL — HKJC publishes no reliable historical actual off time"
+      },
+      {
+        "field": "actual_off_time_missing_reason",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Reason actual_off_time_hk is NULL"
+      },
+      {
+        "field": "pool_turnover_hkd",
+        "type": "number",
+        "visibility": "post_race",
+        "desc": "NULL — HKJC historical localresults do not publish pool turnover figures"
+      },
+      {
+        "field": "pool_turnover_missing_reason",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Reason pool_turnover_hkd is NULL"
+      },
+      {
+        "field": "race_times_raw",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Cumulative leader times from race header"
+      },
+      {
+        "field": "race_sectionals_raw",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Leader sectional times from race header"
+      },
+      {
+        "field": "has_qpl_dividend",
+        "type": "boolean",
+        "visibility": "post_race",
+        "desc": "True if 位置Q (Quinella Place) appears in Dividend table"
+      },
+      {
+        "field": "source_url",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Official HKJC URL fetched"
+      },
+      {
+        "field": "fetched_at",
+        "type": "timestamp",
+        "visibility": "metadata",
+        "desc": "ISO 8601 Hong Kong time (+08:00)"
+      }
+    ],
+    "runners": [
+      {
+        "field": "season",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Season label"
+      },
+      {
+        "field": "race_id",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Foreign key to races.race_id"
+      },
+      {
+        "field": "date",
+        "type": "date",
+        "visibility": "pre_race_visible",
+        "desc": "Race date"
+      },
+      {
+        "field": "venue",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "ST or HV"
+      },
+      {
+        "field": "race_no",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Race number"
+      },
+      {
+        "field": "horse_no",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Saddlecloth number (NULL for some early scratchings)"
+      },
+      {
+        "field": "horse_id",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Permanent HKJC horse ID from href e.g. HK_2023_J037"
+      },
+      {
+        "field": "brand_code",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "HKJC brand number e.g. J037"
+      },
+      {
+        "field": "horse_name_zh",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Traditional Chinese horse name"
+      },
+      {
+        "field": "jockey_zh",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Traditional Chinese jockey name"
+      },
+      {
+        "field": "trainer_zh",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Traditional Chinese trainer name"
+      },
+      {
+        "field": "actual_wt_lbs",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Actual weight carried (lbs)"
+      },
+      {
+        "field": "declared_horse_wt_lbs",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Declared horse body weight (lbs)"
+      },
+      {
+        "field": "draw",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Barrier draw"
+      },
+      {
+        "field": "rating",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "NULL — not published on HKJC localresults (available on horse profile past-record page)"
+      },
+      {
+        "field": "rating_missing_reason",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Reason rating is NULL"
+      },
+      {
+        "field": "gear",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Official gear code joined from corunning_zh (e.g. B/TT, XB); NULL if no special gear worn or withdrawn"
+      },
+      {
+        "field": "gear_missing_reason",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Reason gear is NULL"
+      },
+      {
+        "field": "place_raw",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Raw official placing text (e.g. 1, 1 平頭馬, WV, PU, FE, UR, DISQ, DNF)"
+      },
+      {
+        "field": "place_num",
+        "type": "integer",
+        "visibility": "post_race",
+        "desc": "Numeric finishing position; NULL for non-finishers/withdrawals"
+      },
+      {
+        "field": "is_dead_heat",
+        "type": "boolean",
+        "visibility": "post_race",
+        "desc": "True if dead heat (平頭 / DH)"
+      },
+      {
+        "field": "is_non_finisher",
+        "type": "boolean",
+        "visibility": "post_race",
+        "desc": "True if place_num is NULL"
+      },
+      {
+        "field": "lbw_raw",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Raw Lengths Behind Winner string"
+      },
+      {
+        "field": "lbw",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Cleaned LBW (NULL for winner / non-finishers)"
+      },
+      {
+        "field": "running_positions",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "In-running call positions"
+      },
+      {
+        "field": "finish_time",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Official finish time (M:SS.ss)"
+      },
+      {
+        "field": "final_win_odds",
+        "type": "number",
+        "visibility": "post_race",
+        "desc": "Official final WIN odds on result page (POST-RACE; NEVER use as pre-race odds)"
+      },
+      {
+        "field": "final_place_odds",
+        "type": "number",
+        "visibility": "post_race",
+        "desc": "NULL — HKJC localresults does not publish per-runner final place odds (only winning place dividends in dividends table)"
+      },
+      {
+        "field": "final_place_odds_missing_reason",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Reason final_place_odds is NULL"
+      },
+      {
+        "field": "source_url",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Official HKJC URL fetched"
+      },
+      {
+        "field": "fetched_at",
+        "type": "timestamp",
+        "visibility": "metadata",
+        "desc": "ISO 8601 Hong Kong time (+08:00)"
+      }
+    ],
+    "dividends": [
+      {
+        "field": "season",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Season label"
+      },
+      {
+        "field": "race_id",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Foreign key to races.race_id"
+      },
+      {
+        "field": "date",
+        "type": "date",
+        "visibility": "pre_race_visible",
+        "desc": "Race date"
+      },
+      {
+        "field": "venue",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "ST or HV"
+      },
+      {
+        "field": "race_no",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Race number"
+      },
+      {
+        "field": "pool",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Official pool name in Traditional Chinese (獨贏, 位置, 連贏, 位置Q, 二重彩, 三重彩, 單T, 四連環, 四重彩, 孖寶, 三寶, 孖T, 三T, 六環彩, 騎師王, 練馬師王)"
+      },
+      {
+        "field": "combination",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Official winning combination string"
+      },
+      {
+        "field": "dividend_hkd",
+        "type": "number",
+        "visibility": "post_race",
+        "desc": "Official dividend per HK$10 unit (net of takeout); NULL if refund"
+      },
+      {
+        "field": "dividend_raw",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Raw dividend text (e.g. 27.00, 退款)"
+      },
+      {
+        "field": "is_refund",
+        "type": "boolean",
+        "visibility": "post_race",
+        "desc": "True if pool was refunded"
+      },
+      {
+        "field": "source_url",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Official HKJC URL fetched"
+      },
+      {
+        "field": "fetched_at",
+        "type": "timestamp",
+        "visibility": "metadata",
+        "desc": "ISO 8601 Hong Kong time (+08:00)"
+      }
+    ],
+    "sectionals": [
+      {
+        "field": "season",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Season label"
+      },
+      {
+        "field": "race_id",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Foreign key to races.race_id"
+      },
+      {
+        "field": "date",
+        "type": "date",
+        "visibility": "pre_race_visible",
+        "desc": "Race date"
+      },
+      {
+        "field": "venue",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "ST or HV"
+      },
+      {
+        "field": "race_no",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Race number"
+      },
+      {
+        "field": "place_raw",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Finishing order raw text"
+      },
+      {
+        "field": "horse_no",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Horse number"
+      },
+      {
+        "field": "horse_id",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Permanent HKJC horse ID"
+      },
+      {
+        "field": "brand_code",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "HKJC brand code"
+      },
+      {
+        "field": "sec1_time..sec6_time",
+        "type": "number",
+        "visibility": "post_race",
+        "desc": "Per-section time in seconds (NULL if race has fewer than 6 sections)"
+      },
+      {
+        "field": "sec1_pos..sec6_pos",
+        "type": "integer",
+        "visibility": "post_race",
+        "desc": "Running position at each section"
+      },
+      {
+        "field": "sec1_margin..sec6_margin",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Margin behind leader at each section"
+      },
+      {
+        "field": "sec1_sub200..sec6_sub200",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "200m sub-splits (first200|second200) where HKJC publishes them"
+      },
+      {
+        "field": "last_400m_time",
+        "type": "number",
+        "visibility": "post_race",
+        "desc": "Final 400m sectional time (last populated section)"
+      },
+      {
+        "field": "penultimate_200m_time",
+        "type": "number",
+        "visibility": "post_race",
+        "desc": "Penultimate 200m split of final 400m (if published)"
+      },
+      {
+        "field": "last_200m_time",
+        "type": "number",
+        "visibility": "post_race",
+        "desc": "Final 200m split of final 400m (if published)"
+      },
+      {
+        "field": "finish_time",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Official finish time"
+      },
+      {
+        "field": "source_url",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Official HKJC displaysectionaltime URL"
+      },
+      {
+        "field": "fetched_at",
+        "type": "timestamp",
+        "visibility": "metadata",
+        "desc": "ISO 8601 Hong Kong time (+08:00)"
+      }
+    ],
+    "incidents": [
+      {
+        "field": "season",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Season label"
+      },
+      {
+        "field": "race_id",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Foreign key to races.race_id"
+      },
+      {
+        "field": "date",
+        "type": "date",
+        "visibility": "pre_race_visible",
+        "desc": "Race date"
+      },
+      {
+        "field": "venue",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "ST or HV"
+      },
+      {
+        "field": "race_no",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Race number"
+      },
+      {
+        "field": "place_raw",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Raw placing text"
+      },
+      {
+        "field": "horse_no",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Horse number"
+      },
+      {
+        "field": "horse_raw",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Raw horse name + brand code"
+      },
+      {
+        "field": "brand_code",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "HKJC brand code"
+      },
+      {
+        "field": "incident_report_zh",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Raw Traditional Chinese stewards/incident report text (no derived 0/1 flags)"
+      },
+      {
+        "field": "source_url",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Official HKJC URL"
+      },
+      {
+        "field": "fetched_at",
+        "type": "timestamp",
+        "visibility": "metadata",
+        "desc": "ISO 8601 Hong Kong time (+08:00)"
+      }
+    ],
+    "comments_on_running": [
+      {
+        "field": "season",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Season label"
+      },
+      {
+        "field": "race_id",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Foreign key to races.race_id"
+      },
+      {
+        "field": "date",
+        "type": "date",
+        "visibility": "pre_race_visible",
+        "desc": "Race date"
+      },
+      {
+        "field": "venue",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "ST or HV"
+      },
+      {
+        "field": "race_no",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Race number"
+      },
+      {
+        "field": "place_raw",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Raw placing text"
+      },
+      {
+        "field": "horse_no",
+        "type": "integer",
+        "visibility": "pre_race_visible",
+        "desc": "Horse number"
+      },
+      {
+        "field": "horse_id",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Permanent HKJC horse ID"
+      },
+      {
+        "field": "brand_code",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "HKJC brand code"
+      },
+      {
+        "field": "horse_name_zh",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Traditional Chinese horse name"
+      },
+      {
+        "field": "jockey_zh",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Traditional Chinese jockey name"
+      },
+      {
+        "field": "gear",
+        "type": "string",
+        "visibility": "pre_race_visible",
+        "desc": "Official gear code (NULL if no special gear)"
+      },
+      {
+        "field": "comment_on_running_zh",
+        "type": "string",
+        "visibility": "post_race",
+        "desc": "Raw Traditional Chinese Comments on Running text"
+      },
+      {
+        "field": "source_url",
+        "type": "string",
+        "visibility": "metadata",
+        "desc": "Official HKJC corunning URL"
+      },
+      {
+        "field": "fetched_at",
+        "type": "timestamp",
+        "visibility": "metadata",
+        "desc": "ISO 8601 Hong Kong time (+08:00)"
+      }
+    ]
+  }
+}
