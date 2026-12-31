@@ -1,7 +1,7 @@
 {
-  "handoff_id": "2026-12-30-001",
-  "handoff_time_hkt": "2026-12-31T00:00:19+08:00",
-  "previous_handoff_id": "2026-12-29-001",
+  "handoff_id": "2026-12-31-001",
+  "handoff_time_hkt": "2027-01-01T00:00:14+08:00",
+  "previous_handoff_id": "2026-12-30-001",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -11,10 +11,10 @@
   "paper_balance_hkd": 731,
   "settled_bets": 150,
   "pending_bets": 0,
-  "snapshot_baseline_rows": 146080,
-  "snapshot_new_records": 282,
-  "snapshot_watermark": 146362,
-  "snapshot_note": "282 rows id 146081-146362 since previous package 2026-12-29-001 (2027-01-01 ST R1-R11 declared card, captured 2026-12-30T04:00:57.481Z). Odds status: missing 282 (odds not yet opened, oddsValue null).",
+  "snapshot_baseline_rows": 146362,
+  "snapshot_new_records": 564,
+  "snapshot_watermark": 146926,
+  "snapshot_note": "564 rows id 146363-146926 since previous package 2026-12-30-001 (2027-01-01 ST R1-R11 declared card, two captures: 2026-12-30T18:43:28.648Z manual 282 rows all missing, 2026-12-31T04:04:01.040Z scheduled 282 rows: missing_placeholder 259 (oddsRaw 999, oddsValue null, guard working), missing 14, ok 9 incl. oddsValue=1.0 x3 (semantics unverified, <=1.0 guard not enabled per user decision pending reviewer); WIN 282, PLA 282; bucket other).",
   "ledger_baseline_rows": 150,
   "ledger_new_records": 0,
   "ledger_watermark": 150,
@@ -23,7 +23,7 @@
   "anomalies_open": 0,
   "anomalies_new": 0,
   "race_segments_total": 59,
-  "race_segments_new": 11,
+  "race_segments_new": 0,
   "shadow_races": 37,
   "shadow_races_new": 0,
   "prediction_records_new": 0,
@@ -58,9 +58,9 @@
     },
     {
       "path": "audit/change_log.csv",
-      "data_rows": 16,
-      "physical_lines": 17,
-      "sha256": "772b117ffa009c4ca9aaeabbe98f931c44d41c3093eba6b046a34fe743287878"
+      "data_rows": 17,
+      "physical_lines": 18,
+      "sha256": "c427c8d5fb864569cae8704d4b66d9d700e34f8f80768afd7b4ee01efc6e1532"
     },
     {
       "path": "audit/corrections.csv",
@@ -849,16 +849,64 @@
       "sha256": "b87eaa5ed950d68116d515fe321f5a58978f8388bf21866d506b28119ffb6744"
     },
     {
+      "path": "daily/2026-12-31/anomalies.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "8409bc287528f7619653a30ccdc85c8f2876334a0ec6513a0a95a7eb8061d6bb"
+    },
+    {
+      "path": "daily/2026-12-31/daily_report.md",
+      "data_rows": 37,
+      "physical_lines": 37,
+      "sha256": "51fb0c524e79207e4a162379bc4df60eb5ac5d991b0c49ff173916fb9eba1034"
+    },
+    {
+      "path": "daily/2026-12-31/ledger_delta.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "5166d9cfaf035b47b477740ffa8e37746ed02137a0953a16dd89fbe89109f339"
+    },
+    {
+      "path": "daily/2026-12-31/model_status.json",
+      "data_rows": 62,
+      "physical_lines": 62,
+      "sha256": "42b73f83c37494c453732aeb93789ac8f4661dbe95c981329c21d0d08ac37a2a"
+    },
+    {
+      "path": "daily/2026-12-31/odds_snapshots.csv",
+      "data_rows": 564,
+      "physical_lines": 565,
+      "sha256": "13522394692f000c57f69903cabe5a4addbf745ef097fbfff6e06eabcf1c88e4"
+    },
+    {
+      "path": "daily/2026-12-31/race_segments.csv",
+      "data_rows": 59,
+      "physical_lines": 60,
+      "sha256": "35f683eaf06ed907235d9224e993371f070158c9f88422ce3b4621b6e02d95f3"
+    },
+    {
+      "path": "daily/2026-12-31/shadow_records.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "006753a3e2ef689fd39812584ea45eea018b1797cce8e4acc799f3a574b7a00b"
+    },
+    {
+      "path": "daily/2026-12-31/value_candidates.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "b87eaa5ed950d68116d515fe321f5a58978f8388bf21866d506b28119ffb6744"
+    },
+    {
       "path": "latest/daily_report.md",
-      "data_rows": 38,
-      "physical_lines": 38,
-      "sha256": "6dbccc649a2c7fccaa3a048069e6a558cfd709098fcc3584c9e14a7a799c53a7"
+      "data_rows": 37,
+      "physical_lines": 37,
+      "sha256": "51fb0c524e79207e4a162379bc4df60eb5ac5d991b0c49ff173916fb9eba1034"
     },
     {
       "path": "latest/model_status.json",
       "data_rows": 62,
       "physical_lines": 62,
-      "sha256": "8abbcb725ae03025caea3e8b0e4545cc4dcca5ad994bff54f7314893355495f1"
+      "sha256": "42b73f83c37494c453732aeb93789ac8f4661dbe95c981329c21d0d08ac37a2a"
     },
     {
       "path": "research_exports/backtest_filters_2026-12-23.csv",
