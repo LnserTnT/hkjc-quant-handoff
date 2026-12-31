@@ -1,0 +1,33 @@
+{
+ "races_2019_2026": 6683,
+ "field_lt7": 52,
+ "field_lt7_by_field": {
+  "4": 2,
+  "5": 12,
+  "6": 38
+ },
+ "withdrawal_crossing_lt7": 5,
+ "dh1": 14,
+ "dh2": 25,
+ "dh3": 26,
+ "qp_div_present_field_ge7": 6631,
+ "qp_div_present_field_lt7": 0,
+ "common_single_winner_field_ge7": 6617,
+ "v3_exclude_dh1": {
+  "races": 5867,
+  "racedays": 614,
+  "ll_market": 2.011986,
+  "ll_recal": 2.010733,
+  "ll_est": 2.009947,
+  "diff_est_minus_recal": -0.000786,
+  "boot10000_95ci": [
+   -0.001675,
+   7.5e-05
+  ],
+  "beta1_all_negative": true,
+  "beta1_range": [
+   -0.0964,
+   -0.0354
+  ]
+ }
+}
