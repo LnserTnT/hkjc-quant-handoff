@@ -1,0 +1,5 @@
+side,topn,scored_races,old_hits,new_hits,changed_races,old_only,new_only,changed_all_dh_second
+market,3,6669,1880,1877,3,3,0,True
+market,4,6669,2770,2766,4,4,0,True
+model,3,6669,1873,1871,2,2,0,True
+model,4,6669,2777,2773,4,4,0,True

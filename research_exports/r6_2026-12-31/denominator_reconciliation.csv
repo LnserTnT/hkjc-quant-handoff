@@ -1,0 +1,13 @@
+scope,races
+2019-2026 all HK races in feature store,6683
+DH 1st (no 2nd place),14
+DH 2nd (no 3rd place),25
+DH 3rd,26
+R5 yearly table Q denom (has1 & has2),6669
+R5 yearly table PQ denom (has1 & has2 & has3),6644
+"R5 per-race table denom (win.sum()==1, both pools)",6669
+Officially settleable Q (incl. DH-1st co-winner pair),6683
+Officially settleable PQ (incl. DH-1st & DH-2nd placed sets),6683
+R6 Q scoring denom (DH-1st excluded per A),6669
+R6 PQ scoring denom (all; placed set well-defined incl DH),6683
+"R6 common scoring denom (DH-1st excluded, both pools)",6669

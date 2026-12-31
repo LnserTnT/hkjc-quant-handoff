@@ -1,0 +1,3 @@
+sample,side,races_all,races_q_scored,win_top1_hits,place_top1_top3proxy_hits,q_top3_hits,q_top4_hits,pq_top3_hits,pq_top4_hits
+exclude_dh1_all_stages,market,5867,5867,1774,3593,1631,2405,3017,4047
+exclude_dh1_all_stages,est,5867,5867,1787,3589,1623,2407,3009,4051

@@ -1,0 +1,84 @@
+{
+ "all_races": {
+  "races": 5878,
+  "rows": 71620,
+  "dh1_races_in_scored": 11,
+  "quarters": "2020Q1..2026Q4",
+  "ll": {
+   "p_market": {
+    "per_winner_row": 2.0131,
+    "per_race_winner_mean": 2.0125,
+    "neg_ln_sum_winner_p": 2.0107
+   },
+   "p_recal": {
+    "per_winner_row": 2.0118,
+    "per_race_winner_mean": 2.0113,
+    "neg_ln_sum_winner_p": 2.0094
+   },
+   "p_est": {
+    "per_winner_row": 2.011,
+    "per_race_winner_mean": 2.0104,
+    "neg_ln_sum_winner_p": 2.0086
+   }
+  },
+  "diff_est_minus_recal_mean": -0.000822,
+  "bootstrap_raceday_95ci": [
+   -0.001813,
+   0.000122
+  ],
+  "bootstrap_days": 614,
+  "beta1_range": [
+   -0.1057,
+   -0.0477
+  ],
+  "beta2_range": [
+   1.0847,
+   1.1296
+  ],
+  "beta_recal_range": [
+   1.0515,
+   1.0834
+  ]
+ },
+ "exclude_dh1_all_stages": {
+  "races": 5867,
+  "rows": 71489,
+  "dh1_races_in_scored": 0,
+  "quarters": "2020Q1..2026Q4",
+  "ll": {
+   "p_market": {
+    "per_winner_row": 2.012,
+    "per_race_winner_mean": 2.012,
+    "neg_ln_sum_winner_p": 2.012
+   },
+   "p_recal": {
+    "per_winner_row": 2.0107,
+    "per_race_winner_mean": 2.0107,
+    "neg_ln_sum_winner_p": 2.0107
+   },
+   "p_est": {
+    "per_winner_row": 2.0099,
+    "per_race_winner_mean": 2.0099,
+    "neg_ln_sum_winner_p": 2.0099
+   }
+  },
+  "diff_est_minus_recal_mean": -0.000786,
+  "bootstrap_raceday_95ci": [
+   -0.00165,
+   5e-05
+  ],
+  "bootstrap_days": 614,
+  "beta1_range": [
+   -0.0964,
+   -0.0354
+  ],
+  "beta2_range": [
+   1.091,
+   1.1356
+  ],
+  "beta_recal_range": [
+   1.0616,
+   1.0973
+  ]
+ }
+}

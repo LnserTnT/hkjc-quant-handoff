@@ -1,0 +1,5 @@
+side,denominator,races,win_top1_hits,place_top1_top3proxy_hits,q_new_top3_hits,pq_top3_hits,q_new_top4_hits,pq_top4_hits
+market,common_excl_dh1,6669,2054,4118,1877,3473,2766,4633
+market,all_races,6683,2060,4126,1877,3480,2766,4642
+model,common_excl_dh1,6669,2068,4111,1871,3459,2773,4642
+model,all_races,6683,2074,4119,1871,3466,2773,4651
