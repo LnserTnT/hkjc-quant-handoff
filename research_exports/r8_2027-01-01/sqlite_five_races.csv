@@ -1,0 +1,6 @@
+date,venue,race_no,sqlite_pools,sqlite_place_rows,sqlite_qp_rows,official_place_paid,official_qp
+2022-05-22,ST,1,三重彩;二重彩;位置;單T;四連環;四重彩;獨贏;連贏,1,0,2,REFUND
+2022-10-12,HV,4,三重彩;二重彩;位置;單T;四連環;四重彩;獨贏;第三口孖寶;連贏,1,0,3,REFUND
+2023-01-01,ST,8,三重彩;二重彩;位置;單T;四連環;四重彩;獨贏;第七口孖寶;第二口孖T;連贏,1,0,2,REFUND
+2023-09-20,HV,1,三重彩;二重彩;位置;單T;四連環;四重彩;獨贏;連贏,1,0,3,REFUND
+2023-09-20,HV,3,三重彩;二重彩;位置;單T;四連環;四重彩;獨贏;第二口孖寶;連贏,1,0,2,REFUND

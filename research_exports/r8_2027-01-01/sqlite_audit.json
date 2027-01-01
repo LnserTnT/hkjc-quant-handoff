@@ -1,0 +1,23 @@
+{
+ "schema_dividend_hkd_not_null": true,
+ "schema_combination_not_null": true,
+ "schema_has_status_column": false,
+ "refund_rows_in_table": 0,
+ "dividend_null_rows": 0,
+ "total_dividend_rows": 100268,
+ "place_races_1row": 8451,
+ "place_races_3plus_rows": 479,
+ "place_3plus_racedays": 62,
+ "place_3plus_top_racedays": {
+  "2026-06-27": 11,
+  "2026-07-04": 11,
+  "2026-07-01": 11,
+  "2026-12-20": 11,
+  "2026-12-06": 11,
+  "2026-11-29": 11,
+  "2026-11-08": 11,
+  "2026-10-01": 11
+ },
+ "qp_races_with_rows": 9021,
+ "qp_races_no_rows_of_9090": 69
+}

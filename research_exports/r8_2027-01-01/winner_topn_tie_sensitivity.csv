@@ -1,0 +1,3 @@
+topn,races,market_boundary_tie_races,model_boundary_tie_races,market_hits_baseline_string_order,market_hits_horse_no_asc,market_hits_equal_weight_frac,model_hits,net_baseline,net_horse_no_asc,net_equal_weight
+3,6617,201,0,4091,4094,4092.333,4099,8,5,6.667
+4,6617,436,0,4715,4716,4717.333,4740,25,24,22.667
