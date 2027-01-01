@@ -1,0 +1,22 @@
+{
+ "round": "R9",
+ "date": "2027-01-01",
+ "base_commit": "3efc888",
+ "finding": "WIN/Q multi-rows are exact duplicates of local first-k races, not dead heats, not overseas combos",
+ "dup_races_2019plus": 139,
+ "dup_days_2019plus": 85,
+ "dup_races_all_period": 172,
+ "exact_dup_extra_rows": 1789,
+ "presence_unchanged_by_dedup": true,
+ "first_combo_conflict_races": [
+  "2017-06-21 R3",
+  "2025-02-12 R8",
+  "2026-01-11 R11"
+ ],
+ "official_page": "https://racing.hkjc.com/en-us/local/information/archive/resultsall?racedate=2019/06/02",
+ "official_2019_06_02": "ST 11 races four pools 88 rows; sqlite stores 44 first-combination rows (8 duplicated), 44 continuation rows missing; S2 WIN rows absent from sqlite",
+ "impact": "R3-R8 denominators/hits unchanged; div_rows isolated; no recalculation needed",
+ "formal_system_changed": false,
+ "real_bets": false,
+ "roi_reported": false
+}

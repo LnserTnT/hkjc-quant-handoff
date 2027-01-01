@@ -1,0 +1,32 @@
+{
+ "dividend_rows_total": 100268,
+ "exact_dup_extra_rows": 1789,
+ "dup_races_all_period": 172,
+ "dup_days_all_period": 105,
+ "dup_races_2019plus": 139,
+ "dup_days_2019plus": 85,
+ "all_dup_days_first_k_contiguous": true,
+ "venues_in_dividends": [
+  "沙田",
+  "跑馬地"
+ ],
+ "presence_unchanged_by_dedup": true,
+ "runners_key_dup_started": 0,
+ "feature_store_rows": 110986,
+ "feature_store_key_dup": 0,
+ "win_distinct_gt1_races": 0,
+ "dh1_races_all_period": 19,
+ "dh1_win_rows_all_one": true,
+ "first_combo_conflict_races": [
+  "2017-06-21 R3",
+  "2025-02-12 R8",
+  "2026-01-11 R11"
+ ],
+ "gap_summary": {
+  "n_copy_pairs": 1789,
+  "gap_min": 9,
+  "gap_median": 108.0,
+  "gap_max": 126,
+  "day_rows_median": 101.0
+ }
+}
