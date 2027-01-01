@@ -1,32 +1,32 @@
 {
-  "handoff_id": "2026-12-31-001",
-  "handoff_time_hkt": "2027-01-01T00:00:14+08:00",
-  "previous_handoff_id": "2026-12-30-001",
+  "handoff_id": "2027-01-01-001",
+  "handoff_time_hkt": "2027-01-02T00:03:25+08:00",
+  "previous_handoff_id": "2026-12-31-001",
   "status": "READY_FOR_REVIEW",
   "export_mode": "daily_increment",
   "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
   "guard_version": "odds-guard-2026-12-22-v1",
   "schema_version": "manifest-v2",
   "classification_version": "classification-v1-2026-12-29",
-  "paper_balance_hkd": 731,
-  "settled_bets": 150,
+  "paper_balance_hkd": 549.5,
+  "settled_bets": 180,
   "pending_bets": 0,
-  "snapshot_baseline_rows": 146362,
-  "snapshot_new_records": 564,
-  "snapshot_watermark": 146926,
-  "snapshot_note": "564 rows id 146363-146926 since previous package 2026-12-30-001 (2027-01-01 ST R1-R11 declared card, two captures: 2026-12-30T18:43:28.648Z manual 282 rows all missing, 2026-12-31T04:04:01.040Z scheduled 282 rows: missing_placeholder 259 (oddsRaw 999, oddsValue null, guard working), missing 14, ok 9 incl. oddsValue=1.0 x3 (semantics unverified, <=1.0 guard not enabled per user decision pending reviewer); WIN 282, PLA 282; bucket other).",
+  "snapshot_baseline_rows": 146926,
+  "snapshot_new_records": 33602,
+  "snapshot_watermark": 180966,
+  "snapshot_note": "33602 rows id 146927-180966 since previous package 2026-12-31-001 (2027-01-01 ST R1-R11 race day; WIN 16801, PLA 16801; oddsStatus ok 33602; dataStatus ok 33574, stale 28 (one tick 2027-01-01T08:58:01.694Z, R10 WIN/PLA 28 rows); oddsValue=1.0 x86 (semantics unverified, <=1.0 guard not enabled per user decision pending reviewer); bucket other 26292, T-60 2940, T-30 2466, T-10 1212, T-5 692 (bucket labels are nearest-mark, not strict windows); snapshot id gaps: 438 ids in 17 ranges not returned by exportHandoff (ranges listed in daily_report.md; cause unverified, not backfilled).",
   "ledger_baseline_rows": 150,
-  "ledger_new_records": 0,
-  "ledger_watermark": 150,
+  "ledger_new_records": 30,
+  "ledger_watermark": 180,
   "anomalies_detected": 119,
   "anomalies_resolved": 119,
   "anomalies_open": 0,
   "anomalies_new": 0,
   "race_segments_total": 59,
   "race_segments_new": 0,
-  "shadow_races": 37,
-  "shadow_races_new": 0,
-  "prediction_records_new": 0,
+  "shadow_races": 48,
+  "shadow_races_new": 11,
+  "prediction_records_new": 17,
   "entry_anomalies_new": 0,
   "model_status": {
     "model_version": "stack-prior-0.14-0.78-2026-12-20-main",
@@ -47,7 +47,7 @@
     "s1_collect_only_version": "s1_collect_only_2026-12-30",
     "s1_collect_only_effective_from": "2026-12-30T17:42:00+08:00",
     "shadow_model_version": "shadow-estimated-2026-12-23",
-    "shadow_races": 37
+    "shadow_races": 48
   },
   "files": [
     {
@@ -58,9 +58,9 @@
     },
     {
       "path": "audit/change_log.csv",
-      "data_rows": 17,
-      "physical_lines": 18,
-      "sha256": "c427c8d5fb864569cae8704d4b66d9d700e34f8f80768afd7b4ee01efc6e1532"
+      "data_rows": 18,
+      "physical_lines": 19,
+      "sha256": "bdb41b50157b0af0d34ca424e528c9c6db826c158cb372c1b5b6724cf5ef29c3"
     },
     {
       "path": "audit/corrections.csv",
@@ -897,16 +897,100 @@
       "sha256": "b87eaa5ed950d68116d515fe321f5a58978f8388bf21866d506b28119ffb6744"
     },
     {
+      "path": "daily/2027-01-01/anomalies.csv",
+      "data_rows": 0,
+      "physical_lines": 1,
+      "sha256": "8409bc287528f7619653a30ccdc85c8f2876334a0ec6513a0a95a7eb8061d6bb"
+    },
+    {
+      "path": "daily/2027-01-01/daily_report.md",
+      "data_rows": 40,
+      "physical_lines": 40,
+      "sha256": "da0779bf2c06d89203f5b2a387bb82b7e63db801dbb99949bb8d9139a58d087d"
+    },
+    {
+      "path": "daily/2027-01-01/ledger_delta.csv",
+      "data_rows": 30,
+      "physical_lines": 31,
+      "sha256": "41bfae444490eedfea2131aa74f689745d27849427ba588eb614fc80b6bdd2d1"
+    },
+    {
+      "path": "daily/2027-01-01/model_status.json",
+      "data_rows": 64,
+      "physical_lines": 64,
+      "sha256": "63ac37e2da65f3713c6c0f6cb2fba4d3658711a4739260009626025150d69fe4"
+    },
+    {
+      "path": "daily/2027-01-01/odds_snapshots.csv",
+      "data_rows": 33602,
+      "physical_lines": 33603,
+      "sha256": "b39f74ca3f642852df71c60b7cd94c4ae1383c76b121fefc4d968bce1f942075"
+    },
+    {
+      "path": "daily/2027-01-01/odds_snapshots_part01.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "b5382cd98de58d86f62619162b18eba4345a817029712aa2f10c101679f7b571"
+    },
+    {
+      "path": "daily/2027-01-01/odds_snapshots_part02.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "f5cbe2c0bb70a864954af50130af25781c63c892fdda4a3fc8fc1b58163bf3ca"
+    },
+    {
+      "path": "daily/2027-01-01/odds_snapshots_part03.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "22e116a2a7b7cd89357d7aa54c9a4647db5a065dd4740e8dc2f1c75b04590e0f"
+    },
+    {
+      "path": "daily/2027-01-01/odds_snapshots_part04.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "0fccbdb5ddf5e827c78815b902cda0cb2bf00083fd2579408d53874019b462a2"
+    },
+    {
+      "path": "daily/2027-01-01/odds_snapshots_part05.csv",
+      "data_rows": 6336,
+      "physical_lines": 6337,
+      "sha256": "09e2a444ca785927c4a95c9fd5eda8c39dd73b7ad8db13c2250161b4749109c0"
+    },
+    {
+      "path": "daily/2027-01-01/odds_snapshots_part06.csv",
+      "data_rows": 1922,
+      "physical_lines": 1923,
+      "sha256": "67951b7d8b97ec0bcba1e4db84ec0498e420015f664d45d0e2dc62db7c14a7a0"
+    },
+    {
+      "path": "daily/2027-01-01/race_segments.csv",
+      "data_rows": 59,
+      "physical_lines": 60,
+      "sha256": "ec7f7b9a4364be1fc2be308f2d3ebf81847388138bdc86d6771317a2e9b31338"
+    },
+    {
+      "path": "daily/2027-01-01/shadow_records.csv",
+      "data_rows": 141,
+      "physical_lines": 142,
+      "sha256": "476d2d6e499de1df65311f3ddbce07b5e7d7e664e4166e7bd292e371bc88aa41"
+    },
+    {
+      "path": "daily/2027-01-01/value_candidates.csv",
+      "data_rows": 30,
+      "physical_lines": 31,
+      "sha256": "843d1bb9937c37ed2791e69a26b627fbfbda8226245d4c3e68f5421233cdc116"
+    },
+    {
       "path": "latest/daily_report.md",
-      "data_rows": 37,
-      "physical_lines": 37,
-      "sha256": "51fb0c524e79207e4a162379bc4df60eb5ac5d991b0c49ff173916fb9eba1034"
+      "data_rows": 40,
+      "physical_lines": 40,
+      "sha256": "da0779bf2c06d89203f5b2a387bb82b7e63db801dbb99949bb8d9139a58d087d"
     },
     {
       "path": "latest/model_status.json",
-      "data_rows": 62,
-      "physical_lines": 62,
-      "sha256": "42b73f83c37494c453732aeb93789ac8f4661dbe95c981329c21d0d08ac37a2a"
+      "data_rows": 64,
+      "physical_lines": 64,
+      "sha256": "63ac37e2da65f3713c6c0f6cb2fba4d3658711a4739260009626025150d69fe4"
     },
     {
       "path": "research_exports/backtest_filters_2026-12-23.csv",
