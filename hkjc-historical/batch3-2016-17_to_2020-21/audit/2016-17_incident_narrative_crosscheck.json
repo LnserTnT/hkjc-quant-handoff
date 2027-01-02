@@ -1,0 +1,3237 @@
+{
+  "season": "2016-17",
+  "narrative_races": 807,
+  "summary": {
+    "narrative_found_in_racereportfull": 807
+  },
+  "races": [
+    {
+      "race_id": "2016-09-03_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-03_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-03_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-03_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-03_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-03_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-03_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-03_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-03_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-03_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-07_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-07_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-07_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-07_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-07_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-07_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-07_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-07_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-11_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-11_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-11_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-11_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-11_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-11_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-11_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-11_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-11_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-11_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-18_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-18_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-18_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-18_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-18_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-18_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-18_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-18_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-18_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-18_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-21_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-21_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-21_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-21_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-21_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-21_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-21_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-21_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-25_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-25_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-25_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-25_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-25_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-25_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-25_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-25_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-25_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-25_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-28_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-28_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-28_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-28_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-28_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-28_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-28_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-09-28_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-01_ST_R11",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-05_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-05_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-05_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-05_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-05_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-05_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-05_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-05_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-08_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-08_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-08_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-08_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-08_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-08_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-08_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-08_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-08_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-08_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-12_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-12_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-12_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-12_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-12_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-12_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-12_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-12_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-16_ST_R11",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-19_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-19_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-19_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-19_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-19_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-19_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-19_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-19_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-23_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-23_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-23_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-23_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-23_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-23_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-23_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-23_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-23_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-23_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-26_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-26_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-26_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-26_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-26_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-26_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-26_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-26_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-30_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-30_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-30_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-30_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-30_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-30_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-30_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-30_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-30_HV_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-10-30_HV_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-02_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-02_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-02_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-02_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-02_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-02_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-02_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-02_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-06_ST_R11",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-09_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-09_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-09_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-09_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-09_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-09_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-09_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-09_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-12_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-12_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-12_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-12_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-12_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-12_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-12_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-12_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-12_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-12_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-16_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-16_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-16_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-16_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-16_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-16_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-16_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-16_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-20_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-20_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-20_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-20_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-20_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-20_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-20_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-20_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-20_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-20_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-23_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-23_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-23_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-23_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-23_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-23_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-23_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-23_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-27_ST_R11",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-30_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-30_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-30_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-30_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-30_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-30_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-30_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-11-30_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-04_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-04_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-04_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-04_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-04_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-04_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-04_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-04_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-04_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-04_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-07_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-07_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-07_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-07_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-07_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-07_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-07_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-07_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-07_HV_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-11_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-11_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-11_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-11_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-11_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-11_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-11_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-11_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-11_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-11_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-14_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-14_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-14_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-14_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-14_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-14_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-14_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-14_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-17_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-17_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-17_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-17_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-17_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-17_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-17_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-17_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-17_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-17_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-22_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-22_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-22_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-22_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-22_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-22_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-22_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-22_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2016-12-27_ST_R11",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-01_ST_R11",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-04_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-04_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-04_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-04_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-04_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-04_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-04_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-04_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-08_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-08_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-08_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-08_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-08_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-08_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-08_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-08_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-08_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-08_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-11_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-11_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-11_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-11_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-11_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-11_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-11_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-11_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-14_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-14_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-14_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-14_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-14_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-14_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-14_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-14_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-14_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-14_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-18_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-18_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-18_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-18_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-18_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-18_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-18_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-18_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-22_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-22_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-22_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-22_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-22_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-22_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-22_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-22_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-22_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-22_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-25_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-25_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-25_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-25_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-25_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-25_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-25_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-25_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-25_HV_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-01-30_ST_R11",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-02_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-02_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-02_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-02_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-02_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-02_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-02_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-02_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-05_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-05_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-05_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-05_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-05_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-05_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-05_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-05_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-05_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-05_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-08_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-08_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-08_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-08_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-08_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-08_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-08_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-08_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-11_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-11_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-11_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-11_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-11_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-11_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-11_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-11_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-11_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-11_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-15_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-15_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-15_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-15_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-15_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-15_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-15_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-15_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-19_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-19_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-19_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-19_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-19_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-19_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-19_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-19_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-19_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-19_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-22_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-22_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-22_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-22_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-22_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-22_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-22_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-22_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-26_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-26_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-26_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-26_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-26_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-26_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-26_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-26_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-26_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-02-26_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-01_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-01_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-01_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-01_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-01_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-01_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-01_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-01_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-05_ST_R11",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-08_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-08_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-08_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-08_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-08_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-08_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-08_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-08_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-12_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-12_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-12_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-12_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-12_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-12_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-12_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-12_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-12_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-12_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-15_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-15_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-15_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-15_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-15_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-15_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-15_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-15_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-19_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-19_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-19_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-19_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-19_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-19_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-19_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-19_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-19_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-19_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-22_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-22_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-22_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-22_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-22_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-22_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-22_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-22_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-26_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-26_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-26_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-26_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-26_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-26_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-26_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-26_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-26_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-26_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-29_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-29_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-29_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-29_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-29_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-29_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-29_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-03-29_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-02_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-02_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-02_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-02_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-02_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-02_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-02_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-02_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-02_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-02_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-05_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-05_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-05_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-05_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-05_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-05_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-05_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-05_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-09_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-09_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-09_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-09_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-09_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-09_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-09_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-09_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-09_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-09_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-12_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-12_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-12_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-12_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-12_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-12_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-12_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-12_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-17_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-17_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-17_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-17_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-17_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-17_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-17_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-17_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-17_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-17_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-20_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-20_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-20_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-20_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-20_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-20_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-20_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-20_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-23_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-23_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-23_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-23_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-23_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-23_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-23_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-23_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-23_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-23_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-26_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-26_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-26_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-26_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-26_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-26_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-26_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-26_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-30_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-30_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-30_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-30_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-30_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-30_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-30_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-30_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-30_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-04-30_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-03_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-03_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-03_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-03_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-03_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-03_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-03_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-03_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-07_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-07_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-07_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-07_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-07_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-07_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-07_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-07_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-07_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-07_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-10_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-10_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-10_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-10_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-10_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-10_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-10_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-10_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-13_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-13_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-13_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-13_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-13_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-13_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-13_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-13_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-13_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-13_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-17_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-17_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-17_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-17_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-17_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-17_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-17_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-17_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-21_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-21_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-21_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-21_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-21_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-21_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-21_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-21_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-21_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-21_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-24_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-24_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-24_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-24_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-24_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-24_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-24_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-24_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-28_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-28_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-28_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-28_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-28_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-28_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-28_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-28_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-28_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-28_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-31_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-31_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-31_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-31_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-31_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-31_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-31_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-05-31_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-04_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-04_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-04_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-04_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-04_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-04_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-04_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-04_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-04_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-04_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-07_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-07_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-07_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-07_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-07_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-07_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-07_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-07_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-11_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-11_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-11_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-11_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-11_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-11_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-11_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-11_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-11_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-11_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-14_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-14_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-14_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-14_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-14_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-14_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-14_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-14_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-18_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-18_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-18_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-18_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-18_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-18_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-18_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-18_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-18_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-18_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-21_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-21_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-21_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-21_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-21_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-21_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-21_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-21_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-25_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-25_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-25_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-25_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-25_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-25_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-25_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-25_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-25_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-25_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-28_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-28_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-28_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-28_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-28_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-28_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-28_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-06-28_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-01_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-01_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-01_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-01_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-01_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-01_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-01_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-01_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-01_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-01_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-09_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-09_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-09_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-09_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-09_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-09_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-09_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-09_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-09_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-09_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-12_HV_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-12_HV_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-12_HV_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-12_HV_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-12_HV_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-12_HV_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-12_HV_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-12_HV_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R01",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R02",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R03",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R04",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R05",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R06",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R07",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R08",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R09",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R10",
+      "status": "narrative_found_in_racereportfull"
+    },
+    {
+      "race_id": "2017-07-16_ST_R11",
+      "status": "narrative_found_in_racereportfull"
+    }
+  ]
+}
