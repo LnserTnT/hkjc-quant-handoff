@@ -1,0 +1,11 @@
+sample,pool,metric,races,market_hits,model_hits
+all_single_winner,WIN,win_top1,6669,2054,2068
+all_single_winner,WIN,win_in_top4,6669,4761,4786
+all_single_winner,PLACE,place_top1,6669,4118,4111
+all_single_winner,Q,q_in_top4,6644,2754,2761
+all_single_winner,QP,place_two_in_top4,6617,4582,4591
+exclude_disq_races,WIN,win_top1,6665,2054,2068
+exclude_disq_races,WIN,win_in_top4,6665,4757,4782
+exclude_disq_races,PLACE,place_top1,6665,4115,4108
+exclude_disq_races,Q,q_in_top4,6640,2752,2759
+exclude_disq_races,QP,place_two_in_top4,6613,4579,4588

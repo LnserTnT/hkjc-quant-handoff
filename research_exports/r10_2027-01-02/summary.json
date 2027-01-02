@@ -1,0 +1,44 @@
+{
+ "round": "R10",
+ "date": "2027-01-02",
+ "base_commit": "c049d41",
+ "disq_total_races": 6,
+ "disq_in_fs_all": true,
+ "qp_status_counts": {
+  "truncated_subset": 8554,
+  "complete_exact_set": 464,
+  "expected0_no_rows": 69,
+  "partial_overlap_inconsistent": 3
+ },
+ "qp_complete_exact": 464,
+ "qp_expected0_no_rows": 69,
+ "snapshot_gaps": {
+  "segments": 17,
+  "ids": 438,
+  "export_recheck": "attempted once read-only 2027-01-02, refused owner-only; existence unknown"
+ },
+ "v3_exclude_dh1": {
+  "races": 5867,
+  "ll_market": 2.011986,
+  "ll_recal": 2.010733,
+  "ll_est": 2.009947,
+  "delta_est_minus_recal": -0.000786,
+  "beta1_min": -0.0964,
+  "beta1_max": -0.0354,
+  "beta1_all_negative": true
+ },
+ "v3_exclude_dh1_disq": {
+  "races": 5863,
+  "ll_market": 2.012068,
+  "ll_recal": 2.010826,
+  "ll_est": 2.01006,
+  "delta_est_minus_recal": -0.000766,
+  "beta1_min": -0.0953,
+  "beta1_max": -0.0355,
+  "beta1_all_negative": true
+ },
+ "formal_system_changed": false,
+ "schedule_or_watermark_changed": false,
+ "real_bets": false,
+ "roi_reported": false
+}

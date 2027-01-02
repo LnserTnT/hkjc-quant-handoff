@@ -1,0 +1,7 @@
+date,venue,race_no,disq_horse,fs_rows,fs_field_size_calc,disq_in_fs,disq_win_label,disq_place_num,race_win_label_sum,p_market_sum,disq_p_market
+2017-06-21,跑馬地,3,6,12,12,True,0,,1,1.0,0.370321
+2018-02-04,沙田,2,3,12,12,True,0,,1,1.0,0.385043
+2021-07-01,沙田,2,5,12,12,True,0,,1,1.0,0.037292
+2025-02-12,沙田,8,12,11,11,True,0,,1,1.0,0.157199
+2026-01-11,沙田,11,6,14,14,True,0,,1,1.0,0.081267
+2026-02-22,沙田,7,1,14,14,True,0,,1,1.0,0.227002

@@ -1,0 +1,9 @@
+year,pool,date,venue,race_no,field,expected_n,stored_distinct_n,stored_rows,dh_third,status
+2017,WIN,2017-06-21,跑馬地,3,12,1,1,1,False,partial_overlap_inconsistent
+2017,PLACE,2017-06-21,跑馬地,3,12,3,1,1,False,partial_overlap_inconsistent
+2017,Q,2017-06-21,跑馬地,3,12,1,1,1,False,partial_overlap_inconsistent
+2025,Q,2025-02-12,沙田,8,11,1,1,1,False,partial_overlap_inconsistent
+2026,Q,2026-01-11,沙田,11,14,1,1,1,False,partial_overlap_inconsistent
+2017,QP,2017-06-21,跑馬地,3,12,3,1,1,False,partial_overlap_inconsistent
+2025,QP,2025-02-12,沙田,8,11,3,1,1,False,partial_overlap_inconsistent
+2026,QP,2026-01-11,沙田,11,14,3,1,1,False,partial_overlap_inconsistent

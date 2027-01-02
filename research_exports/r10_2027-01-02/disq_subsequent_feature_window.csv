@@ -1,0 +1,4 @@
+date,venue,race_no,decision,window_days,subsequent_rows_same_horses,subsequent_rows_same_jockeys,subsequent_rows_same_trainers,disq_horse_next_start
+2017-06-21,HV,3,2017-09-19,90,10,688,637,2018-01-10
+2025-02-12,ST,8,2025-04-14,61,20,957,1148,2025-03-26
+2026-01-11,ST,11,2026-03-10,58,25,1283,1346,2026-01-18

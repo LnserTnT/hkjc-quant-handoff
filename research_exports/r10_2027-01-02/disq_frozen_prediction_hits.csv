@@ -1,0 +1,13 @@
+date,venue,race_no,basis,side,win_in_top3,place_two_in_top3,q_in_top3,win_in_top4,place_two_in_top4,q_in_top4,win_top1,place_top1
+2017-06-21,HV,3,revised_placings,market,0,0,0,0,0,0,0,0
+2017-06-21,HV,3,revised_placings,ability_recon,0,0,0,0,0,0,0,0
+2017-06-21,HV,3,paid_crossing,market,1,1,0,1,1,0,1,1
+2017-06-21,HV,3,paid_crossing,ability_recon,1,0,0,1,1,0,1,1
+2025-02-12,ST,8,revised_placings,market,1,1,1,1,1,1,0,1
+2025-02-12,ST,8,revised_placings,model_wf,1,1,1,1,1,1,0,1
+2025-02-12,ST,8,paid_crossing,market,1,1,1,1,1,1,0,1
+2025-02-12,ST,8,paid_crossing,model_wf,1,1,1,1,1,1,0,1
+2026-01-11,ST,11,revised_placings,market,1,1,0,1,1,0,0,1
+2026-01-11,ST,11,revised_placings,model_wf,1,1,0,1,1,0,0,1
+2026-01-11,ST,11,paid_crossing,market,1,0,0,1,0,0,0,0
+2026-01-11,ST,11,paid_crossing,model_wf,1,0,0,1,0,0,0,0

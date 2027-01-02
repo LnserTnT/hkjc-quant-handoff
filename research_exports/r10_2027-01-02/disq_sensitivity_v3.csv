@@ -1,0 +1,3 @@
+sample,races,ll_market,ll_recal,ll_est,delta_est_minus_recal,beta1_min,beta1_max,beta1_all_negative
+exclude_dh1_only_R7_main,5867,2.011986,2.010733,2.009947,-0.000786,-0.0964,-0.0354,True
+exclude_dh1_and_disq,5863,2.012068,2.010826,2.01006,-0.000766,-0.0953,-0.0355,True
