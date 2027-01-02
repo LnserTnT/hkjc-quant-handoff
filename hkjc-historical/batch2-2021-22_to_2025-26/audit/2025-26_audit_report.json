@@ -1,0 +1,843 @@
+{
+  "season": "2025-26",
+  "language": "zh-hk",
+  "generated_at": "2026-12-31T05:19:26+08:00",
+  "date_coverage": {
+    "first_date": "2025-09-07",
+    "last_date": "2026-07-15"
+  },
+  "meetings_discovered_on_fixture": 89,
+  "meetings_completed_with_results": 88,
+  "fixture_meetings_without_results": [
+    "2025-09-24_HV"
+  ],
+  "races_total": 868,
+  "races_cancelled": 3,
+  "races_valid": 865,
+  "runners_total": 10947,
+  "runners_placed": 10779,
+  "runners_non_finishers": 168,
+  "dividends_rows": 14090,
+  "pools_present": {
+    "位置": 2597,
+    "位置Q": 2595,
+    "四重彩": 876,
+    "三重彩": 875,
+    "二重彩": 872,
+    "獨贏": 871,
+    "單T": 871,
+    "連贏": 869,
+    "四連環": 869,
+    "第一口孖寶": 178,
+    "第六口孖寶": 178,
+    "第二口孖寶": 176,
+    "第三口孖寶": 176,
+    "第四口孖寶": 176,
+    "第一口三寶": 176,
+    "第五口孖寶": 176,
+    "第七口孖寶": 175,
+    "第二口三寶": 174,
+    "第八口孖寶": 166,
+    "六環彩": 161,
+    "第九口孖寶": 97,
+    "第二口孖T": 89,
+    "第三口孖T": 89,
+    "第四口孖T": 89,
+    "第一口孖T": 88,
+    "三T(安慰獎)": 88,
+    "騎師王 1": 88,
+    "練馬師王 1": 88,
+    "第十口孖寶": 62,
+    "三T": 56,
+    "第五口孖T": 49
+  },
+  "sectionals_rows": 10869,
+  "incidents_rows": 10961,
+  "incidents_table_runner_rows": 10961,
+  "incidents_narrative_race_rows": 0,
+  "incidents_narrative_derived_by_horse_rows": 0,
+  "incident_narrative_crosscheck": {},
+  "comments_on_running_rows": 10797,
+  "tables": {
+    "races": {
+      "rows": 868,
+      "key_fields": [
+        "race_id"
+      ],
+      "duplicate_keys": 0,
+      "duplicate_rate": 0.0,
+      "missing_rates": {
+        "season": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_id": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "date": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "venue": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_no": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "season_race_index": {
+          "missing_count": 2,
+          "missing_rate": 0.002304
+        },
+        "is_cancelled": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_class_zh": {
+          "missing_count": 2,
+          "missing_rate": 0.002304
+        },
+        "rating_range": {
+          "missing_count": 41,
+          "missing_rate": 0.047235
+        },
+        "distance_m": {
+          "missing_count": 2,
+          "missing_rate": 0.002304
+        },
+        "surface_zh": {
+          "missing_count": 2,
+          "missing_rate": 0.002304
+        },
+        "course_raw_zh": {
+          "missing_count": 2,
+          "missing_rate": 0.002304
+        },
+        "rail": {
+          "missing_count": 2,
+          "missing_rate": 0.002304
+        },
+        "going_zh": {
+          "missing_count": 3,
+          "missing_rate": 0.003456
+        },
+        "weather": {
+          "missing_count": 868,
+          "missing_rate": 1.0
+        },
+        "weather_missing_reason": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_name_zh": {
+          "missing_count": 2,
+          "missing_rate": 0.002304
+        },
+        "prize_hkd": {
+          "missing_count": 2,
+          "missing_rate": 0.002304
+        },
+        "field_size_declared": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "field_size_started": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "scheduled_post_time_hk": {
+          "missing_count": 868,
+          "missing_rate": 1.0
+        },
+        "scheduled_post_time_missing_reason": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "actual_off_time_hk": {
+          "missing_count": 868,
+          "missing_rate": 1.0
+        },
+        "actual_off_time_missing_reason": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "pool_turnover_hkd": {
+          "missing_count": 868,
+          "missing_rate": 1.0
+        },
+        "pool_turnover_missing_reason": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_times_raw": {
+          "missing_count": 3,
+          "missing_rate": 0.003456
+        },
+        "race_sectionals_raw": {
+          "missing_count": 3,
+          "missing_rate": 0.003456
+        },
+        "has_qpl_dividend": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "source_url": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "fetched_at": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        }
+      }
+    },
+    "runners": {
+      "rows": 10947,
+      "key_fields": [
+        "race_id",
+        "brand_code",
+        "horse_no"
+      ],
+      "duplicate_keys": 0,
+      "duplicate_rate": 0.0,
+      "missing_rates": {
+        "season": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_id": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "date": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "venue": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_no": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "horse_no": {
+          "missing_count": 78,
+          "missing_rate": 0.007125
+        },
+        "horse_id": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "brand_code": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "horse_name_zh": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "jockey_zh": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "trainer_zh": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "actual_wt_lbs": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "declared_horse_wt_lbs": {
+          "missing_count": 150,
+          "missing_rate": 0.013702
+        },
+        "draw": {
+          "missing_count": 149,
+          "missing_rate": 0.013611
+        },
+        "rating": {
+          "missing_count": 10947,
+          "missing_rate": 1.0
+        },
+        "rating_missing_reason": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "gear": {
+          "missing_count": 1614,
+          "missing_rate": 0.147438
+        },
+        "gear_missing_reason": {
+          "missing_count": 9333,
+          "missing_rate": 0.852562
+        },
+        "place_raw": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "place_num": {
+          "missing_count": 168,
+          "missing_rate": 0.015347
+        },
+        "is_dead_heat": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "is_non_finisher": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "lbw_raw": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "lbw": {
+          "missing_count": 1030,
+          "missing_rate": 0.09409
+        },
+        "running_positions": {
+          "missing_count": 154,
+          "missing_rate": 0.014068
+        },
+        "finish_time": {
+          "missing_count": 166,
+          "missing_rate": 0.015164
+        },
+        "final_win_odds": {
+          "missing_count": 150,
+          "missing_rate": 0.013702
+        },
+        "final_place_odds": {
+          "missing_count": 10947,
+          "missing_rate": 1.0
+        },
+        "final_place_odds_missing_reason": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "source_url": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "fetched_at": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        }
+      }
+    },
+    "dividends": {
+      "rows": 14090,
+      "key_fields": [
+        "race_id",
+        "pool",
+        "combination"
+      ],
+      "duplicate_keys": 0,
+      "duplicate_rate": 0.0,
+      "missing_rates": {
+        "season": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_id": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "date": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "venue": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_no": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "pool": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "combination": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "dividend_hkd": {
+          "missing_count": 205,
+          "missing_rate": 0.014549
+        },
+        "dividend_raw": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "is_refund": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "source_url": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "fetched_at": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        }
+      }
+    },
+    "sectionals": {
+      "rows": 10869,
+      "key_fields": [
+        "race_id",
+        "brand_code",
+        "horse_no"
+      ],
+      "duplicate_keys": 0,
+      "duplicate_rate": 0.0,
+      "missing_rates": {
+        "season": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_id": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "date": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "venue": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_no": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "place_raw": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "horse_no": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "horse_id": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "brand_code": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "sec1_time": {
+          "missing_count": 76,
+          "missing_rate": 0.006992
+        },
+        "sec2_time": {
+          "missing_count": 79,
+          "missing_rate": 0.007268
+        },
+        "sec3_time": {
+          "missing_count": 82,
+          "missing_rate": 0.007544
+        },
+        "sec4_time": {
+          "missing_count": 5317,
+          "missing_rate": 0.489189
+        },
+        "sec5_time": {
+          "missing_count": 9720,
+          "missing_rate": 0.894287
+        },
+        "sec6_time": {
+          "missing_count": 10739,
+          "missing_rate": 0.988039
+        },
+        "sec1_pos": {
+          "missing_count": 76,
+          "missing_rate": 0.006992
+        },
+        "sec2_pos": {
+          "missing_count": 79,
+          "missing_rate": 0.007268
+        },
+        "sec3_pos": {
+          "missing_count": 82,
+          "missing_rate": 0.007544
+        },
+        "sec4_pos": {
+          "missing_count": 5317,
+          "missing_rate": 0.489189
+        },
+        "sec5_pos": {
+          "missing_count": 9720,
+          "missing_rate": 0.894287
+        },
+        "sec6_pos": {
+          "missing_count": 10739,
+          "missing_rate": 0.988039
+        },
+        "sec1_margin": {
+          "missing_count": 76,
+          "missing_rate": 0.006992
+        },
+        "sec2_margin": {
+          "missing_count": 79,
+          "missing_rate": 0.007268
+        },
+        "sec3_margin": {
+          "missing_count": 82,
+          "missing_rate": 0.007544
+        },
+        "sec4_margin": {
+          "missing_count": 5317,
+          "missing_rate": 0.489189
+        },
+        "sec5_margin": {
+          "missing_count": 9720,
+          "missing_rate": 0.894287
+        },
+        "sec6_margin": {
+          "missing_count": 10739,
+          "missing_rate": 0.988039
+        },
+        "sec1_sub200": {
+          "missing_count": 10869,
+          "missing_rate": 1.0
+        },
+        "sec2_sub200": {
+          "missing_count": 5636,
+          "missing_rate": 0.518539
+        },
+        "sec3_sub200": {
+          "missing_count": 1233,
+          "missing_rate": 0.113442
+        },
+        "sec4_sub200": {
+          "missing_count": 5447,
+          "missing_rate": 0.50115
+        },
+        "sec5_sub200": {
+          "missing_count": 9720,
+          "missing_rate": 0.894287
+        },
+        "sec6_sub200": {
+          "missing_count": 10739,
+          "missing_rate": 0.988039
+        },
+        "last_400m_time": {
+          "missing_count": 76,
+          "missing_rate": 0.006992
+        },
+        "penultimate_200m_time": {
+          "missing_count": 80,
+          "missing_rate": 0.00736
+        },
+        "last_200m_time": {
+          "missing_count": 80,
+          "missing_rate": 0.00736
+        },
+        "finish_time": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "source_url": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "fetched_at": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        }
+      }
+    },
+    "incidents": {
+      "rows": 10961,
+      "key_fields": [
+        "race_id",
+        "brand_code",
+        "horse_no"
+      ],
+      "duplicate_keys": 0,
+      "duplicate_rate": 0.0,
+      "missing_rates": {
+        "season": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_id": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "date": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "venue": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_no": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "place_raw": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "horse_no": {
+          "missing_count": 78,
+          "missing_rate": 0.007116
+        },
+        "horse_raw": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "brand_code": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "incident_report_zh": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "format": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "derived": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "source_url": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "fetched_at": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        }
+      }
+    },
+    "comments_on_running": {
+      "rows": 10797,
+      "key_fields": [
+        "race_id",
+        "brand_code",
+        "horse_no"
+      ],
+      "duplicate_keys": 0,
+      "duplicate_rate": 0.0,
+      "missing_rates": {
+        "season": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_id": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "date": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "venue": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "race_no": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "place_raw": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "horse_no": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "horse_id": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "brand_code": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "horse_name_zh": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "jockey_zh": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "gear": {
+          "missing_count": 1464,
+          "missing_rate": 0.135593
+        },
+        "comment_on_running_zh": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "source_url": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        },
+        "fetched_at": {
+          "missing_count": 0,
+          "missing_rate": 0.0
+        }
+      }
+    }
+  },
+  "sha256_manifest": [
+    {
+      "path": "cleaned/2025-26/races.csv",
+      "bytes": 477643,
+      "sha256": "5cbafe0ae0ca81045bb34efd4c95877dd09ccab30f4aa2d092cce15b1c5b5c8c"
+    },
+    {
+      "path": "cleaned/2025-26/races.jsonl",
+      "bytes": 1031454,
+      "sha256": "2674b0d5a4140da6f876c9b01999857e2cc95df4dae72e09fb48ced90fa40d6a"
+    },
+    {
+      "path": "2025-26/races.csv",
+      "bytes": 477643,
+      "sha256": "5cbafe0ae0ca81045bb34efd4c95877dd09ccab30f4aa2d092cce15b1c5b5c8c"
+    },
+    {
+      "path": "2025-26/races.jsonl",
+      "bytes": 1031454,
+      "sha256": "2674b0d5a4140da6f876c9b01999857e2cc95df4dae72e09fb48ced90fa40d6a"
+    },
+    {
+      "path": "cleaned/2025-26/runners.csv",
+      "bytes": 4448644,
+      "sha256": "cf977b74dd979d1c49ed20a675cf7026a8c6e4f8a872a88d8dad3efec8b94434"
+    },
+    {
+      "path": "cleaned/2025-26/runners.jsonl",
+      "bytes": 10408921,
+      "sha256": "6bd2273bd5dbfe55a45023a3c2fb3aae31324ae61f3c097e4baf00326d9a542f"
+    },
+    {
+      "path": "2025-26/runners.csv",
+      "bytes": 4448644,
+      "sha256": "cf977b74dd979d1c49ed20a675cf7026a8c6e4f8a872a88d8dad3efec8b94434"
+    },
+    {
+      "path": "2025-26/runners.jsonl",
+      "bytes": 10408921,
+      "sha256": "6bd2273bd5dbfe55a45023a3c2fb3aae31324ae61f3c097e4baf00326d9a542f"
+    },
+    {
+      "path": "cleaned/2025-26/dividends.csv",
+      "bytes": 3061033,
+      "sha256": "c60aede7fc208910d8d3ec5669d92dda0810238e4f6a2bace2f780afbbdccdc6"
+    },
+    {
+      "path": "cleaned/2025-26/dividends.jsonl",
+      "bytes": 5502781,
+      "sha256": "8fc168917eb5d8e2bb97f8dbee511611f817bd4abd257fb47f2a82adac069510"
+    },
+    {
+      "path": "2025-26/dividends.csv",
+      "bytes": 3061033,
+      "sha256": "c60aede7fc208910d8d3ec5669d92dda0810238e4f6a2bace2f780afbbdccdc6"
+    },
+    {
+      "path": "2025-26/dividends.jsonl",
+      "bytes": 5502781,
+      "sha256": "8fc168917eb5d8e2bb97f8dbee511611f817bd4abd257fb47f2a82adac069510"
+    },
+    {
+      "path": "cleaned/2025-26/sectionals.csv",
+      "bytes": 3317429,
+      "sha256": "5d31b6a90a4e3beb3f0de07ab905744a3070005a51ec811dcb25f3ab7804f436"
+    },
+    {
+      "path": "cleaned/2025-26/sectionals.jsonl",
+      "bytes": 10371546,
+      "sha256": "3606eac46a44a03111692f8a3c226c71cf03c7167d6ab5828c8077ba1a2f6960"
+    },
+    {
+      "path": "2025-26/sectionals.csv",
+      "bytes": 3317429,
+      "sha256": "5d31b6a90a4e3beb3f0de07ab905744a3070005a51ec811dcb25f3ab7804f436"
+    },
+    {
+      "path": "2025-26/sectionals.jsonl",
+      "bytes": 10371546,
+      "sha256": "3606eac46a44a03111692f8a3c226c71cf03c7167d6ab5828c8077ba1a2f6960"
+    },
+    {
+      "path": "cleaned/2025-26/incidents.csv",
+      "bytes": 4211145,
+      "sha256": "9f75918419f1037cf15ec779953775cb47f78bdc81c987fbfc956b84c65474e4"
+    },
+    {
+      "path": "cleaned/2025-26/incidents.jsonl",
+      "bytes": 6491214,
+      "sha256": "594cfb1311f9e37e691007277f4dbfda16eede05763942edfd86c82a2354018e"
+    },
+    {
+      "path": "2025-26/incidents.csv",
+      "bytes": 4211145,
+      "sha256": "9f75918419f1037cf15ec779953775cb47f78bdc81c987fbfc956b84c65474e4"
+    },
+    {
+      "path": "2025-26/incidents.jsonl",
+      "bytes": 6491214,
+      "sha256": "594cfb1311f9e37e691007277f4dbfda16eede05763942edfd86c82a2354018e"
+    },
+    {
+      "path": "cleaned/2025-26/comments_on_running.csv",
+      "bytes": 3575092,
+      "sha256": "89b9c331d2c28247431aa5443fd5f21e63ea3ecbe99a0a09c71d001a5ef32fc2"
+    },
+    {
+      "path": "cleaned/2025-26/comments_on_running.jsonl",
+      "bytes": 6082775,
+      "sha256": "d8f93dbc7150fa75e4e345b0943e0f5764e6efa733e8aa54172e9335bde41239"
+    },
+    {
+      "path": "2025-26/comments_on_running.csv",
+      "bytes": 3575092,
+      "sha256": "89b9c331d2c28247431aa5443fd5f21e63ea3ecbe99a0a09c71d001a5ef32fc2"
+    },
+    {
+      "path": "2025-26/comments_on_running.jsonl",
+      "bytes": 6082775,
+      "sha256": "d8f93dbc7150fa75e4e345b0943e0f5764e6efa733e8aa54172e9335bde41239"
+    },
+    {
+      "path": "cleaned/2025-26/incidents_narrative_derived_by_horse.csv",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "cleaned/2025-26/incidents_narrative_derived_by_horse.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2025-26/incidents_narrative_derived_by_horse.csv",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "2025-26/incidents_narrative_derived_by_horse.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
